@@ -51,9 +51,9 @@ a{color:inherit}
 /* khung anh: anh truot vao - nhoe - truot ra, nen vang chanh lech phia sau */
 .photo{position:relative;justify-self:end;width:100%;max-width:520px}
 .photo::before{content:"";position:absolute;inset:8% -5% -6% 10%;border-radius:32px;background:var(--lime);z-index:0}
-.frame{position:relative;z-index:1;aspect-ratio:4/3.3;max-height:min(52vh,430px);width:100%;border-radius:28px;overflow:hidden;background:#e9ebe0;box-shadow:0 30px 60px #2a330029}
+.frame{position:relative;z-index:1;aspect-ratio:4/3.3;max-height:min(52vh,430px);width:100%;border-radius:28px;overflow:hidden;background:linear-gradient(135deg,#f3f7dc,#e4ead0);box-shadow:0 30px 60px #2a330029}
 .slide{position:absolute;inset:0;margin:0;opacity:0;transform:translateX(12%) scale(1.04);filter:blur(12px);transition:opacity 1.1s var(--ease),transform 1.4s var(--ease),filter 1.1s var(--ease)}
-.slide img{width:100%;height:100%;object-fit:cover}
+.slide img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
 .slide.on{opacity:1;transform:none;filter:blur(0)}
 .slide.out{opacity:0;transform:translateX(-10%) scale(1.04);filter:blur(14px)}
 .slide.on img{animation:drift 7s linear forwards}
@@ -122,9 +122,10 @@ h3{font:700 19px/1.3 var(--sans);color:var(--ink);margin-bottom:8px}
 /* ---------- anh thuc dia ---------- */
 .field{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-auto-rows:270px;gap:14px;margin-top:44px}
 .field .fa{grid-row:span 2}.field .fd{grid-column:span 2}
-.ph{position:relative;margin:0;border-radius:26px;overflow:hidden;background:#d9d8cf;clip-path:inset(12% 0 0 0 round 26px);transition:clip-path 1.3s var(--ease)}
+.ph{position:relative;margin:0;border-radius:26px;overflow:hidden;background:linear-gradient(135deg,#f3f7dc,#e4ead0);clip-path:inset(12% 0 0 0 round 26px);transition:clip-path 1.3s var(--ease)}
 .ph.in{clip-path:inset(0 0 0 0 round 26px)}
-.ph img{width:100%;height:118%;object-fit:cover;will-change:transform;transition:scale .9s var(--ease)}
+.ph img{width:100%;height:118%;object-fit:cover;will-change:transform;opacity:0;transition:scale .9s var(--ease),opacity .7s ease}
+.ph img.ok,.slide img.ok{opacity:1}
 .ph:hover img{scale:1.04}
 .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(transparent,#0b0e0cd0);pointer-events:none}
 .ph figcaption{position:absolute;left:22px;right:22px;bottom:18px;z-index:1;color:#fff;font:italic 400 21px/1.3 var(--serif);text-shadow:0 1px 10px #0009}
@@ -215,7 +216,7 @@ html.still .lift>span{transform:none}
     </div>
     <div class="photo">
       <div class="frame">
-        <figure class="slide on"><img src="img/stage-observe.jpg" alt="A visitor in a wide-brimmed hat watching an elephant forage in the bushes" style="object-position:50% 45%"></figure>
+        <figure class="slide on"><img src="img/stage-observe.jpg" fetchpriority="high" alt="A visitor in a wide-brimmed hat watching an elephant forage in the bushes" style="object-position:50% 45%"></figure>
         <figure class="slide"><img src="img/stage-elephant.jpg" alt="Visitors quietly watching an elephant graze at a distance" style="object-position:40% 50%"></figure>
         <figure class="slide"><img src="img/stage-group.jpg" alt="Three visitors watching an elephant from a distance in tall grass" style="object-position:50% 50%" loading="lazy"></figure>
         <figure class="slide"><img src="img/stage-guests.jpg" alt="Two international visitors smiling with an elephant grazing behind them" style="object-position:50% 35%" loading="lazy"></figure>
@@ -432,6 +433,8 @@ function placeDots(){
   });
 }
 addEventListener('resize',placeDots); placeDots();
+/* anh chi hien khi da tai xong - khong lo dai xam tai do */
+$$('.ph img,.slide img').forEach(im=>{const ok=()=>im.classList.add('ok'); im.complete&&im.naturalWidth?ok():im.addEventListener('load',ok,{once:true}); im.addEventListener('error',ok,{once:true})});
 /* anh thuc dia troi nhe (parallax) */
 const pimgs=$$('.ph img');
 function onScroll(){
