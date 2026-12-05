@@ -27,7 +27,7 @@ a{color:inherit}
 .l{font-weight:300}.b{font-weight:900}
 
 /* ---------- HERO: san khau trinh chieu ---------- */
-.stage{position:relative;height:100svh;min-height:620px;max-height:940px;overflow:hidden;background:var(--ink);color:#fff;isolation:isolate}
+.stage{position:relative;height:100svh;min-height:480px;max-height:940px;overflow:hidden;background:var(--ink);color:#fff;isolation:isolate}
 .slides{position:absolute;inset:0;z-index:-2}
 .slide{position:absolute;inset:0;opacity:0;transform:scale(1.08) translateX(3%);filter:blur(14px);transition:opacity 1.3s var(--ease),transform 2.2s var(--ease),filter 1.3s var(--ease)}
 .slide img{width:100%;height:100%;object-fit:cover}
@@ -40,41 +40,41 @@ a{color:inherit}
 .mist{position:absolute;inset:auto 0 0 0;height:44%;z-index:-1;pointer-events:none;
   background:linear-gradient(180deg,transparent 0%,#ffffff55 30%,#ffffffde 62%,#fff 100%)}
 .topnav{position:absolute;top:0;left:0;right:0;z-index:5}
-.topnav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.topnav .wrap{display:flex;align-items:center;justify-content:space-between;height:clamp(52px,9vh,72px)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 14px/1 var(--sans);letter-spacing:.18em}
 .brand i{width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px #d9f24c33}
 .topnav ul{display:flex;gap:28px;list-style:none;padding:0}
 .topnav a{text-decoration:none;opacity:.95;text-shadow:0 1px 8px #0008;transition:opacity .3s}.topnav a:hover{opacity:1}
-.copy{position:absolute;left:0;right:0;top:22%;z-index:3}
+.copy{position:absolute;left:0;right:0;top:clamp(70px,18vh,200px);z-index:3}
 .copy .mono{color:#fff;text-shadow:0 1px 10px #0008;display:flex;gap:14px;align-items:center}
 .copy .mono b{width:34px;height:1px;background:#ffffff90}
-.title{font:900 clamp(52px,8.6vw,128px)/.9 var(--sans);letter-spacing:-.035em;margin:20px 0 18px;white-space:nowrap}
+.title{font:900 clamp(38px,min(7vw,12vh),112px)/.92 var(--sans);letter-spacing:-.035em;margin:clamp(8px,2vh,20px) 0 clamp(8px,1.8vh,18px);white-space:nowrap}
 .title .w{display:inline-block}.title .w.l{font-weight:300;letter-spacing:-.02em;margin-right:.18em}
 .title .ch{display:inline-block;transition:opacity .55s var(--ease),transform .7s var(--ease),filter .55s var(--ease)}
 .title .ch.hide{opacity:0;transform:translateX(.35em);filter:blur(10px)}
 .title .ch.gone{opacity:0;transform:translateX(-.3em);filter:blur(10px)}
-.sub{font:400 clamp(20px,1.9vw,26px)/1.35 var(--serif);font-style:italic;max-width:540px;color:#fff;text-shadow:0 1px 14px #000a;transition:opacity .6s,transform .8s var(--ease)}
+.sub{font:400 clamp(16px,min(1.7vw,3.2vh),24px)/1.35 var(--serif);font-style:italic;max-width:540px;color:#fff;text-shadow:0 1px 14px #000a;transition:opacity .6s,transform .8s var(--ease)}
 .sub.hide{opacity:0;transform:translateY(10px)}
 .side{position:absolute;right:max(3vw,24px);top:50%;transform:translateY(-62%);z-index:3;display:flex;flex-direction:column;gap:34px}
 .side div{writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;gap:12px;color:#fff;text-shadow:0 1px 10px #000a}
 .side strong{font:600 26px/1 var(--sans);letter-spacing:-.01em;color:#fff}
 .side span{font:500 11px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase}
 /* duong hanh trinh */
-.route{position:absolute;left:0;right:0;bottom:0;height:38%;z-index:3;color:var(--ink)}
+.route{position:absolute;left:0;right:0;bottom:0;height:clamp(140px,32vh,290px);z-index:3;color:var(--ink)}
 .route svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .route .track{fill:none;stroke:#0e110f26;stroke-width:2}
 .route .prog{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;transition:stroke-dashoffset 1.4s var(--ease)}
 .stn{position:absolute;transform:translate(-50%,-50%);background:none;border:0;padding:0;cursor:pointer;color:inherit;font:inherit}
 .stn .dot{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#fff;border:2.4px solid var(--ink);transition:all .7s var(--ease);margin:auto}
 .stn .dot svg{width:0;height:0;opacity:0;transition:all .5s var(--ease) .15s}
-.stn.on .dot{width:54px;height:54px;background:var(--ink);border-color:var(--ink);box-shadow:0 0 0 8px #d9f24c66,0 14px 30px #0e110f40}
+.stn.on .dot{width:clamp(40px,6vh,54px);height:clamp(40px,6vh,54px);background:var(--ink);border-color:var(--ink);box-shadow:0 0 0 8px #d9f24c66,0 14px 30px #0e110f40}
 .stn.on .dot svg{width:22px;height:22px;opacity:1}
-.stn .lab{position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%);white-space:nowrap;text-align:center}
+.stn .lab{position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;text-align:center}
 .stn .lab small{display:block;font:500 11.5px/1.3 var(--mono);letter-spacing:.08em;color:#2f332c}
-.stn .lab em{font:700 16px/1.3 var(--sans);font-style:normal;transition:color .4s}
+.stn .lab em{font:700 clamp(13px,2vh,16px)/1.3 var(--sans);font-style:normal;transition:color .4s}
 .stn:not(.on) .lab em{color:#262a24}
-.stn.on .lab{top:calc(100% + 14px)}
-.cta{position:absolute;right:max(3vw,24px);bottom:34px;z-index:4;width:56px;height:56px;border-radius:18px;background:var(--lime);display:grid;place-items:center;text-decoration:none;color:var(--ink);font:800 20px/1 var(--sans);box-shadow:0 12px 30px #0e110f33;transition:transform .4s var(--ease)}
+.stn.on .lab{top:calc(100% + 10px)}
+.cta{position:absolute;right:max(3vw,24px);bottom:clamp(16px,4vh,34px);z-index:4;width:clamp(44px,6.5vh,56px);height:clamp(44px,6.5vh,56px);border-radius:18px;background:var(--lime);display:grid;place-items:center;text-decoration:none;color:var(--ink);font:800 20px/1 var(--sans);box-shadow:0 12px 30px #0e110f33;transition:transform .4s var(--ease)}
 .cta:hover{transform:translateY(-4px) rotate(-6deg)}
 .bar{position:absolute;left:0;bottom:0;height:3px;background:var(--ink);z-index:4;width:0}
 .bar.run{animation:bar var(--dur,6s) linear forwards}
@@ -173,6 +173,9 @@ h3{font:700 19px/1.3 var(--sans);color:var(--ink);margin-bottom:8px}
 .lightbox{position:fixed;inset:0;background:#000e;display:none;place-items:center;z-index:50;padding:3vw;cursor:zoom-out}
 .lightbox.on{display:grid}.lightbox img{max-height:94vh;border-radius:10px}
 
+/* man thap hoac hep: an so lieu doc de khong de len menu */
+@media (max-height:760px),(max-width:1180px){.side{display:none}}
+.copy .mono{font-size:clamp(10.5px,1.6vh,12px)}
 /* ---------- dien thoai ---------- */
 @media (max-width:860px){
   .topnav ul,.side{display:none}
@@ -229,8 +232,8 @@ html.still .lift>span{transform:none}
 
   <div class="route" id="route">
     <svg viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
-      <path class="track" id="track" d="M -10 30 C 140 30, 170 150, 300 150 S 470 70, 560 92 S 760 175, 860 120 S 960 60, 1010 70"/>
-      <path class="prog" id="prog" d="M -10 30 C 140 30, 170 150, 300 150 S 470 70, 560 92 S 760 175, 860 120 S 960 60, 1010 70"/>
+      <path class="track" id="track" d="M -10 22 C 140 22, 170 100, 300 100 S 470 48, 560 62 S 760 112, 860 80 S 960 42, 1010 48"/>
+      <path class="prog" id="prog" d="M -10 22 C 140 22, 170 100, 300 100 S 470 48, 560 62 S 760 112, 860 80 S 960 42, 1010 48"/>
     </svg>
   </div>
 
