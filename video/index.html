@@ -63,7 +63,7 @@ section{padding:96px 0 20px}
 .card{background:var(--the);border:1px solid var(--vien);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
 .card.doc{grid-column:span 4}
 .card.ngang{grid-column:span 6}
-.card.ngang.rong{grid-column:span 8}
+.card.ngang.rong{grid-column:span 8;align-self:start}
 .card.ngang.ba{grid-column:span 4}
 .card.doc.hep{grid-column:span 4}
 .khung{position:relative;background:#000;cursor:pointer}
@@ -147,9 +147,80 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
   .log .row{grid-template-columns:1fr}.log .row>div:first-child{border-right:0;border-bottom:1px dashed var(--vien)}
 }
 @media (prefers-reduced-motion:reduce){.strip .lane{animation:none}.reveal{opacity:1;transform:none}}
+
+/* ===== MÀN 1: lưới khung hình video dàn ra rồi câu tiêu đề bay vào ===== */
+.hero{min-height:calc(100vh - 60px);display:flex;flex-direction:column;justify-content:center;padding:40px 0 60px}
+body.dang-intro{overflow:hidden}
+body.dang-intro .hero .mono,body.dang-intro .hero .lead,body.dang-intro .hero .cta{opacity:0}
+.hero h1 .w{display:inline-block;white-space:pre}
+.hero .vao{animation:vao .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes vao{from{opacity:0;transform:translateY(16px)}}
+#intro{position:fixed;inset:0;z-index:100;background:#080807;overflow:hidden}
+#intro .o{position:absolute;padding:1.5px}
+#intro .o img{width:100%;height:100%;object-fit:cover;border-radius:3px;display:block}
+
+/* ===== MÀN 2: HELLO, I AM SANG + cửa hai cánh ===== */
+.hello{min-height:80vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 0}
+.hello h2{font:900 clamp(48px,9vw,150px)/.9 Urbanist;letter-spacing:-.05em;text-transform:uppercase}
+.hello h2 b{font-weight:900;color:var(--chanh)}
+.hello .khau{margin-top:26px;font:500 11px/1 'DM Mono',monospace;letter-spacing:.32em;text-transform:uppercase;color:var(--mo);opacity:0;transition:opacity 1s,letter-spacing 1.4s cubic-bezier(.2,.8,.2,1)}
+.hello .khau.in{opacity:1;letter-spacing:.42em}
+.phong{position:relative;min-height:100vh;overflow:hidden;background:#0b0b0a}
+.phong .ben-trong{padding:12vh 0 40px;opacity:0;transform:scale(.96);transition:opacity 1s .5s,transform 1.4s .4s cubic-bezier(.2,.8,.2,1)}
+body.da-mo .phong .ben-trong{opacity:1;transform:none}
+.phong .anh-sang{position:absolute;left:50%;top:0;bottom:0;width:4px;transform:translateX(-50%);background:radial-gradient(50% 50% at 50% 50%,#fffde8,#d9f24c 40%,#0000 75%);filter:blur(6px);transition:width 1.2s cubic-bezier(.6,0,.3,1),opacity 1.4s .6s;pointer-events:none;z-index:1}
+body.da-mo .phong .anh-sang{width:160vw;opacity:0}
+.cua2{position:absolute;left:0;top:0;height:100vh;height:100svh;z-index:2;display:flex;perspective:1800px;cursor:pointer;border:0;background:none;padding:0;width:100%}
+.cua2 .la{position:relative;flex:1;height:100%;transform-style:preserve-3d;background:linear-gradient(180deg,#1d1d1a,#141412);transition:transform 1.4s cubic-bezier(.6,.02,.25,1),filter 1.4s}
+.cua2 .la.t{transform-origin:0 50%;box-shadow:inset -1px 0 0 #ffffff26,inset -40px 0 60px #0007}
+.cua2 .la.p{transform-origin:100% 50%;box-shadow:inset 1px 0 0 #ffffff26,inset 40px 0 60px #0007}
+.cua2 .o{position:absolute;left:12%;right:12%;border:1px solid #ffffff16;border-radius:4px;box-shadow:inset 0 0 40px #0009,0 1px 0 #ffffff0a}
+.cua2 .o1{top:8%;height:46%}.cua2 .o2{bottom:8%;height:30%}
+.cua2 .tay{position:absolute;top:44%;width:8px;height:120px;border-radius:6px;background:linear-gradient(90deg,#6a7a18,#e8ff8a 45%,#9fb82a);box-shadow:0 0 18px #d9f24c55}
+.cua2 .la.t .tay{right:5%}.cua2 .la.p .tay{left:5%}
+.cua2 .khe{position:absolute;left:50%;top:0;bottom:0;width:2px;transform:translateX(-50%);background:#f4ffb8;box-shadow:0 0 14px 2px #d9f24c,0 0 60px 10px #d9f24c40;z-index:3;transition:opacity .4s}
+.cua2 .bien{position:absolute;left:50%;top:9vh;transform:translateX(-50%);z-index:3;font:500 12px/1 'DM Mono',monospace;letter-spacing:.3em;color:var(--chanh);padding:10px 16px;border:1px solid #d9f24c55;background:#0e0e0d;white-space:nowrap}
+.cua2 .goi{position:absolute;left:50%;bottom:7vh;transform:translateX(-50%);z-index:4;text-align:center;color:var(--chu);white-space:nowrap;padding:22px 34px 20px;background:#0e0e0d;border:1px solid #ffffff1a;border-radius:6px;box-shadow:0 20px 60px #000a}
+.cua2 .goi em{display:block;font:italic 400 clamp(34px,4vw,56px)/1 'Instrument Serif';color:var(--chu)}
+.cua2 .goi span{display:block;margin-top:12px;font:500 11px/1 'DM Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--mo)}
+.cua2:hover .la.t{transform:rotateY(3deg)}.cua2:hover .la.p{transform:rotateY(-3deg)}
+@keyframes go{0%,100%{translate:0}30%{translate:-3px}60%{translate:2px}}
+.cua2.go{animation:go .2s ease-out}
+body.da-mo .cua2{pointer-events:none}
+body.da-mo .cua2 .la.t{transform:rotateY(88deg);filter:brightness(.4)}
+body.da-mo .cua2 .la.p{transform:rotateY(-88deg);filter:brightness(.4)}
+body.da-mo .cua2 .khe,body.da-mo .cua2 .bien,body.da-mo .cua2 .goi{opacity:0;transition:opacity .3s}
+body.da-mo .cua2{animation:an 0s 1.5s forwards}
+@keyframes an{to{visibility:hidden}}
+/* chữ hiện từng ký tự: viền trước, tô màu sau */
+.tu{display:inline-block;white-space:nowrap}
+.c{display:inline-block}
+.cho .c{opacity:0}
+body:not(.da-mo) .sau-cua{display:none}
+/* ánh sáng màn mở đầu */
+#intro .sang{position:absolute;left:50%;top:50%;width:150vmax;height:150vmax;margin:-75vmax 0 0 -75vmax;border-radius:50%;background:radial-gradient(closest-side,#fffef2 0%,#fbffd6 22%,#e6ff8a 40%,#d9f24c55 58%,#d9f24c00 72%);opacity:0;pointer-events:none;mix-blend-mode:screen}
+
+/* ===== CHƯƠNG TRUYỆN ===== */
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:15;list-style:none;display:flex;flex-direction:column;gap:14px;transition:opacity .6s}
+body:not(.da-mo) .rail{opacity:0;pointer-events:none}
+.rail a{position:relative;display:flex;align-items:center;justify-content:flex-end;padding:4px;text-decoration:none;font:500 10.5px/1 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mo)}
+.rail a span{position:absolute;right:22px;top:50%;translate:0 -50%;opacity:0;transform:translateX(6px);transition:.3s;white-space:nowrap;pointer-events:none;background:#0e0e0de6;padding:6px 8px;border-radius:4px}
+.rail a::after{content:'';width:7px;height:7px;border-radius:50%;border:1px solid #ffffff55;transition:.3s}
+.rail a:hover span{opacity:1;transform:none}
+.rail a.on{color:var(--chu)}
+.rail a.on::after{background:var(--chanh);border-color:var(--chanh);box-shadow:0 0 10px var(--chanh)}
+.chuong{display:block;margin-bottom:6px;color:var(--chanh)}
+.tiep{display:inline-flex;align-items:baseline;gap:10px;margin-top:46px;text-decoration:none;color:var(--mo);font:500 12px/1 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid #ffffff22;padding-bottom:10px;transition:color .2s}
+.tiep em{font:italic 400 26px/1 'Instrument Serif';letter-spacing:0;text-transform:none;color:var(--chu)}
+.tiep:hover{color:var(--chanh)}
+@media (max-width:1100px){.rail{display:none}}
+@media (max-width:720px){.hello h2{font-size:15vw}.cua2 .goi{padding:18px 26px 16px}}
 </style>
 </head>
 <body>
+
+<div id="intro" aria-hidden="true"></div>
+<ol class="rail" aria-label="Chapters"></ol>
 
 <nav><div class="wrap">
   <b>Sang Luong <i>/</i> <span class="serif" style="font-weight:400">video</span></b>
@@ -160,11 +231,28 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
   <div class="mono">Claude Code Video Editor · Short-form · Remote from Vietnam</div>
   <h1>When I edit, the <em>artist</em> <br>and the <em>engineer</em> <br>work at the same desk.</h1>
   <p class="lead">The artist makes every video creative and beautiful. The engineer makes it hit every spec, fit every platform - and <b>keeps token costs low</b>. I am both.</p>
-  <div class="cta"><a class="btn" href="#talking">Watch the work ↓</a><a class="btn ghost" href="#process">How I work</a></div>
+  <div class="cta"><a class="btn" href="#hello">Watch the work ↓</a><a class="btn ghost" href="#process">How I work</a></div>
 </div>
-<div class="strip" aria-hidden="true"><div class="lane" id="lane"></div></div>
-<div class="wrap"><div class="stats" id="stats"></div></div>
 </header>
+
+<section class="hello" id="hello"><div class="wrap"><h2 aria-label="Hello, I am Sang"></h2><p class="khau">Creativity has no limits</p></div></section>
+
+<section class="phong" id="door">
+  <div class="anh-sang"></div>
+  <div class="ben-trong">
+    <div class="strip" aria-hidden="true"><div class="lane" id="lane"></div></div>
+    <div class="wrap"><div class="stats" id="stats"></div></div>
+  </div>
+  <button class="cua2" type="button" aria-label="Open the door">
+    <span class="la t"><span class="o o1"></span><span class="o o2"></span><span class="tay"></span></span>
+    <span class="la p"><span class="o o1"></span><span class="o o2"></span><span class="tay"></span></span>
+    <span class="khe"></span>
+    <span class="bien">EDIT ROOM</span>
+    <span class="goi"><em>Knock to explore</em><span>Click the door</span></span>
+  </button>
+</section>
+
+<div class="sau-cua">
 
 <section id="featured"><div class="wrap">
   <div class="shead reveal"><div class="so">★</div><div>
@@ -239,7 +327,7 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
   </div>
 </div></section>
 
-<section><div class="wrap">
+<section id="toolkit"><div class="wrap">
   <div class="shead reveal"><div class="so">05</div><div><h2>Toolkit <em>&amp; beyond the edit</em></h2>
     <p>I edit with Claude Code now, but I learned to cut in CapCut and still use it every day. I also use Claude Code for work outside video:</p></div></div>
   <a class="game reveal" href="../tay-do/career-game/">
@@ -260,6 +348,7 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
   </div>
   <p class="note">Sang Luong · Lecturer in Multimedia Communication, Tay Do College, Can Tho · Videos shown are my own work.</p>
 </div></footer>
+</div><!-- /sau-cua -->
 
 <script>
 // ===== DỮ LIỆU - sửa ở đây =====
@@ -368,6 +457,175 @@ document.querySelectorAll('.card .khung, .feat .khung').forEach(k => k.addEventL
 // Hiện dần khi cuộn
 const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } }), { threshold: .12 });
 document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+</script>
+
+<script>
+const $$ = (q, g = document) => [...g.querySelectorAll(q)];
+const cho = ms => new Promise(r => setTimeout(r, ms));
+
+// tách chữ thành từng ký tự (giữ nguyên thẻ em, b bên trong)
+function tachChu(el) {
+  const di = node => [...node.childNodes].forEach(n => {
+    if (n.nodeType === 3) {
+      const f = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(t => {
+        if (!t) return;
+        if (/^\s+$/.test(t)) { f.append(document.createTextNode(' ')); return; }
+        const w = document.createElement('span'); w.className = 'tu';
+        [...t].forEach(ch => { const c = document.createElement('span'); c.className = 'c'; c.textContent = ch; w.append(c); });
+        f.append(w);
+      });
+      n.replaceWith(f);
+    } else if (n.nodeType === 1 && n.tagName !== 'BR') di(n);
+  });
+  di(el); return $$('.c', el);
+}
+
+// ===== HELLO, I AM SANG: từng chữ nét viền rồi tô màu =====
+(() => {
+  const h = document.querySelector('.hello h2');
+  h.innerHTML = 'HELLO,<br>I AM <b>SANG</b>';
+  const cs = tachChu(h); h.classList.add('cho');
+  new IntersectionObserver((es, o) => es.forEach(e => {
+    if (!e.isIntersecting) return; o.disconnect(); h.classList.remove('cho');
+    setTimeout(() => document.querySelector('.hello .khau').classList.add('in'), cs.length * 55 + 500);
+    cs.forEach((c, i) => {
+      const mau = getComputedStyle(c).color; c.style.webkitTextStroke = `2px ${mau}`;
+      c.animate([{ opacity: 0, transform: 'translateY(.5em) rotate(5deg)', color: 'transparent' },
+        { offset: .45, opacity: 1, transform: 'none', color: 'transparent' }, { opacity: 1, transform: 'none', color: mau }],
+        { duration: 900, delay: i * 55, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'both' }).onfinish = () => { c.style.webkitTextStroke = '0'; };
+    });
+  }), { threshold: .4 }).observe(h);
+})();
+
+// ===== CỬA: click một lần là mở, nội dung phía sau hiện ra lần lượt khi cuộn xuống =====
+const cua = document.querySelector('.cua2');
+function tiengGo() {
+  try {
+    const ac = new (window.AudioContext || window.webkitAudioContext)(), t = ac.currentTime;
+    const b = ac.createBuffer(1, ac.sampleRate * .12, ac.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 6);
+    const n = ac.createBufferSource(), lp = ac.createBiquadFilter(); n.buffer = b; lp.type = 'lowpass'; lp.frequency.value = 900;
+    const o = ac.createOscillator(), g = ac.createGain(); o.frequency.setValueAtTime(150, t); o.frequency.exponentialRampToValueAtTime(70, t + .12);
+    g.gain.setValueAtTime(.9, t); g.gain.exponentialRampToValueAtTime(.001, t + .16);
+    n.connect(lp).connect(ac.destination); o.connect(g).connect(ac.destination); n.start(t); o.start(t); o.stop(t + .18);
+  } catch (e) {}
+}
+function moCua() {
+  if (document.body.classList.contains('da-mo')) return Promise.resolve();
+  tiengGo(); cua.classList.remove('go'); void cua.offsetWidth; cua.classList.add('go');
+  return cho(200).then(() => { document.body.classList.add('da-mo'); dispatchEvent(new Event('scroll')); });
+}
+cua.addEventListener('click', moCua);
+// link tới phần phía sau cửa: mở cửa trước rồi mới cuộn tới
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a || a.getAttribute('href') === '#') return;
+  const dich = document.querySelector(a.getAttribute('href'));
+  if (!dich || !dich.closest('.sau-cua') || document.body.classList.contains('da-mo')) return;
+  e.preventDefault(); moCua().then(() => cho(900)).then(() => dich.scrollIntoView({ behavior: 'smooth' }));
+});
+
+// ===== CHƯƠNG: nhãn chương, dòng "Next" cuối mỗi phần, chấm bên phải =====
+const CHUONG = [
+  ['featured', 'Chapter 1', '377 names, one film'],
+  ['talking', 'Chapter 2', 'On camera'],
+  ['animated', 'Chapter 3', 'From a script'],
+  ['brand', 'Chapter 4', 'For a brand'],
+  ['process', 'Chapter 5', 'Behind the edit'],
+  ['toolkit', 'Chapter 6', 'Beyond video'],
+  ['contact', 'Epilogue', 'Your turn']
+];
+const rail = document.querySelector('.rail');
+rail.innerHTML = CHUONG.map(([id, so, ten]) => `<li><a href="#${id}"><span>${so} · ${ten}</span></a></li>`).join('');
+CHUONG.forEach(([id, so], i) => {
+  const el = document.getElementById(id); if (!el) return;
+  const h2 = el.querySelector('.shead h2'); if (h2) h2.insertAdjacentHTML('beforebegin', `<span class="mono chuong">${so}</span>`);
+  const sau = CHUONG[i + 1];
+  if (sau) $$(':scope > .wrap', el).pop().insertAdjacentHTML('beforeend', `<a class="tiep" href="#${sau[0]}">Next · <em>${sau[2]}</em></a>`);
+});
+const danhDau = () => {
+  if (!document.body.classList.contains('da-mo')) return;
+  let k = -1; CHUONG.forEach(([id], i) => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top < innerHeight * .5) k = i; });
+  rail.querySelectorAll('a').forEach((a, i) => a.classList.toggle('on', i === k));
+};
+addEventListener('scroll', danhDau, { passive: true });
+
+// ===== MÀN 1: video bay vù vù từ ngoài vào, loé sáng khi ghép, rồi bùng sáng ra câu tiêu đề =====
+(() => {
+  const intro = document.getElementById('intro'), H = document.querySelector('.hero h1');
+  const cs = tachChu(H);
+  const hienTieuDe = nhanh => {
+    H.classList.remove('cho');
+    if (!nhanh) {
+      // chữ hiện ra từ luồng sáng: lan từ giữa câu ra hai bên, trắng loá rồi về màu thật
+      const giua = (cs.length - 1) / 2;
+      cs.forEach((c, i) => c.animate([
+        { opacity: 0, filter: 'blur(14px) brightness(3)', transform: 'scale(1.5)', textShadow: '0 0 30px #fffbe0, 0 0 60px #d9f24c' },
+        { offset: .5, opacity: 1, filter: 'blur(0) brightness(1.8)', transform: 'scale(1)', textShadow: '0 0 18px #fffbe0, 0 0 40px #d9f24c99' },
+        { opacity: 1, filter: 'blur(0) brightness(1)', transform: 'none', textShadow: '0 0 0 #0000' }
+      ], { duration: 1100, delay: Math.abs(i - giua) * 14, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'both' }));
+    }
+    const het = nhanh ? 0 : 1100 + (cs.length / 2) * 14;
+    document.querySelectorAll('.hero .mono, .hero .lead, .hero .cta').forEach((e, i) => { e.style.animationDelay = (nhanh ? 0 : het - 500 + i * 150) + 'ms'; e.classList.add('vao'); });
+    document.body.classList.remove('dang-intro');
+  };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { intro.remove(); hienTieuDe(true); return; }
+  document.body.classList.add('dang-intro'); H.classList.add('cho');
+
+  // 9 khung cắt sẵn từ mỗi video, xếp xen kẽ để ô cạnh nhau là video khác nhau
+  const NGUON = [...Object.values(VIDEOS).flat().map(x => x.v), 'course-film-2602', 'remotion-workflow-reel'];
+  const ANH = [];
+  for (let i = 0; i < 9; i++) NGUON.forEach((v, k) => ANH.push('media/tua/' + v + '-' + ((i + k) % 9) + '.jpg'));
+  const nap = src => new Promise(r => { const i = new Image(); i.onload = i.onerror = () => r(i); i.src = src; });
+
+  (async () => {
+    const imgs = await Promise.race([Promise.all(ANH.map(nap)), cho(2500).then(() => null)]);
+    await Promise.race([document.fonts.ready, cho(1000)]);
+    // mỗi ô là một video: nhớ tên video + khung đang hiện để tua liên tục
+    const ds = ANH.map((s, i) => ({ v: s.slice(10, s.lastIndexOf('-')), k: +s.slice(s.lastIndexOf('-') + 1, -4), ok: imgs ? imgs[i].naturalWidth : true })).filter(x => x.ok);
+    // lưới phủ kín màn, ô gần tỉ lệ 4:5 (màn ngang ~96 ô, điện thoại ~48 ô)
+    const W = innerWidth, Hh = innerHeight, TI = .8, muon = W > Hh ? 96 : 48;
+    let best = null;
+    for (let c = 1; c <= muon; c++) { const r = Math.max(1, Math.round(c * Hh * TI / W)), n = c * r;
+      if (n > muon * 1.15 || n < muon * .8) continue;
+      const d = Math.abs(n - muon) + Math.abs(Math.log((W / c) / (Hh / r) / TI)) * 40;
+      if (!best || d < best.d) best = { c, r, n, d }; }
+    const { c, r: hang, n: N } = best || { c: 12, r: 8, n: 96 }, cw = W / c, ch = Hh / hang, cx = W / 2, cy = Hh / 2;
+    // thứ tự bay vào ngẫu nhiên để cả màn cùng "mưa" ảnh, không chạy từng hàng
+    const thuTu = [...Array(N).keys()].sort(() => Math.random() - .5);
+    const T = 1300, BAY = 340, o = [];
+    for (let i = 0; i < N; i++) {
+      const d = document.createElement('div'); d.className = 'o';
+      const x = (i % c) * cw, y = Math.floor(i / c) * ch;
+      Object.assign(d.style, { left: x + 'px', top: y + 'px', width: cw + 'px', height: ch + 'px' });
+      const m = ds[i % ds.length]; d._v = m.v; d._k = m.k;
+      d.innerHTML = `<img src="media/tua/${m.v}-${m.k}.jpg" alt="">`; d._img = d.firstChild; intro.appendChild(d); o.push(d);
+      // xuất phát ngoài mép màn, theo hướng từ tâm ra ô, bay thẳng vào rất nhanh
+      const g = Math.atan2(y + ch / 2 - cy, x + cw / 2 - cx) + (Math.random() - .5) * .9, R = Math.hypot(W, Hh) * .75 + 200;
+      const dx = cx + Math.cos(g) * R - (x + cw / 2), dy = cy + Math.sin(g) * R - (y + ch / 2);
+      d.animate([
+        { transform: `translate(${dx}px,${dy}px) rotate(${(Math.random() - .5) * 50}deg) scale(1.8)`, filter: 'blur(8px) brightness(1.4)', opacity: 0 },
+        { offset: .15, opacity: 1 },
+        { offset: .78, transform: 'none', filter: 'blur(0) brightness(2.8)', boxShadow: '0 0 26px 4px #e6ff8a' },
+        { transform: 'none', filter: 'blur(0) brightness(1)', opacity: 1, boxShadow: '0 0 0 0 #e6ff8a00' }
+      ], { duration: BAY, delay: T * Math.pow(thuTu.indexOf(i) / N, .9), easing: 'cubic-bezier(.12,.9,.25,1)', fill: 'both' });
+    }
+    // các ô tua khung hình liên tục như video đang chạy (mỗi ô lệch nhịp một chút)
+    const tua = setInterval(() => o.forEach(d => { if (Math.random() < .7) { d._k = (d._k + 1) % 9; d._img.src = `media/tua/${d._v}-${d._k}.jpg`; } }), 90);
+    await cho(T + BAY + 220);
+    // cả bức tranh sáng rực lên, luồng sáng bùng từ giữa nuốt hết ảnh
+    const sang = document.createElement('div'); sang.className = 'sang'; intro.append(sang);
+    o.forEach(d => d.animate([{ filter: 'brightness(1)', opacity: 1 }, { filter: 'brightness(3.5)', opacity: 0 }], { duration: 520, easing: 'ease-in', fill: 'forwards' }));
+    sang.animate([{ opacity: 0, transform: 'scale(.05)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 520, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'forwards' });
+    await cho(480);
+    // ánh sáng co lại thành một vệt ngang rồi tắt, câu tiêu đề hiện ra từ đó
+    intro.style.background = 'transparent'; o.forEach(d => d.remove());
+    sang.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: .8, transform: 'scale(1.1,.08)', offset: .45 }, { opacity: 0, transform: 'scale(1.6,.02)' }],
+      { duration: 900, easing: 'cubic-bezier(.3,0,.2,1)', fill: 'forwards' });
+    hienTieuDe(false);
+    clearInterval(tua); setTimeout(() => intro.remove(), 950);
+  })();
+})();
 </script>
 </body>
 </html>
