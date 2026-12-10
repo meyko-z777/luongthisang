@@ -89,6 +89,7 @@ section{padding:96px 0 20px}
 @media (max-width:980px){.feat{grid-template-columns:1fr}}
 .feat.doc{grid-template-columns:minmax(260px,360px) 1fr}
 .feat.doc .khung{aspect-ratio:9/16}
+.feat.doc .info{justify-content:center}.feat.doc .info .toi{margin-top:10px}
 @media (max-width:980px){.feat.doc{grid-template-columns:1fr}.feat.doc .khung{max-width:420px;width:100%;margin:0 auto}}
 
 
@@ -168,15 +169,15 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
 <section id="featured"><div class="wrap">
   <div class="shead reveal"><div class="so">★</div><div>
     <h2>Featured: <em>377 students, one film</em></h2>
-    <p>The end-of-course film for my Political Education class GEN101.2602 at Tay Do College. 377 students across 13 majors - and every single name appears on screen.</p>
+    <p>End-of-course film for Political Education GEN101.2602, Tay Do College. 377 students, 13 majors - every name on screen.</p>
   </div></div>
   <div class="feat reveal">
     <div class="khung"><video src="media/course-film-2602.mp4" poster="media/course-film-2602.jpg" muted loop playsinline preload="none"></video><span class="tg">90 s excerpt · full film 5:07</span><span class="am">Tap for sound</span></div>
     <div class="info">
       <div class="tags"><span>Figma + Claude Code</span><span>Data-driven</span><span>13 visual worlds</span><span>Long-form</span></div>
-      <p>Each major gets its own visual world - liquid chrome numbers, a split-flap departure board, a mechanical keyboard, a live spreadsheet, a microchip - and the class list drives the animation, so 377 names were never typed into a timeline by hand.</p>
-      <p>I designed the key visuals in Figma, directed Claude Code to build every scene as an animated web page, recorded each page to video and cut the film to the music.</p>
-      <p class="toi"><b>Why it matters for you:</b> the same pipeline turns a client's spreadsheet, script or brand kit into on-brand episodes at scale.</p>
+      <p><b>Data-driven:</b> the class list drives the animation - not one name typed into a timeline. 13 majors, 13 visual worlds: liquid chrome, a split-flap board, a mechanical keyboard, a live spreadsheet, a microchip.</p>
+      <p><b>Pipeline:</b> key visuals in Figma → Claude Code builds each scene as an animated page → recorded to video → cut to the music.</p>
+      <p class="toi"><b>Why it matters for you:</b> one pipeline turns a spreadsheet, script or brand kit into on-brand episodes at scale.</p>
     </div>
   </div>
 </div></section>
@@ -184,7 +185,7 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
 <section id="talking"><div class="wrap">
   <div class="shead reveal"><div class="so">01</div><div>
     <h2>Talking heads with <em>motion graphics</em></h2>
-    <p>Vertical TikToks for my two channels. Every hook, caption, 3D object and end card was built by directing Claude Code - no After Effects, no template packs. Spoken in Vietnamese; the craft (hook, pacing, safe zones) is language-independent.</p>
+    <p>Vertical shorts. Hooks, captions, 3D objects and end cards - all built by directing Claude Code. No After Effects, no template packs. Spoken in Vietnamese; hook, pacing and safe zones are language-independent.</p>
   </div></div>
   <div class="grid" id="g-talking"></div>
 </div></section>
@@ -192,7 +193,7 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
 <section id="animated"><div class="wrap">
   <div class="shead reveal"><div class="so">02</div><div>
     <h2>Fully animated, <em>from a script</em></h2>
-    <p>Explainers, characters and kinetic typography generated as code from a written script - mostly for my 377-student lecture class, where a video has to make a hard idea obvious in under 90 seconds.</p>
+    <p>Script in, animation out: explainers, characters and kinetic type built as code. One hard idea, under 90 seconds.</p>
   </div></div>
   <div class="grid" id="g-animated"></div>
 </div></section>
@@ -200,7 +201,7 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
 <section id="brand"><div class="wrap">
   <div class="shead reveal"><div class="so">03</div><div>
     <h2>Brand films &amp; <em>motion</em></h2>
-    <p>Longer-form and product work: the same pipeline, scaled to a 5-minute film or tightened into a 12-second spot.</p>
+    <p>Same pipeline, any length: a 5-minute film or a 13-second sting.</p>
   </div></div>
   <div class="grid" id="g-brand"></div>
 </div></section>
@@ -208,43 +209,42 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
 <section id="process"><div class="wrap">
   <div class="shead reveal"><div class="so">04</div><div>
     <h2>How I work with <em>Claude Code</em></h2>
-    <p>The tools write the frames. My job is the brief, the taste and the system around it.</p>
+    <p>Claude Code writes the frames. I own the brief, the taste and the system.</p>
   </div></div>
   <div class="feat doc reveal" style="margin-bottom:40px">
     <div class="khung"><video src="media/remotion-workflow-reel.mp4" poster="media/remotion-workflow-reel.jpg" muted loop playsinline preload="none"></video><span class="tg">37 s · English · Remotion</span><span class="am">Tap for sound</span></div>
     <div class="info">
       <div class="tags"><span>Remotion 4 + React</span><span>English</span><span>Custom transition system</span><span>140 BPM beat map</span><span>TikTok safe zone</span></div>
       <h3 style="margin:0 0 12px">This reel explains the process - and is the process.</h3>
-      <p>Built in Remotion with Claude Code: one <code>Reel.tsx</code> file, eight scenes, every cut placed on a downbeat computed from the track (140 BPM, offset 1.626 s), every caption kept inside the safe area I measured from a real iPhone screenshot.</p>
-      <p>Every scene change is its own transition, written as code and landing on the downbeat: a zoom-through with a light streak, a mask wipe behind a lime line, a 3D cube turn, the phone frame opening into the next shot, six slices dropping like pages, whip pans with motion blur through the montage - plus film grain and a vignette over the whole piece.</p>
-      <p>The scenes show the loop I run on every video: a specific brief, Claude Code building it as code, a frame-by-frame review against the TikTok UI, and the result saved as a reusable template.</p>
-      <p class="toi"><b>Why it matters for you:</b> a Remotion composition is a template by nature - swap the footage, captions and brand colours and the next client episode renders from the same file.</p>
+      <p>One Remotion file, eight scenes. Every cut lands on a downbeat computed from the track (140 BPM, offset 1.626 s); every caption sits in a safe zone measured on a real iPhone.</p>
+      <p>Transitions written as code: zoom-through, mask wipe, 3D cube turn, phone-frame reveal, page drop, whip pans with motion blur - film grain and vignette on top.</p>
+      <p class="toi"><b>Why it matters for you:</b> a Remotion composition is a template - swap footage, captions and brand colours, and the next client episode renders from the same file.</p>
     </div>
   </div>
 
   <div class="steps reveal">
-    <div class="step"><div class="mono">Step 1</div><h3>Brief</h3><p>Reference video + "same as X in A, different in B". Hook line, beat map, safe-zone rules written down before any code.</p></div>
-    <div class="step"><div class="mono">Step 2</div><h3>Scenes as code</h3><p>Each scene is an HTML / three.js page with a deterministic <code>render(t)</code>, so every frame is exact and re-renders identically.</p></div>
-    <div class="step"><div class="mono">Step 3</div><h3>Review every frame</h3><p>Still frames with a TikTok safe-zone overlay, side-by-side versions, audio checked against platform loudness.</p></div>
-    <div class="step"><div class="mono">Step 4</div><h3>Template it</h3><p>Approved looks become Claude Code skills: <b>63</b> so far - hooks, caption styles, cover system, end cards.</p></div>
-    <div class="step"><div class="mono">Step 5</div><h3>Read the data</h3><p>Posted episodes feed the rules: what got cropped, which cover got saved, where viewers dropped.</p></div>
+    <div class="step"><div class="mono">Step 1</div><h3>Brief first</h3><p>Reference + "same as X in A, different in B". Hook, beat map and safe zones fixed before any code.</p></div>
+    <div class="step"><div class="mono">Step 2</div><h3>Scenes as code</h3><p>Each scene is a pure function of time, <code>render(t)</code>: every frame exact, every fix re-renders identically.</p></div>
+    <div class="step"><div class="mono">Step 3</div><h3>Check cheap</h3><p>Stills with a safe-zone overlay and side-by-side options before any full render. Loudness to platform spec.</p></div>
+    <div class="step"><div class="mono">Step 4</div><h3>Template it</h3><p>Approved looks become Claude Code skills - <b>63</b> so far. A new episode starts from one command.</p></div>
+    <div class="step"><div class="mono">Step 5</div><h3>Memory, not chat</h3><p>Rules in CLAUDE.md, a handoff note per session, local scripts for routine jobs - <b>fewer tokens</b> every episode.</p></div>
   </div>
 
   <div class="log reveal">
-    <div class="row hd"><div class="mono">My review note</div><div class="mono">What changed in the system</div></div>
-    <div class="row"><div class="q">The background is too dark - it swallows me, I lost my fingers.</div><div class="fix">Background now only <b>2.5 px blur, 0.88 brightness</b>; the person matte is <b>expanded, never eroded</b>. Written into the talking-head template.</div></div>
-    <div class="row"><div class="q">On my phone the text spills off and the search bar covers the logo.</div><div class="fix">Measured a real iPhone screenshot: TikTok scales video 1.05× and loses 55 px a side. All text now lives in <b>x 130-950, y 260-1500</b>, with an overlay check before every export.</div></div>
-    <div class="row"><div class="q">Every cover looks the same - same colour, same layout.</div><div class="fix">Locked the best-performing cover's framing (head height 224 px, face at 1/3) and <b>rotate the colour palette</b> per episode; added a second "object behind the head" layout to alternate.</div></div>
-    <div class="row"><div class="q">Eight seconds per slide is too slow - people have to wait.</div><div class="fix">Rebuilt as a <b>fast-cut reel</b>: 1-2 s per shot on the beat at 120 BPM, open on a question, "guess?" beat mid-way, answer at the end.</div></div>
+    <div class="row hd"><div class="mono">Review note</div><div class="mono">Rule written into the system</div></div>
+    <div class="row"><div class="q">The background is too dark - I lost my fingers.</div><div class="fix">Blur <b>2.5 px</b>, brightness <b>0.88</b>; person matte <b>expanded, never eroded</b>.</div></div>
+    <div class="row"><div class="q">On my phone the text spills off and the search bar covers the logo.</div><div class="fix">Measured a real iPhone: TikTok scales 1.05×, crops 55 px a side. Text lives in <b>x 130-950, y 260-1500</b>, overlay-checked before every export.</div></div>
+    <div class="row"><div class="q">Every cover looks the same.</div><div class="fix">Best cover's framing locked (head <b>224 px</b>, face at 1/3); <b>palette rotates</b> per episode.</div></div>
+    <div class="row"><div class="q">Eight seconds per slide - too slow.</div><div class="fix"><b>Fast-cut reel:</b> 1-2 s per shot on the beat, question first, payoff last.</div></div>
   </div>
 </div></section>
 
 <section><div class="wrap">
   <div class="shead reveal"><div class="so">05</div><div><h2>Toolkit <em>&amp; beyond the edit</em></h2>
-    <p>Claude Code is how I edit now - CapCut is where I learned to cut, long before that. And I use Claude Code beyond video:</p></div></div>
+    <p>Claude Code is how I edit now; CapCut is where I learned to cut. Beyond video:</p></div></div>
   <a class="game reveal" href="../tay-do/career-game/">
     <strong>1,471</strong>
-    <span><b>players</b> of an interactive career-discovery game I designed and prototyped with Claude Code - live in Tay Do College's Zalo Mini App (as of Dec 2026).<i>Career Discovery Game →</i></span>
+    <span><b>players</b> of a career-discovery game I designed and prototyped with Claude Code - live in Tay Do College's Zalo Mini App (Dec 2026).<i>Career Discovery Game →</i></span>
   </a>
   <div class="tool reveal">
     <span>Claude Code <i>daily, since Oct 2026</i></span><span>HTML / Canvas / CSS motion</span><span>three.js <i>3D</i></span><span>Swift + AVFoundation <i>render &amp; encode</i></span><span>Apple Vision <i>face, hand &amp; person tracking</i></span><span>Remotion <i>React video templates</i></span><span>Figma</span><span>CapCut <i>my editor long before Claude</i></span><span>Kling · AI image &amp; video</span><span>Audio: loudness, ducking, beat maps</span>
@@ -265,9 +265,9 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
 // ===== DỮ LIỆU - sửa ở đây =====
 // Số liệu: điền con số thật; để null thì ô đó tự ẩn.
 const STATS = [
-  { so: '63', chu: 'reusable Claude Code skills I built - hooks, captions, covers, end cards' },
-  { so: '377', chu: 'student names animated in one 5-minute course film' },
-  { so: '0', em: ' AE', chu: 'After Effects used - every frame is code I directed' },
+  { so: '63', chu: 'Claude Code skills I built - hooks, captions, covers, end cards' },
+  { so: '377', chu: 'names animated from one class list - none typed by hand' },
+  { so: '0', em: ' AE', chu: 'After Effects - every frame is code I directed' },
   { so: null, chu: 'organic views across my channels' }   // TODO: cô điền tổng lượt xem
 ];
 
@@ -275,53 +275,53 @@ const STATS = [
 const VIDEOS = {
   talking: [
     { v: 'talking-head-ai', k: 'doc', t: 'Talking head: "Which jobs can\'t AI replace?"', len: '87 s',
-      p: 'Two-tier captions on the chest, a giant chrome word behind me, real b-roll cut-ins instead of fake UI, light background blur with a matte that keeps my fingers.',
-      tags: ['Kinetic captions', 'Person matting', 'B-roll'], me: 'Rejected v1 ("too dark, too AI") and rewrote the caption spec from two reference videos.' },
+      p: 'Two-tier chest captions, a giant chrome word behind me, real b-roll cut-ins, light blur with a clean matte.',
+      tags: ['Kinetic captions', 'Person matting', 'B-roll'], me: 'Rejected v1 as too dark, too AI; rebuilt the caption spec from two references.' },
     { v: 'earth-3d-hook', k: 'doc', t: 'Hook: the Earth lands in my hand', len: '36 s',
-      p: 'A real-time three.js Earth drops onto my palm, tracked frame by frame with Apple Vision hand pose, follows my wave, then splits layer by layer on the beat.',
-      tags: ['Hand tracking', '3D', 'Beat sync'], me: 'Moved the cross-section right after the hook to hold retention; slide section sped up 1.8×.' },
+      p: 'three.js Earth tracked to my palm with Apple Vision hand pose; follows my wave, then splits layer by layer on the beat.',
+      tags: ['Hand tracking', '3D', 'Beat sync'], me: 'Cross-section moved right after the hook to hold retention.' },
     { v: 'egypt-object-hook', k: 'doc', t: 'Hook: five artefacts, five questions', len: '35 s',
-      p: 'While I talk, five artefacts appear around me, each with its own reveal (rise from sand, light pillar, drop, 3D flip, unrolling scroll) and a question the lesson answers.',
-      tags: ['Curiosity hook', 'Object reveals', 'Safe zones'], me: 'Brief: "something must pull viewers into the slides while I\'m still talking."' },
+      p: 'Five artefacts, five reveals - sand rise, light pillar, drop, 3D flip, scroll - each paired with a question the lesson answers.',
+      tags: ['Curiosity hook', 'Object reveals', 'Safe zones'], me: 'Brief: pull viewers into the slides while I am still talking.' },
     { v: 'greece-flying-objects', k: 'doc', t: 'Hook: objects orbit, text wraps around me', len: '27 s',
-      p: 'Lesson objects fly in from the distance and orbit me; a 3D ring of text wraps my body - front half over me, back half hidden behind.',
-      tags: ['Depth compositing', '3D text', 'Voice boost'], me: 'Its cover got the most likes on the channel - its framing is now the cover template.' },
+      p: 'Objects orbit me; a 3D text ring wraps my body - front half over me, back half behind.',
+      tags: ['Depth compositing', '3D text', 'Voice boost'], me: 'Most-liked cover on the channel - now the cover template.' },
     { v: 'powerpoint-vs-ai', k: 'doc', t: 'Series: PowerPoint vs AI', len: '43 s',
-      p: 'Same lesson, two decks: plain PowerPoint slide by slide, a "guess what AI turns this into?" beat, then the animated AI version - and the timer: 31:36 vs 01:24.',
-      tags: ['Before / after', 'Mid-video question', 'Series format'], me: 'Built the open-loop structure: question up front, guess beat mid-way, payoff at the end.' },
+      p: 'Same lesson, two decks: plain PowerPoint, a "guess?" beat, then the AI version. Timer: 31:36 vs 01:24.',
+      tags: ['Before / after', 'Mid-video question', 'Series format'], me: 'Open loop: question first, guess mid-way, payoff last.' },
     { v: 'kings-hook-3d', k: 'doc', t: 'Hook: four kings, four websites in 3D', len: '43 s',
-      p: 'I open on camera, then the lesson\'s web pages fly through 3D space around me - each Vietnamese king a different layout and entrance, ending on a carousel of all four.',
-      tags: ['Hook on camera', '3D camera moves', 'Beat sync'], me: 'First video of the channel - its structure became the episode template.' }
+      p: 'On camera, then the lesson\'s web pages fly through 3D space around me - one layout and entrance per king, ending on a carousel.',
+      tags: ['Hook on camera', '3D camera moves', 'Beat sync'], me: 'Its structure became the episode template.' }
   ],
   animated: [
     { v: 'kings-two-screens', k: 'doc hep', t: 'Two screens: kings step out of the monitor', len: '51 s',
-      p: 'A 3D desk monitor below, the full page above; each king in period-accurate royal dress steps out toward the viewer - fast, slow motion, fast - then all line up for the recap.',
-      tags: ['Two-screen format', 'Character pop-out', 'Recap scene'], me: 'Set the pacing rule: one bar of music per shot, pop-outs fast-slow-fast.' },
+      p: '3D monitor below, full page above; kings in period-accurate dress step out - fast, slow, fast - then line up for the recap.',
+      tags: ['Two-screen format', 'Character pop-out', 'Recap scene'], me: 'Pacing rule: one bar of music per shot.' },
     { v: 'first-class-rules', k: 'ngang rong', t: 'Course intro: Political Education, day one', len: '46 s of 94 s',
-      p: 'Opening film for the first class: 15 session cards orbit the star as the course map, then a glitch cut drops into a "warning tape" world that briefs the class rules like a game.',
-      tags: ['3D cards', 'Glitch transition', 'Tone shift'], me: 'Asked for the rules to feel like a game briefing, not a list of bans - the hard cut changes the mood on purpose.' },
+      p: '15 session cards orbit as the course map; a glitch cut drops into a "warning tape" world that briefs the rules like a game.',
+      tags: ['3D cards', 'Glitch transition', 'Tone shift'], me: 'Rules as a game briefing, not a list of bans.' },
     { v: 'explainer-character', k: 'ngang', t: 'Explainer: "Why does the boss earn $3?"', len: '82 s',
-      p: 'From a 15-line script written for 15-year-olds: characters, captions and voice-over aligned sentence by sentence, music ducked under the voice.',
-      tags: ['Script to animation', 'Voice-over sync', 'Captions'], me: 'Threw out v1 as too abstract; rewrote it so one idea fits on screen at a time.' },
+      p: 'A 15-line script for 15-year-olds: characters, captions and voice-over synced sentence by sentence, music ducked under the voice.',
+      tags: ['Script to animation', 'Voice-over sync', 'Captions'], me: 'v1 too abstract - rebuilt to one idea per screen.' },
     { v: 'kinetic-typography', k: 'ngang', t: 'Kinetic type: five virtues, five worlds', len: '59 s',
-      p: 'Giant display type, struck-through negatives, gears, a balance scale - one visual system per idea, all cut to the music.',
+      p: 'Display type, struck-through negatives, gears, a balance scale - one visual system per idea, cut to the music.',
       tags: ['Kinetic typography', 'Music cut'], me: '' },
     { v: '3d-presenter', k: 'ngang', t: '3D presenter: lesson review', len: '58 s',
-      p: 'A 3D character presents four key ideas on floating glass panels in a virtual studio - used to open class.',
+      p: 'A 3D character presents four key ideas on floating glass panels.',
       tags: ['3D character', 'Explainer'], me: '' },
     { v: 'team-of-four', k: 'ngang', t: '"With AI, one person is a team of 4"', len: '18 s',
-      p: 'English kinetic type over a flat-illustrated town: writer, designer, editor, animator - one role per beat.',
+      p: 'English kinetic type over an illustrated town - one role per beat.',
       tags: ['English copy', 'Illustration', 'Kinetic type'], me: '' }
   ],
   brand: [
     { v: 'course-trailer-multimedia', k: 'ngang ba', t: 'Course trailer: Intro to Multimedia Communication', len: '72 s',
-      p: 'A "Season 1, 13 episodes" trailer for my own course: a penguin pilot flies through storm clouds past the printing press and the radio, chapter cards orbit, then the cinematic title.',
-      tags: ['Cinematic trailer', '3D', 'AI-generated clip'], me: 'Framed the syllabus as a TV season so students treat each class as an episode.' },
+      p: 'Course pitched as "Season 1, 13 episodes": a penguin pilot through storm clouds, orbiting chapter cards, a cinematic title.',
+      tags: ['Cinematic trailer', '3D', 'AI-generated clip'], me: 'Syllabus framed as a TV season.' },
     { v: 'college-intro-ai-workshop', k: 'ngang ba', t: 'College intro for an AI workshop', len: '60 s of 107 s',
-      p: 'Opening film for the AI training I led for the Can Tho Women\'s Union: animated Mekong map, stat callouts and title cards cut together with the college\'s own drone footage.',
-      tags: ['Live footage + motion', 'Map animation', 'Event opener'], me: 'Mixed real campus footage with code-built graphics so it felt official, not template.' },
+      p: 'Animated Mekong map, stat callouts and title cards cut with the college\'s drone footage - opener for the AI workshop I led.',
+      tags: ['Live footage + motion', 'Map animation', 'Event opener'], me: 'Real footage + code graphics: official, not template.' },
     { v: 'creativity-glass', k: 'ngang ba', t: 'Motion: "Creativity has no limits."', len: '13 s',
-      p: 'Glass, bubbles and light on white - a personal sign-off sting.', tags: ['3D type', 'Light'], me: '' }
+      p: 'Glass, bubbles and light - a personal sign-off sting.', tags: ['3D type', 'Light'], me: '' }
   ]
 };
 
@@ -337,7 +337,7 @@ function the(x) {
       ${x.len ? `<span class="tg">${x.len}</span>` : ''}<span class="am">Tap for sound</span></div>
     <div class="info"><h3>${x.t}</h3><p>${x.p}</p>
       <div class="tags">${x.tags.map(t => `<span>${t}</span>`).join('')}</div>
-      ${x.me ? `<p class="toi"><b>My direction:</b> ${x.me}</p>` : ''}</div></article>`;
+      ${x.me ? `<p class="toi"><b>Direction:</b> ${x.me}</p>` : ''}</div></article>`;
 }
 for (const k in VIDEOS) $('#g-' + k).innerHTML = VIDEOS[k].map(the).join('');
 
