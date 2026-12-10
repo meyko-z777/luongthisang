@@ -91,15 +91,15 @@ section{padding:96px 0 20px}
 .feat.doc .khung{aspect-ratio:9/16}
 @media (max-width:980px){.feat.doc{grid-template-columns:1fr}.feat.doc .khung{max-width:420px;width:100%;margin:0 auto}}
 
-/* thẻ dự án ngoài video (Mini App Zalo) */
-.beyond{display:grid;grid-template-columns:minmax(240px,320px) 1fr;background:var(--the);border:1px solid var(--vien);border-radius:var(--r);overflow:hidden;margin-bottom:40px;text-decoration:none;color:inherit;transition:border-color .3s}
-.beyond:hover{border-color:var(--chanh)}
-.beyond .anh{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:16px;background:#d9f24c;align-items:start}
-.beyond .anh img{width:100%;border-radius:12px;display:block;box-shadow:0 10px 24px #0004}
-.beyond .anh img+img{margin-top:28px}
-.beyond .info{padding:26px 28px}
-.beyond u{color:var(--chu);text-underline-offset:3px}
-@media (max-width:980px){.beyond{grid-template-columns:1fr}.beyond .anh{max-width:420px;width:100%;margin:0 auto}}
+
+/* con số game Zalo ở mục cuối */
+.game{display:flex;align-items:center;gap:26px;margin:0 0 28px;padding:22px 26px;border:1px solid var(--chanh);border-radius:var(--r);background:var(--the);text-decoration:none;color:inherit;transition:transform .3s}
+.game:hover{transform:translateY(-2px)}
+.game strong{font:800 clamp(56px,7vw,96px)/.9 Urbanist;letter-spacing:-.05em;color:var(--chanh)}
+.game span{font-size:16.5px;line-height:1.5;color:#cfccc2;max-width:640px}
+.game span b{color:var(--chu)}
+.game i{display:block;margin-top:8px;font:italic 400 22px/1.2 'Instrument Serif';color:var(--chu)}
+@media (max-width:640px){.game{flex-direction:column;align-items:flex-start;gap:10px}}
 
 /* quy trình */
 .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
@@ -220,16 +220,6 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
       <p class="toi"><b>Why it matters for you:</b> a Remotion composition is a template by nature - swap the footage, captions and brand colours and the next client episode renders from the same file.</p>
     </div>
   </div>
-  <a class="beyond reveal" href="../tay-do/career-game/">
-    <div class="anh"><img src="../tay-do/career-game/img/after-top.jpg" alt="Career game home screen in the college's Zalo Mini App" loading="lazy"><img src="../tay-do/career-game/img/after-scroll.jpg" alt="" loading="lazy"></div>
-    <div class="info">
-      <div class="mono" style="color:var(--chanh)">Beyond video · same way of working</div>
-      <h3>A career game inside Zalo - 1,471 players in 6 weeks</h3>
-      <p>For Tay Do College I redesigned the Zalo Mini App home screen and designed a Tarot-style card game that matches high-school students to careers. Instead of a static mock-up, I built a working prototype with Claude - every screen, state and message - and the IT team shipped it from that spec. Live since Oct 27, 2026.</p>
-      <div class="tags"><span>Concept &amp; UX</span><span>Claude-built prototype</span><span>All copy</span><span>1,471 players</span></div>
-      <p class="toi"><b>Why it matters for you:</b> I direct Claude Code from brief to something real users touch - and hand off a spec other people can build from. <u>Read the case study →</u></p>
-    </div>
-  </a>
 
   <div class="steps reveal">
     <div class="step"><div class="mono">Step 1</div><h3>Brief</h3><p>Reference video + "same as X in A, different in B". Hook line, beat map, safe-zone rules written down before any code.</p></div>
@@ -249,9 +239,14 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
 </div></section>
 
 <section><div class="wrap">
-  <div class="shead reveal"><div class="so">05</div><div><h2>Toolkit</h2></div></div>
+  <div class="shead reveal"><div class="so">05</div><div><h2>Toolkit <em>&amp; beyond the edit</em></h2>
+    <p>Claude Code is how I edit now - CapCut is where I learned to cut, long before that. And I use Claude Code beyond video:</p></div></div>
+  <a class="game reveal" href="../tay-do/career-game/">
+    <strong>1,471</strong>
+    <span><b>players</b> of an interactive career-discovery game I designed and prototyped with Claude Code - live in Tay Do College's Zalo Mini App (as of Dec 2026).<i>Career Discovery Game →</i></span>
+  </a>
   <div class="tool reveal">
-    <span>Claude Code <i>daily, since Oct 2026</i></span><span>HTML / Canvas / CSS motion</span><span>three.js <i>3D</i></span><span>Swift + AVFoundation <i>render &amp; encode</i></span><span>Apple Vision <i>face, hand &amp; person tracking</i></span><span>Remotion <i>React video templates</i></span><span>Figma</span><span>CapCut</span><span>Kling · AI image &amp; video</span><span>Audio: loudness, ducking, beat maps</span>
+    <span>Claude Code <i>daily, since Oct 2026</i></span><span>HTML / Canvas / CSS motion</span><span>three.js <i>3D</i></span><span>Swift + AVFoundation <i>render &amp; encode</i></span><span>Apple Vision <i>face, hand &amp; person tracking</i></span><span>Remotion <i>React video templates</i></span><span>Figma</span><span>CapCut <i>my editor long before Claude</i></span><span>Kling · AI image &amp; video</span><span>Audio: loudness, ducking, beat maps</span>
   </div>
 </div></section>
 
@@ -262,8 +257,7 @@ footer .note{margin-top:60px;color:var(--mo);font-size:14px}
     <a href="mailto:luongthisang.11@gmail.com">luongthisang.11@gmail.com</a>
     <a href="https://www.linkedin.com/in/sangluong" target="_blank" rel="noopener">LinkedIn</a>
   </div>
-  <p class="note" style="margin-top:44px">Other work: <a href="../tay-do/career-game/">career game in Zalo</a> · <a href="../animals-asia/">Animals Asia</a> · <a href="../ai-training/">AI training slides</a></p>
-  <p class="note" style="margin-top:10px">Sang Luong · Lecturer in Multimedia Communication, Tay Do College, Can Tho · Videos shown are my own work.</p>
+  <p class="note">Sang Luong · Lecturer in Multimedia Communication, Tay Do College, Can Tho · Videos shown are my own work.</p>
 </div></footer>
 
 <script>
