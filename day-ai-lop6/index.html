@@ -8,11 +8,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --nen:#060920; --chu:#eef1ff; --muc:#0b0f2e; --cyan:#22e4ff; --lam:#7c5cff; --cam:#ff4fd8; --chanh:#b6ff3b; --vang:#ffd23f; --hong:#ff8fd8; --xam:#9aa3d6;
-  --bong:0 0 0 1px #ffffff12 inset,0 16px 40px #0009,0 0 28px #22e4ff26;
+  --nen:#eaf7ff; --chu:#1b2050; --muc:#141a44; --cyan:#0a7fd0; --lam:#7a4df0; --cam:#d9268c; --chanh:#a5ec6c; --vang:#ffd043; --hong:#ff8fd8; --xam:#56608f;
+  --bong:0 10px 26px #2a4a9024;
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{height:100%;overflow:hidden;background:#02030c;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--chu)}
+html,body{height:100%;overflow:hidden;background:#cfeeff;font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--chu)}
 #stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;background:var(--nen);overflow:hidden;color:var(--chu)}
 #nen{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 #nen .cuc{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:troi 18s ease-in-out infinite alternate}
@@ -114,7 +114,7 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 .cc .ic{flex:none;width:112px;height:112px;border-radius:30px;display:grid;place-items:center;box-shadow:0 0 26px currentColor}
 .cc svg{width:72px;height:72px;fill:none;stroke:var(--muc);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
 .cc h3{font-size:27px}
-.cc p{font-size:19px;line-height:1.35;color:#c4cbf2;margin-top:6px}
+.cc p{font-size:19px;line-height:1.35;color:#3a4373;margin-top:6px}
 .cc .the-so{font:700 15px 'JetBrains Mono';color:var(--cam);letter-spacing:.1em}
 #chitiet{position:absolute;inset:0;background:#02030ccc;backdrop-filter:blur(6px);display:grid;place-items:center;z-index:30;opacity:0;visibility:hidden;transition:.35s}
 #chitiet.mo{opacity:1;visibility:visible}
@@ -139,7 +139,7 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 .vai .the{padding:28px 24px;text-align:center}
 .vai .bieu{font-size:62px;line-height:1;filter:drop-shadow(0 0 16px #22e4ff66)}
 .vai h3{margin-top:14px;font-size:28px}
-.vai p{font-size:19px;color:#c4cbf2;margin-top:6px}
+.vai p{font-size:19px;color:#3a4373;margin-top:6px}
 .kiem{margin-top:40px;display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:start}
 .kiem .the{padding:28px 32px}
 .kiem li{list-style:none;position:relative;padding-left:46px;font-size:23px;margin-top:12px}
@@ -161,8 +161,8 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 .tukho .bieu{font-size:72px}
 .tukho h3{font-size:34px;margin-top:10px;line-height:1.2}
 .tukho .bang{font:700 17px 'JetBrains Mono';color:var(--cyan);letter-spacing:.06em;text-transform:uppercase;margin-top:14px}
-.tukho p{font-size:22px!important;color:#eef1ff!important;line-height:1.38}
-.tukho .vi{margin-top:16px;padding-top:16px;border-top:1.5px dashed #ffffff33;font-size:23px!important;color:#c4cbf2!important}
+.tukho p{font-size:22px!important;color:#1b2050!important;line-height:1.38}
+.tukho .vi{margin-top:16px;padding-top:16px;border-top:1.5px dashed #ffffff33;font-size:23px!important;color:#3a4373!important}
 
 /* câu hỏi lớn */
 .cauLon{position:absolute;left:90px;top:170px;width:780px}
@@ -204,8 +204,8 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 .th-cot p{font-size:21px;line-height:1.38;margin-top:4px}
 .th-cot .the.ql{background:var(--chanh);border-color:transparent;box-shadow:0 0 30px #b6ff3b66}
 .th-cot .the.ql p,.th-cot .the.ql .q{color:var(--muc)!important}
-.mota{position:absolute;left:90px;top:146px;width:740px;font-size:22px;font-weight:600;color:#c4cbf2;line-height:1.4}
-.bando{position:absolute;inset:0;background:#0d1a3a}
+.mota{position:absolute;left:90px;top:146px;width:740px;font-size:22px;font-weight:600;color:#3a4373;line-height:1.4}
+.bando{position:absolute;inset:0;background:#e4f6d8}
 .bando svg{position:absolute;inset:0}
 .xe{position:absolute;left:0;top:0;font-size:44px;offset-rotate:0deg;offset-distance:0%;transform:translate(-50%,-50%) scaleX(-1)}
 .on .xe.chay{animation:chay 5s ease-in-out infinite}
@@ -226,7 +226,7 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 .dau-x{position:absolute;left:40px;bottom:34px;font-weight:900;font-size:30px;color:var(--cam);border:4px solid var(--cam);border-radius:16px;padding:8px 18px;transform:rotate(-8deg);background:#0a0f33;box-shadow:0 0 24px #ff4fd888}
 .ghimp{font-size:15px;font-weight:700;color:var(--xam)}
 .vid{position:absolute;inset:0;background:#0a0f33;display:flex;align-items:center;justify-content:center;gap:40px}
-.dt{width:300px;height:520px;border-radius:44px;background:#02030c;border:4px solid #c4cbf2;padding:16px;position:relative;box-shadow:0 0 50px #7c5cff66}
+.dt{width:300px;height:520px;border-radius:44px;background:#02030c;border:4px solid #3a4373;padding:16px;position:relative;box-shadow:0 0 50px #7c5cff66}
 .dt .man{position:absolute;inset:16px;border-radius:30px;overflow:hidden;background:linear-gradient(160deg,var(--cam),var(--lam) 60%,#0c1136);animation:doi 3s infinite}
 @keyframes doi{33%{filter:hue-rotate(60deg)}66%{filter:hue-rotate(-60deg)}}
 .dt .man::after{content:"▶";position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);font-size:64px;color:#fffd}
@@ -248,7 +248,7 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 .dong:hover{border-color:var(--cyan)}
 .dong .so{width:48px;height:48px;border-radius:14px;background:var(--cyan);color:var(--muc);display:grid;place-items:center;font-size:21px}
 .dong p{font-size:20.5px;line-height:1.35;font-weight:600}
-.dong .giai{display:block;font-size:17.5px;font-weight:600;color:#c4cbf2;max-height:0;overflow:hidden;transition:max-height .5s,margin .5s}
+.dong .giai{display:block;font-size:17.5px;font-weight:600;color:#3a4373;max-height:0;overflow:hidden;transition:max-height .5s,margin .5s}
 .dong.mo .giai{max-height:80px;margin-top:6px}
 .dong .huy{justify-self:end;width:86px;height:64px;border-radius:18px;border:2px solid #ffffff55;display:grid;place-items:center;font:900 34px 'Be Vietnam Pro';background:#ffffff10;transition:transform .5s cubic-bezier(.2,.9,.25,1.4)}
 .dong.mo .huy{transform:rotate(-8deg) scale(1.1)}
@@ -273,11 +273,102 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 .ket .ba{display:flex;flex-direction:column;gap:18px;margin-top:40px;max-width:820px}
 .ket .ba div{display:flex;gap:18px;align-items:center;font-size:26px;font-weight:700}
 .ket .ba b{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:28px;color:var(--muc);box-shadow:0 0 20px currentColor}
+
+.cho-ai{margin-top:26px;max-width:720px;font-size:25px;font-weight:600;color:#fff}
+/* chỗ cho câu đầy đủ, dễ hiểu */
+.dan-ai{margin-top:22px;font-size:25px;color:#3a4373;max-width:1380px}.dan-ai b{color:#fff}
+.cauhoi{top:150px;gap:18px}.cauhoi p{font-size:23px;line-height:1.42}
+.cc{height:232px}.cc p{font-size:20px;line-height:1.4}
+.hoc .the{min-height:170px}.hoc-chot p{font-size:24px}
+.traloi{top:535px}
+.tukho .the{min-height:0;padding:28px 26px}.tukho .vi{font-size:22px!important}.tukho .vi b{color:#fff}
+.khau{top:262px}.k{height:312px}.k h3{font-size:23px}.k p{font-size:19px;line-height:1.35;color:#3a4373}.k.sang p{color:var(--muc)}
+.ngoac{top:632px}
+.mota{top:106px;font-size:21px}.th-cot{top:104px;gap:14px}
+.vai p{font-size:20px}
+
+/* ===== NỀN SÁNG, NHIỀU MÀU ===== */
+#stage{background:linear-gradient(180deg,#cdeeff 0,#eefaff 45%,#fffbe9 100%)}
+#nen .cuc{opacity:.6}
+#nen .nui{position:absolute;left:0;bottom:0;width:100%;height:230px;opacity:.75}
+.kick,.mark-b,.mark-c,.hoc .nhan,.hoc .nhan.may,.hoc .mt{text-shadow:none}
+.mark{background-image:linear-gradient(90deg,#0a7fd0,#7a4df0 50%,#e0359a,#0a7fd0);filter:none}
+.the{background:#fffffff2;border:3px solid #8fd0ff}
+.chip{background:#fff;border-color:#8fd0ff;box-shadow:none}
+.robot::after{border:3px solid #ffd043}
+#nut button,.btn{background:#fff;color:var(--cyan);box-shadow:0 4px 12px #2a4a9030}
+#nut button:hover,.btn:hover{background:#e2f3ff}
+#dongho{box-shadow:0 6px 18px #7a4df055;background:linear-gradient(90deg,#6a45e8,#d9268c)}
+#tien{box-shadow:none}
+.so,.muctieu .the>.so,.cauhoi .the .so,.dong .so,.vd li::before{color:#fff!important}
+.vd .mau li::before,.vd .xanh li::before{color:var(--muc)!important}
+.k .so[style*="#fff"]{color:var(--muc)!important}
+.sang{background:var(--chanh)}
+.muctieu .the:nth-child(1),.vai .the:nth-child(4n+1),.pa:nth-child(1),.luoi6 .the:nth-child(6n+1){background:#ffe6f3;border-color:#ff9fcf}
+.muctieu .the:nth-child(2),.vai .the:nth-child(4n+2),.pa:nth-child(3),.luoi6 .the:nth-child(6n+2){background:#e0f3ff;border-color:#7cc8ff}
+.vai .the:nth-child(4n+3),.pa:nth-child(2),.luoi6 .the:nth-child(6n+3){background:#e6fbd6;border-color:#9bdc6b}
+.vai .the:nth-child(4n+4),.luoi6 .the:nth-child(6n+4){background:#fff3c9;border-color:#ffce4a}
+.luoi6 .the:nth-child(6n+5){background:#dcfaf0;border-color:#5fd6b0}
+.luoi6 .the:nth-child(6n+6){background:#eee6ff;border-color:#b79bff}
+.cc:hover{box-shadow:0 14px 30px #2a4a9040}
+.cc .ic,#chitiet .ic{box-shadow:none!important}
+.vai .bieu,.hoc-chot,.k .so,.ket .ba b,.pa .chu,.th-cot .the.ql,.muctieu .the>.so{filter:none!important;box-shadow:none!important}
+.vai p,.cc p{color:#2c3565}
+.chuong .so-lon{-webkit-text-stroke:0;background:linear-gradient(120deg,#0a9bea,#7a4df0 45%,#f0359f 75%,#ff9a1a);-webkit-background-clip:text;background-clip:text;filter:none}
+.loa{background:linear-gradient(180deg,#ff8ac6,#7a4df0);border-color:#fff;box-shadow:0 14px 34px #7a4df055}
+.loa::before{background:linear-gradient(180deg,#d6f2ff,#fff4cf)}
+.loa::after{filter:none}.song{box-shadow:none}
+.bong-noi.hoi{border:3px solid #ffd043;box-shadow:var(--bong)}
+.bong-noi.dap{left:130px;background:linear-gradient(90deg,#6a45e8,#d9268c);box-shadow:var(--bong)}
+.pa .cot{background:#0000001a}.pa .cot i{box-shadow:none}
+.hoc .nhan{color:#c2410c}.hoc .nhan.may{color:var(--cyan)}
+.hoc .the[data-s="1"]{background:#fff3c9;border-color:#ffce4a}
+.hoc .the[data-s="2"]{background:#e0f3ff;border-color:#7cc8ff}
+.hoc-chot{border-color:#6fc93a;margin-top:0;padding:16px 28px;max-width:1290px}
+.kiem li::before{background:#2f9e3f;border-color:#2f9e3f;color:#fff}
+.kiem .hoi,.vd .mau,.vd .xanh{color:#fff}
+.kiem .hoi,.vd .mau{background:linear-gradient(135deg,#6a45e8,#d9268c)}
+.vd .xanh{background:linear-gradient(135deg,#0873b0,#6a45e8)}
+.tukho p,.tukho p.vi{color:#2c3565!important}.tukho .vi{border-top-color:#1b205033}
+.tukho .vi b,.dan-ai b,.cho-ai{color:var(--chu)}
+.k:nth-of-type(1){background:#ffe6f3;border-color:#ff9fcf}.k:nth-of-type(2){background:#fff3c9;border-color:#ffce4a}.k:nth-of-type(3){background:#e0f3ff;border-color:#7cc8ff}.k:nth-of-type(4){background:#eee6ff;border-color:#b79bff}
+.khau svg.mui path{filter:none!important}.ngoac .vach{box-shadow:none}
+.ghiVong{background:none}
+.chot{background:linear-gradient(135deg,#6a45e8,#a836c9 55%,#d9268c);box-shadow:0 16px 40px #7a4df044;top:150px}
+.chot .y div{background:#ffffff24}.chot .sticker{box-shadow:none}
+.chat,.vid{background:#eef5ff}
+.chat .tieude{border-bottom-color:#8fb4dd}
+.msg.toi{background:linear-gradient(90deg,#6a45e8,#d9268c)}
+.msg.may{background:#fff;border-color:#8fd0ff}
+.dau-x{background:#fff;box-shadow:none}.sgk{box-shadow:var(--bong)}
+.dt{box-shadow:0 14px 34px #7a4df055}
+.ben .o,.ben .o.vo{background:#fff;box-shadow:none}
+.th-cot .the:nth-child(1){background:#e0f3ff;border-color:#7cc8ff}.th-cot .the:nth-child(2){background:#fff3c9;border-color:#ffce4a}.th-cot .the:nth-child(4){background:#ffe6f3;border-color:#ff9fcf}
+.th-cot .the.ql{border-color:#6fc93a}
+.dong{background:#fff;border-color:#a9d8ff}
+.dong .huy{border-color:#1b205040;background:#f2f6ff}
+.dong.mo.D{background:#e9fbdc;border-color:#6fc93a;box-shadow:none}.dong.mo.S{background:#ffe9f4;border-color:#f07ab8;box-shadow:none}
+#chitiet{background:#2a4a9066}#chitiet>.the{background:#fff;border-color:#7cc8ff}
+#chitiet .buoc b{color:#fff;box-shadow:none}#chitiet .dk{box-shadow:none}
+#chitiet .dong{display:block;min-height:0;padding:0;border-radius:50%}
+.canh{background:#fff}
+#chan{color:#2c3565}
+/* chỉnh chỗ chật */
+.cauhoi{top:176px;gap:14px}.cauhoi .the{padding:15px 24px}
+.hoc{margin-top:16px}.hoc .the{min-height:160px;margin-bottom:14px;padding:14px 18px}.hoc .mt{margin-bottom:14px}
+.vai{margin-top:26px}.kiem{margin-top:24px}.kiem .the{padding:20px 28px}.kiem li{font-size:22px;margin-top:9px;line-height:1.38}
+.tukho{margin-top:24px!important}.tukho .bieu{font-size:54px}.tukho .the{padding:22px 24px}
+.tukho + .hoc-chot{margin-top:20px!important}
+#chan .so{color:#2c3565!important}
+#nen .nui{opacity:1}
+.tukho + .hoc-chot{background:var(--chanh)}
+.muctieu[style] .the>.so{background:#fff;border:3px solid #ffce4a}
 </style>
 </head>
 <body>
 <div id="stage">
-<div id="nen"><div class="cuc" style="width:700px;height:700px;left:-200px;top:-200px;background:#7c5cff"></div><div class="cuc" style="width:600px;height:600px;right:-150px;top:200px;background:#0fb6d6;animation-delay:-6s"></div><div class="cuc" style="width:500px;height:500px;left:500px;bottom:-250px;background:#ff4fd8;opacity:.35;animation-delay:-12s"></div><div class="luoi"></div><div class="quet"></div></div>
+<div id="nen"><div class="cuc" style="width:620px;height:620px;right:-160px;top:-220px;background:#ffe27a"></div><div class="cuc" style="width:560px;height:560px;left:-200px;top:180px;background:#ffc4e4;animation-delay:-6s"></div><div class="cuc" style="width:560px;height:560px;left:560px;top:260px;background:#c9f5c4;animation-delay:-12s"></div>
+<svg class="nui" viewBox="0 0 1600 260" preserveAspectRatio="none"><path fill="#bfe9ff" d="M0 150 L180 40 L330 130 L520 20 L720 140 L900 50 L1090 150 L1290 30 L1450 120 L1600 60 V260 H0Z"/><path fill="#b5ecc0" d="M0 190 Q200 90 420 170 T860 160 T1250 170 T1600 130 V260 H0Z"/><path fill="#8fdd9b" d="M0 225 Q260 160 560 215 T1120 210 T1600 190 V260 H0Z"/></svg></div>
 <canvas id="hat" width="1600" height="900"></canvas>
 <div id="tien"></div>
 
@@ -288,6 +379,7 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <div class="sub a" style="--d:2">
     <span class="chip">🧠 6.A1.1</span><span class="chip">🤝 6.A1.2</span><span class="chip">⏱ 2 tiết</span>
   </div>
+  <p class="a cho-ai" style="--d:3">Bài giảng soạn cho nhóm học sinh dân tộc thiểu số ở một trường THCS vùng núi Thanh Hoá</p>
   <div class="robot a" style="--d:5">🤖</div>
   <div class="vao a" style="--d:4">Bấm <b>→</b> hoặc <b>Space</b> để bắt đầu · rê chuột vào chữ AI thử xem</div>
 </section>
@@ -296,14 +388,15 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 <section class="slide">
   <div class="kick a">Hôm nay em sẽ</div>
   <h2 class="a" style="--d:1">Học xong bài này, em <span class="mark">làm được</span> gì?</h2>
+  <p class="a dan-ai" style="--d:1"><b>AI</b> đọc là “ây ai”, tiếng Việt gọi là <b>trí tuệ nhân tạo</b>. Em cứ hiểu đơn giản: đó là máy được con người dạy để biết nghe, biết nhìn, biết trả lời hoặc gợi ý cho mình.</p>
   <div class="muctieu">
     <div class="the a" style="--d:2"><div class="so">1</div>
       <h3>AI là do <span class="mark-c">con người làm ra</span></h3>
-      <p>Em hiểu: AI không tự nhiên mà có. Con người làm ra AI, dạy cho AI và bảo AI làm việc. Em kể được 2 cái máy AI và việc con người đã làm để có nó.</p>
+      <p>AI không tự nhiên mà có. Phải có người nghĩ ra, làm ra và dạy cho nó, giống như cái nhà sàn phải có người dựng thì mới có.<br><br>Học xong, em kể được tên 2 cái máy có AI và nói được con người đã làm những việc gì để có nó.</p>
     </div>
     <div class="the a" style="--d:3"><div class="so">2</div>
       <h3>AI chỉ là <span class="mark-b">người giúp việc</span></h3>
-      <p>Em hiểu: máy chỉ giúp mình. Người quyết định cuối cùng là con người - và người quyết định phải chịu trách nhiệm.</p>
+      <p>Máy chỉ giúp mình một phần việc. Có làm theo lời máy hay không là do con người chọn.<br><br>Học xong, em nói được vì sao ai là người chọn thì người đó phải chịu trách nhiệm về việc mình làm.</p>
     </div>
   </div>
 </section>
@@ -327,35 +420,35 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
     <div class="bong-noi dap a" style="--d:5">📱 “Chiều nay có thể có mưa rào…”</div>
   </div>
   <div class="cauhoi">
-    <p class="a" style="--d:4;font-weight:700;color:var(--xam)">Minh thắc mắc: điện thoại tự biết, hay có ai đã dạy cho nó?</p>
-    <div class="the st" data-s="1"><div class="so">1</div><p>Theo em, điện thoại trả lời được là <b>nhờ đâu</b>? <br><b>A.</b> Nó tự nghĩ ra, không cần ai. <b>B.</b> Có người làm ra và dạy cho nó. <b>C.</b> Em chưa biết.</p></div>
-    <div class="the st" data-s="2"><div class="so">2</div><p>Ở nhà, ở bản, em đã thấy <b>cái máy nào</b> biết nói, biết trả lời hay biết gợi ý chưa? <span style="color:var(--xam)">(điện thoại, ti vi…)</span></p></div>
-    <div class="the st sang" data-s="3" style="background:var(--vang);border-color:transparent"><div class="so">3</div><p><b>Hôm nay mình tìm hiểu:</b> Ai đã làm ra và điều khiển những cái máy như vậy?</p></div>
+    <p class="a" style="--d:4;font-weight:700;color:var(--xam)">Minh ngạc nhiên lắm. Điện thoại nằm trong túi áo của bố, có nhìn thấy trời đâu mà biết chiều nay mưa? Nó tự biết, hay đã có ai dạy cho nó?</p>
+    <div class="the st" data-s="1"><div class="so">1</div><p>Theo em, điện thoại trả lời được câu hỏi của Minh là <b>nhờ đâu</b>? <br><b>A.</b> Điện thoại tự nghĩ ra, không cần ai dạy. <br><b>B.</b> Có người làm ra nó và dạy cho nó. <br><b>C.</b> Em chưa biết.</p></div>
+    <div class="the st" data-s="2"><div class="so">2</div><p>Ở nhà hoặc ở bản, em đã thấy <b>cái máy nào</b> biết nói, biết trả lời câu hỏi, hay tự tìm video cho mình xem chưa? <span style="color:var(--xam)">Ví dụ: điện thoại của bố mẹ, ti vi nhà hàng xóm…</span></p></div>
+    <div class="the st sang" data-s="3" style="background:var(--vang);border-color:transparent"><div class="so">3</div><p><b>Hôm nay mình cùng tìm hiểu:</b> Ai đã làm ra những cái máy như vậy? Ai là người bảo chúng làm việc?</p></div>
   </div>
 </section>
 
 <!-- 5. GIƠ TAY -->
 <section class="slide" id="sl-binhchon">
   <div class="kick a">Cả lớp cùng giơ tay</div>
-  <h2 class="a" style="--d:1">Điện thoại trả lời được là nhờ đâu? <span style="color:var(--xam);font-size:30px;font-weight:600">- chưa xét đúng sai</span></h2>
+  <h2 class="a" style="--d:1">Điện thoại trả lời được là nhờ đâu? <span style="color:var(--xam);font-size:30px;font-weight:600"><br>Em cứ chọn theo ý mình, cô chưa nói đúng hay sai</span></h2>
   <div class="binhchon">
     <div class="the pa a" style="--d:2" data-pa="0">
       <div class="chu" style="background:var(--cam);box-shadow:0 0 24px var(--cam)">A</div>
-      <p>Nó tự nghĩ ra, không cần ai.</p>
+      <p>Điện thoại tự nghĩ ra câu trả lời, không cần ai dạy.</p>
       <div class="ngon">☝️ giơ 1 ngón tay</div>
       <div class="cot"><i style="background:var(--cam);color:var(--cam)"></i></div>
       <div class="dem"><button class="btn" data-d="-1">−</button><span class="n">0</span><button class="btn" data-d="1">+</button></div>
     </div>
     <div class="the pa a" style="--d:3" data-pa="1">
       <div class="chu" style="background:var(--chanh);box-shadow:0 0 24px var(--chanh)">B</div>
-      <p>Có người làm ra và dạy cho nó.</p>
+      <p>Có người làm ra điện thoại và dạy cho nó cách trả lời.</p>
       <div class="ngon">✌️ giơ 2 ngón tay</div>
       <div class="cot"><i style="background:var(--chanh);color:var(--chanh)"></i></div>
       <div class="dem"><button class="btn" data-d="-1">−</button><span class="n">0</span><button class="btn" data-d="1">+</button></div>
     </div>
     <div class="the pa a" style="--d:4" data-pa="2">
       <div class="chu" style="background:var(--cyan);box-shadow:0 0 24px var(--cyan)">C</div>
-      <p>Em chưa biết.</p>
+      <p>Em chưa biết. Em sẽ tìm câu trả lời trong bài học hôm nay.</p>
       <div class="ngon">🤟 giơ 3 ngón tay</div>
       <div class="cot"><i style="background:var(--cyan);color:var(--cyan)"></i></div>
       <div class="dem"><button class="btn" data-d="-1">−</button><span class="n">0</span><button class="btn" data-d="1">+</button></div>
@@ -378,20 +471,20 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <h2 class="a" style="--d:1">Máy AI cũng <span class="mark">học</span> - giống như em học</h2>
   <div class="hoc">
     <div class="nhan st" data-s="1">🧒 Em học</div>
-    <div class="the st" data-s="1"><span class="bieu">👵</span><p>Bà chỉ: “Đây là rau dớn, ăn được. Đây là <b>lá ngón</b> - độc, không được hái!”</p></div>
+    <div class="the st" data-s="1"><span class="bieu">👵</span><p>Bà dẫn em lên nương, chỉ từng cây: “Đây là rau dớn, nấu ăn được. Còn đây là <b>lá ngón</b>, rất độc, không được hái!”</p></div>
     <div class="mt st" data-s="1">➜</div>
-    <div class="the st" data-s="1"><span class="bieu">🔁</span><p>Bà chỉ đi chỉ lại <b>nhiều lần</b>, nhiều cây khác nhau.</p></div>
+    <div class="the st" data-s="1"><span class="bieu">🔁</span><p>Lần nào đi bà cũng chỉ lại, cho em xem <b>rất nhiều cây</b>. Em gọi nhầm tên cây thì bà sửa ngay.</p></div>
     <div class="mt st" data-s="1">➜</div>
-    <div class="the st" data-s="1"><span class="bieu">🌿</span><p>Em <b>tự nhận ra</b> cây nào ăn được, cây nào độc.</p></div>
+    <div class="the st" data-s="1"><span class="bieu">🌿</span><p>Về sau, gặp cây đó ở chỗ khác, em <b>vẫn nhận ra</b> cây nào ăn được, cây nào độc.</p></div>
 
     <div class="nhan may st" data-s="2">🤖 Máy học</div>
-    <div class="the st" data-s="2"><span class="bieu">🧑‍💻</span><p>Người cho máy xem <b>hàng nghìn</b> tấm ảnh, câu nói, ví dụ.</p></div>
+    <div class="the st" data-s="2"><span class="bieu">🧑‍💻</span><p>Muốn máy biết rau dớn, người ta cho nó xem <b>hàng nghìn tấm ảnh</b> và ghi rõ: ảnh này là rau dớn, ảnh kia là lá ngón.</p></div>
     <div class="mt st" data-s="2">➜</div>
-    <div class="the st" data-s="2"><span class="bieu">🔁</span><p>Máy luyện đi luyện lại. Sai thì <b>người chỉ lại</b>.</p></div>
+    <div class="the st" data-s="2"><span class="bieu">🔁</span><p>Máy nhìn ảnh rồi tập đoán tên cây, đoán <b>rất nhiều lần</b>. Đoán sai thì con người sửa cho nó.</p></div>
     <div class="mt st" data-s="2">➜</div>
-    <div class="the st" data-s="2"><span class="bieu">💡</span><p>Máy nhận ra được, trả lời được <b>một số việc</b>.</p></div>
+    <div class="the st" data-s="2"><span class="bieu">💡</span><p>Về sau, xem một tấm ảnh mới, máy <b>đoán được</b> đó là cây gì. Nhưng có lúc nó vẫn đoán nhầm.</p></div>
   </div>
-  <div class="the hoc-chot st sang" data-s="3"><p>AI là cái máy được <b>con người dạy</b> để làm một vài việc: nghe, nhìn, nói, gợi ý. <br>Không có người dạy thì máy <b>không biết gì cả</b>.</p></div>
+  <div class="the hoc-chot st sang" data-s="3"><p>AI là máy được <b>con người dạy</b> để làm một vài việc như nghe, nhìn, trả lời câu hỏi hoặc gợi ý. Không có người dạy thì máy không biết cây nào là rau, cây nào là lá độc. <br>Máy vẫn có thể nhầm, nên em <b>không được hái ăn một cây lạ chỉ vì điện thoại bảo ăn được</b>. Hãy hỏi bà, hỏi bố mẹ trước.</p></div>
 </section>
 
 <!-- 7. 6 THẺ -->
@@ -406,16 +499,16 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <div class="kick a">Phiếu học tập số 1 · Nhóm</div>
   <h2 class="a" style="--d:1">Mỗi bạn một vai - <span class="mark">sang thẻ thứ hai thì đổi vai</span></h2>
   <div class="vai">
-    <div class="the a" style="--d:2"><div class="bieu">📖</div><h3>Đọc</h3><p>Đọc to thẻ cho cả nhóm nghe</p></div>
-    <div class="the a" style="--d:3"><div class="bieu">✍️</div><h3>Ghi</h3><p>Ghi câu trả lời vào phiếu</p></div>
-    <div class="the a" style="--d:4"><div class="bieu">🔍</div><h3>Xem đủ ý chưa</h3><p>Dò lại phiếu theo 3 ý bên dưới</p></div>
-    <div class="the a" style="--d:5"><div class="bieu">📣</div><h3>Báo cáo</h3><p>Nói cho cả lớp nghe</p></div>
+    <div class="the a" style="--d:2"><div class="bieu">📖</div><h3>Đọc</h3><p>Đọc to, đọc chậm từng câu trên thẻ để cả nhóm cùng nghe</p></div>
+    <div class="the a" style="--d:3"><div class="bieu">✍️</div><h3>Ghi</h3><p>Viết câu trả lời mà cả nhóm đã thống nhất vào phiếu</p></div>
+    <div class="the a" style="--d:4"><div class="bieu">🔍</div><h3>Xem đủ ý chưa</h3><p>So phiếu của nhóm với 3 ý bên dưới, thiếu ý nào thì nhắc bạn</p></div>
+    <div class="the a" style="--d:5"><div class="bieu">📣</div><h3>Báo cáo</h3><p>Đứng lên nói cho cả lớp nghe nhóm mình đã viết gì</p></div>
   </div>
   <div class="kiem">
     <div class="the a" style="--d:6"><h3>Phiếu đủ 3 ý là đạt ✅</h3>
-      <ul><li>Kể được <b>2 việc</b> con người đã làm để có cái máy</li><li>Khi dùng máy: <b>ai bấm, ai bảo</b> máy làm?</li><li>Vì sao máy <b>không tự làm một mình</b> được?</li></ul>
+      <ul><li>Nhóm kể được <b>2 việc con người đã làm</b> để có cái máy trên thẻ</li><li>Nhóm nói được khi dùng máy thì <b>ai là người bấm, ai là người hỏi</b></li><li>Nhóm giải thích được vì sao máy <b>không thể tự làm hết một mình</b></li></ul>
     </div>
-    <div class="the hoi a" style="--d:7"><div class="kick" style="color:var(--vang)">Câu hỏi gợi mở</div><p style="margin-top:12px">“Nếu không có ai dạy cho máy, máy có làm được việc không?”</p></div>
+    <div class="the hoi a" style="--d:7"><div class="kick" style="color:var(--vang)">Câu hỏi gợi mở</div><p style="margin-top:12px">“Nếu chưa từng có ai chỉ cho em cây rau dớn, em có nhận ra nó không? Vậy nếu không có ai dạy cho máy, máy có làm được việc không?”</p></div>
   </div>
 </section>
 
@@ -424,26 +517,26 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <div class="kick a">Câu hỏi then chốt</div>
   <div class="cauLon a" style="--d:1"><h2>Có cái máy AI nào <span class="mark">tự nhiên mà có</span>, tự làm việc mà không cần ai bật, ai dạy, ai sửa không?</h2></div>
   <div class="the traloi st sang" data-s="1" style="background:var(--chanh);border-color:transparent">
-    <p><b>Không.</b> Cái máy nào cũng do con người làm ra: có người dạy, người thử, người sửa chỗ sai. Khi dùng, phải có người bật máy và bảo máy làm. <b>Điện thoại của bố Minh cũng vậy!</b></p>
+    <p><b>Không có cái nào như vậy.</b> Cái nhà sàn phải có người đốn gỗ, dựng cột mới thành nhà. Máy AI cũng thế: phải có người làm ra, dạy cho nó, cho nó làm thử rồi sửa chỗ sai. Làm xong rồi, vẫn phải có người bật máy và hỏi thì nó mới trả lời. <b>Điện thoại của bố Minh cũng vậy!</b></p>
   </div>
 </section>
 
 <!-- 9b. TỪ KHÓ -->
 <section class="slide">
   <div class="kick a">Từ khó · nói cho dễ</div>
-  <h2 class="a" style="--d:1">Bốn từ người lớn hay nói về AI</h2>
+  <h2 class="a" style="--d:1">Bốn từ em sẽ hay nghe khi người lớn nói về AI</h2>
   <div class="vai tukho" style="margin-top:46px">
-    <div class="the a" style="--d:2"><div class="bieu">🗂️</div><div class="bang">Dữ liệu</div><h3>Thật nhiều ví dụ</h3><p class="vi">Như bà chỉ cho em xem thật nhiều cây rau.</p></div>
-    <div class="the a" style="--d:3"><div class="bieu">📜</div><div class="bang">Lập trình</div><h3>Viết lời dặn cho máy</h3><p class="vi">Như mẹ dặn: “Thấy lá ngón thì không được hái.”</p></div>
-    <div class="the a" style="--d:4"><div class="bieu">🔁</div><div class="bang">Huấn luyện</div><h3>Cho máy luyện nhiều lần</h3><p class="vi">Như em tập đan gùi nhiều lần mới đan đẹp.</p></div>
-    <div class="the a" style="--d:5"><div class="bieu">🛠️</div><div class="bang">Sửa lỗi</div><h3>Thấy sai thì chỉ lại</h3><p class="vi">Như bà sửa cho em khi em hái nhầm cây.</p></div>
+    <div class="the a" style="--d:2"><div class="bieu">🗂️</div><div class="bang">Dữ liệu</div><h3>Thật nhiều ví dụ</h3><p class="vi">Muốn em biết rau dớn, bà chỉ cho em xem nhiều cây. Muốn máy biết rau dớn, người ta cho nó xem thật nhiều ảnh. Những tấm ảnh đó gọi là <b>dữ liệu</b>.</p></div>
+    <div class="the a" style="--d:3"><div class="bieu">📜</div><div class="bang">Lập trình</div><h3>Viết lời dặn cho máy</h3><p class="vi">Mẹ dặn em: “Thấy trời sắp mưa thì cất thóc vào nhà.” Người làm máy cũng viết sẵn lời dặn như thế, máy cứ theo đó mà làm. Viết lời dặn cho máy gọi là <b>lập trình</b>.</p></div>
+    <div class="the a" style="--d:4"><div class="bieu">🔁</div><div class="bang">Huấn luyện</div><h3>Cho máy tập nhiều lần</h3><p class="vi">Em tập đan gùi, cái đầu tiên còn méo, đan nhiều lần mới đẹp. Máy cũng phải tập đi tập lại rất nhiều lần mới làm đúng. Việc đó gọi là <b>huấn luyện</b>.</p></div>
+    <div class="the a" style="--d:5"><div class="bieu">🛠️</div><div class="bang">Sửa lỗi</div><h3>Thấy sai thì chỉ lại</h3><p class="vi">Em gọi nhầm tên cây, bà nói lại cho đúng. Máy trả lời sai, con người cũng phải tìm ra chỗ sai rồi dạy lại cho nó. Việc đó gọi là <b>sửa lỗi</b>.</p></div>
   </div>
-  <div class="the hoc-chot a" style="--d:6;margin-top:34px"><p>👉 Cả bốn việc này đều do <b>con người</b> làm cho máy.</p></div>
+  <div class="the hoc-chot a" style="--d:6;margin-top:34px"><p>👉 Cả bốn việc này máy không tự làm được, đều phải có <b>con người</b> làm cho nó.</p></div>
 </section>
 
 <!-- 10. 5 KHÂU -->
 <section class="slide" id="sl-khau">
-  <div class="kick a">Sơ đồ 5 bước · chép vào vở</div>
+  <div class="kick a">Sơ đồ 5 bước · ví dụ: làm một cái máy nhận ra tên cây rau</div>
   <h2 class="a" style="--d:1">Bước nào cũng <span class="mark">có con người</span></h2>
   <div class="khau">
     <svg class="mui" viewBox="0 0 1420 300" preserveAspectRatio="none">
@@ -453,12 +546,12 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
       <path data-s="5" d="M1125 146 L1167 146 M1155 134 L1169 146 L1155 158"/>
       <path class="vong" data-s="6" d="M1012 38 C 1000 -40, 520 -40, 420 34 M404 22 L420 36 L436 22"/>
     </svg>
-    <div class="the k st" data-s="1" style="left:0"><span class="bieu">🎯</span><div class="so" style="background:var(--cyan)">1</div><h3>Nghĩ xem máy cần làm việc gì</h3></div>
-    <div class="the k st" data-s="2" style="left:295px"><span class="bieu">🗂️</span><div class="so" style="background:var(--cyan)">2</div><h3>Gom thật nhiều ví dụ</h3></div>
-    <div class="the k st" data-s="3" style="left:590px"><span class="bieu">💻</span><div class="so" style="background:var(--cyan)">3</div><h3>Dạy cho máy</h3></div>
-    <div class="the k st" data-s="4" style="left:885px"><span class="bieu">🛠️</span><div class="so" style="background:var(--cyan)">4</div><h3>Thử và sửa chỗ sai</h3></div>
-    <div class="the k st sang" data-s="5" style="left:1180px;background:var(--chanh);border-color:transparent"><span class="bieu">🎮</span><div class="so" style="background:#fff;color:var(--muc)">5</div><h3>Người dùng bảo máy làm, tự quyết định</h3></div>
-    <div class="ghiVong st" data-s="6">↺ sai thì sửa, sửa nhiều lần</div>
+    <div class="the k st" data-s="1" style="left:0"><span class="bieu">🎯</span><div class="so" style="background:var(--cyan)">1</div><h3>Nghĩ xem máy cần làm việc gì</h3><p>Máy phải nhìn ảnh rồi nói được tên cây.</p></div>
+    <div class="the k st" data-s="2" style="left:295px"><span class="bieu">🗂️</span><div class="so" style="background:var(--cyan)">2</div><h3>Gom thật nhiều ví dụ</h3><p>Chụp hàng nghìn ảnh cây, ghi tên vào từng ảnh.</p></div>
+    <div class="the k st" data-s="3" style="left:590px"><span class="bieu">💻</span><div class="so" style="background:var(--cyan)">3</div><h3>Dạy cho máy</h3><p>Cho máy xem ảnh, tập đoán tên cây nhiều lần.</p></div>
+    <div class="the k st" data-s="4" style="left:885px"><span class="bieu">🛠️</span><div class="so" style="background:var(--cyan)">4</div><h3>Thử rồi sửa chỗ sai</h3><p>Đưa ảnh mới cho máy đoán. Đoán nhầm thì dạy lại.</p></div>
+    <div class="the k st sang" data-s="5" style="left:1180px;background:var(--chanh);border-color:transparent"><span class="bieu">🎮</span><div class="so" style="background:#fff;color:var(--muc)">5</div><h3>Em hỏi máy, rồi tự quyết định</h3><p>Em chụp cây hỏi máy, rồi hỏi lại bà trước khi hái.</p></div>
+    <div class="ghiVong st" data-s="6">↺ máy còn sai thì quay lại dạy tiếp</div>
   </div>
   <div class="ngoac st" data-s="7" style="left:90px;width:1117px"><div class="vach"></div><p>🔧 Bốn bước đầu: con người <span class="mark-c">LÀM RA</span> cái máy</p></div>
   <div class="ngoac st" data-s="7" style="left:1270px;width:240px"><div class="vach"></div><p>🙋 Bước 5: con người <span class="mark-b">DÙNG</span> máy</p></div>
@@ -469,11 +562,11 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <div class="chot a">
     <div class="sticker">Ghi<br>vào vở<br>✏️</div>
     <div class="kick">Kiến thức chốt · Tiết 1</div>
-    <h2>AI là cái máy do con người làm ra và dạy cho, để làm một việc nhất định.</h2>
+    <h2>AI là máy do con người làm ra và dạy cho, để giúp con người làm một vài việc.</h2>
     <div class="y">
-      <div class="a" style="--d:2"><b>🧑‍💻</b>Con người nghĩ việc cho máy, gom ví dụ, dạy máy, thử và sửa chỗ sai.</div>
-      <div class="a" style="--d:3"><b>🎮</b>Khi dùng, con người bật máy, bảo máy làm, chọn cách cho máy chạy.</div>
-      <div class="a" style="--d:4"><b>🚫</b>AI không tự nhiên mà có. AI không tự làm một mình được.</div>
+      <div class="a" style="--d:2"><b>🧑‍💻</b>Con người nghĩ ra việc cho máy làm, gom thật nhiều ví dụ, dạy máy, cho máy làm thử rồi sửa những chỗ nó làm sai.</div>
+      <div class="a" style="--d:3"><b>🎮</b>Khi dùng, con người là người bật máy, hỏi máy, bảo máy làm và tắt máy khi không cần nữa.</div>
+      <div class="a" style="--d:4"><b>🚫</b>AI không tự nhiên mà có như cây mọc trên rừng. Không có con người thì máy không tự làm được việc.</div>
     </div>
   </div>
 </section>
@@ -489,62 +582,62 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
 <!-- 13. TH1 BẢN ĐỒ -->
 <section class="slide" data-timer="6">
   <div class="kick a">Tình huống 1 · Chỉ đường mùa mưa lũ (giả định)</div>
-  <div class="mota a" style="--d:1">Anh của Lan đi xe máy xuống chợ huyện. Điện thoại chỉ <b>lối tắt qua cầu tràn</b>, nhưng đêm qua mưa to, <b>nước suối đang lên</b>.</div>
+  <div class="mota a" style="--d:1">Anh của Lan chạy xe máy xuống chợ huyện. Điện thoại chỉ <b>lối tắt qua cầu tràn</b>, là loại cầu thấp, nước suối dâng lên là ngập. Mà đêm qua mưa rất to, <b>nước suối đang dâng cao</b>.</div>
   <div class="the th-hinh a" style="--d:2">
     <div class="bando">
       <svg viewBox="0 0 740 590">
-        <g stroke="#22315f" stroke-width="34" stroke-linecap="round">
+        <g stroke="#ffffff" stroke-width="34" stroke-linecap="round">
           <path d="M60 470 H680"/><path d="M60 120 H680"/><path d="M160 60 V540"/><path d="M420 60 V540"/><path d="M600 60 V540"/>
         </g>
-        <g stroke="#22e4ff55" stroke-width="2" stroke-dasharray="10 10"><path d="M60 470 H680"/><path d="M60 120 H680"/><path d="M160 60 V540"/><path d="M420 60 V540"/><path d="M600 60 V540"/></g>
-        <rect x="190" y="150" width="200" height="290" rx="18" fill="#13305a"/><rect x="450" y="150" width="120" height="290" rx="18" fill="#2a1f66"/>
-        <path id="dngan" d="M160 470 H420 V120 H600" fill="none" stroke="#ff4fd8" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 18"/>
-        <path class="st" data-s="2" d="M160 470 V120 H600" fill="none" stroke="#b6ff3b" stroke-width="10" stroke-linecap="round" style="transition:opacity .6s"/>
-        <g stroke="#4fc3ff" stroke-width="6" fill="none" stroke-linecap="round" style="filter:drop-shadow(0 0 6px #4fc3ff)"><path d="M384 272 q9 -10 18 0 t18 0 t18 0 t18 0"/><path d="M384 300 q9 -10 18 0 t18 0 t18 0 t18 0"/><path d="M384 386 q9 -10 18 0 t18 0 t18 0 t18 0"/></g>
+        <g stroke="#9fb0c8" stroke-width="2" stroke-dasharray="10 10"><path d="M60 470 H680"/><path d="M60 120 H680"/><path d="M160 60 V540"/><path d="M420 60 V540"/><path d="M600 60 V540"/></g>
+        <rect x="190" y="150" width="200" height="290" rx="18" fill="#a9dd96"/><rect x="450" y="150" width="120" height="290" rx="18" fill="#ffd98f"/>
+        <path id="dngan" d="M160 470 H420 V120 H600" fill="none" stroke="#e0359a" stroke-width="10" stroke-linecap="round" stroke-dasharray="4 18"/>
+        <path class="st" data-s="2" d="M160 470 V120 H600" fill="none" stroke="#18a34a" stroke-width="10" stroke-linecap="round" style="transition:opacity .6s"/>
+        <g stroke="#1e90ff" stroke-width="6" fill="none" stroke-linecap="round" style="filter:drop-shadow(0 0 6px #4fc3ff)"><path d="M384 272 q9 -10 18 0 t18 0 t18 0 t18 0"/><path d="M384 300 q9 -10 18 0 t18 0 t18 0 t18 0"/><path d="M384 386 q9 -10 18 0 t18 0 t18 0 t18 0"/></g>
         <g transform="translate(420 340)"><path d="M0 -40 L38 28 H-38Z" fill="#ffd23f" stroke="#e32020" stroke-width="7" stroke-linejoin="round"/><text y="20" text-anchor="middle" font-family="Be Vietnam Pro" font-size="44" font-weight="900" fill="#1b1f4b">!</text></g>
         <circle cx="160" cy="470" r="16" fill="#2f5bff" stroke="#fff" stroke-width="5"/>
-        <text x="110" y="525" font-family="Be Vietnam Pro" font-weight="800" font-size="22" fill="#eef1ff">Bản của Lan</text>
+        <text x="110" y="525" font-family="Be Vietnam Pro" font-weight="800" font-size="22" fill="#1b2050">Bản của Lan</text>
         <path d="M600 120 m0 -46 c-20 0 -32 15 -32 32 c0 24 32 46 32 46 s32 -22 32 -46 c0 -17 -12 -32 -32 -32z" fill="#ff5a3c" stroke="#1b1f4b" stroke-width="3"/>
-        <text x="555" y="178" font-family="Be Vietnam Pro" font-weight="800" font-size="22" fill="#eef1ff">Chợ huyện</text>
-        <text x="446" y="426" font-family="Be Vietnam Pro" font-weight="800" font-size="22" fill="#ff6b6b">Nước lũ!</text>
+        <text x="555" y="178" font-family="Be Vietnam Pro" font-weight="800" font-size="22" fill="#1b2050">Chợ huyện</text>
+        <text x="446" y="426" font-family="Be Vietnam Pro" font-weight="800" font-size="22" fill="#d11f1f">Nước lũ!</text>
       </svg>
       <div class="xe chay" style="offset-path:path('M160 470 H420 V340')">🛵</div>
       <div class="chip" style="position:absolute;left:24px;top:22px">📍 Điện thoại chỉ: đường ngắn nhất</div>
     </div>
   </div>
   <div class="th-cot">
-    <div class="the st" data-s="1"><div class="q">1 · Máy giúp việc gì?</div><p>Chỉ đường đi ngắn nhất.</p></div>
-    <div class="the st" data-s="2"><div class="q">2 · Máy sai ở đâu?</div><p>Máy không biết đêm qua mưa lũ, cầu tràn đang ngập nước.</p></div>
-    <div class="the ql st" data-s="3"><div class="q" style="color:var(--muc)">3 · Ai quyết định cuối cùng?</div><p><b>Người đi xe - anh của Lan.</b></p></div>
-    <div class="the st" data-s="4"><div class="q">4 · Cần làm gì? Ai chịu trách nhiệm?</div><p>Nhìn đường thật: thấy nước lũ thì quay lại, đi đường khác. <b>Người đi xe chịu trách nhiệm.</b></p></div>
+    <div class="the st" data-s="1"><div class="q">1 · Máy giúp được việc gì?</div><p>Máy tìm con đường ngắn nhất để anh đi cho nhanh.</p></div>
+    <div class="the st" data-s="2"><div class="q">2 · Máy không biết điều gì?</div><p>Máy không đứng ở bờ suối nên không thấy cầu tràn đang ngập nước. Nó tưởng đường vẫn đi được như mọi ngày.</p></div>
+    <div class="the ql st" data-s="3"><div class="q" style="color:var(--muc)">3 · Ai là người quyết định?</div><p><b>Anh của Lan</b>, vì anh là người cầm lái. Điện thoại chỉ gợi ý, không lái xe thay anh được.</p></div>
+    <div class="the st" data-s="4"><div class="q">4 · Nên làm gì? Ai chịu trách nhiệm?</div><p>Đến suối, anh phải nhìn tận mắt. Thấy nước ngập cầu thì dừng lại, quay xe đi đường khác, hoặc hỏi người trong bản. Đi hay dừng là do anh chọn, nên <b>anh chịu trách nhiệm</b>.</p></div>
   </div>
 </section>
 
 <!-- 14. TH2 CHATBOT -->
 <section class="slide">
   <div class="kick a">Tình huống 2 · Máy hỏi đáp nói sai (giả định)</div>
-  <div class="mota a" style="--d:1">An dùng máy hỏi đáp trên điện thoại của chị để hỏi năm sinh của Bác Hồ, rồi <b>chép luôn</b> vào bài, không xem lại sách.</div>
+  <div class="mota a" style="--d:1">An phải viết bài về Bác Hồ. An mượn điện thoại của chị, gõ câu hỏi Bác sinh năm nào. Máy vừa trả lời, An <b>chép luôn vào vở</b>, không mở sách ra xem lại.</div>
   <div class="the th-hinh a" style="--d:2">
     <div class="chat">
       <div class="tieude"><i>💬</i>Máy hỏi đáp<span class="ghimp" style="position:static;margin-left:auto">Hội thoại mô phỏng - không phải kết quả thật</span></div>
       <div class="msg toi">Chủ tịch Hồ Chí Minh sinh năm nào?</div>
       <div class="msg may" id="botTraLoi"><span class="danhmay"><i></i><i></i><i></i></span></div>
       <div class="sgk st" data-s="2"><small>📘 Sách giáo khoa ghi</small><b>1890</b></div>
-      <div class="dau-x st" data-s="2">Chắc chắn ≠ Đúng</div>
+      <div class="dau-x st" data-s="2">Nói rất chắc<br>vẫn có thể sai</div>
     </div>
   </div>
   <div class="th-cot">
-    <div class="the st" data-s="1"><div class="q">1 · Máy giúp việc gì?</div><p>Trả lời câu hỏi.</p></div>
-    <div class="the st" data-s="2"><div class="q">2 · Máy sai ở đâu?</div><p>Máy nói sai năm sinh - mà lại nói rất chắc chắn!</p></div>
-    <div class="the ql st" data-s="3"><div class="q" style="color:var(--muc)">3 · Ai quyết định cuối cùng?</div><p><b>Bạn An - người làm bài.</b></p></div>
-    <div class="the st" data-s="4"><div class="q">4 · Cần làm gì? Ai chịu trách nhiệm?</div><p>Mở sách giáo khoa xem lại rồi mới chép. <b>An chịu trách nhiệm về bài của mình.</b></p></div>
+    <div class="the st" data-s="1"><div class="q">1 · Máy giúp được việc gì?</div><p>Máy đọc câu hỏi rồi viết ra câu trả lời rất nhanh.</p></div>
+    <div class="the st" data-s="2"><div class="q">2 · Máy sai ở đâu?</div><p>Sách ghi Bác sinh năm 1890, máy lại nói năm 1892. Máy nói sai mà giọng rất chắc chắn, nên An tưởng là đúng.</p></div>
+    <div class="the ql st" data-s="3"><div class="q" style="color:var(--muc)">3 · Ai là người quyết định?</div><p><b>Bạn An</b>, vì An là người viết câu trả lời vào vở của mình.</p></div>
+    <div class="the st" data-s="4"><div class="q">4 · Nên làm gì? Ai chịu trách nhiệm?</div><p>An nên mở sách giáo khoa hoặc hỏi thầy cô, thấy đúng rồi mới chép. Bài bị sai thì <b>An chịu trách nhiệm</b>, không nói “tại cái máy” được.</p></div>
   </div>
 </section>
 
 <!-- 15. TH3 VIDEO -->
 <section class="slide">
   <div class="kick a">Tình huống 3 · Video tự động phát (giả định)</div>
-  <div class="mota a" style="--d:1">Bình mượn điện thoại của mẹ, máy cứ tự mở video mới. Bình xem <b>hơn hai giờ</b>, quên làm bài, quên lùa gà.</div>
+  <div class="mota a" style="--d:1">Bình mượn điện thoại của mẹ để xem một video. Hết video này, máy lại tự mở video khác. Bình xem liền <b>hơn hai giờ</b>, quên làm bài tập, quên cả lùa gà vào chuồng.</div>
   <div class="the th-hinh a" style="--d:2">
     <div class="vid">
       <div class="dt"><div class="man"></div><div class="thanh"><i></i></div><div class="tiep">Video tiếp theo sau <span id="demVid">3</span> giây…</div></div>
@@ -555,23 +648,23 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
     </div>
   </div>
   <div class="th-cot">
-    <div class="the st" data-s="1"><div class="q">1 · Máy giúp việc gì?</div><p>Tự chọn và mở video tiếp theo.</p></div>
-    <div class="the st" data-s="2"><div class="q">2 · Máy chưa đúng ở đâu?</div><p>Máy không biết Bình còn bài tập, còn việc nhà phải làm.</p></div>
-    <div class="the ql st" data-s="3"><div class="q" style="color:var(--muc)">3 · Ai quyết định cuối cùng?</div><p><b>Bạn Bình</b> - có bố mẹ nhắc nhở.</p></div>
-    <div class="the st" data-s="4"><div class="q">4 · Cần làm gì? Ai chịu trách nhiệm?</div><p>Xem đúng giờ rồi tắt máy, làm bài và việc nhà trước. <b>Bình chịu trách nhiệm về thời gian của mình.</b></p></div>
+    <div class="the st" data-s="1"><div class="q">1 · Máy giúp được việc gì?</div><p>Máy tìm những video giống video Bình hay xem, rồi tự mở ra cho Bình.</p></div>
+    <div class="the st" data-s="2"><div class="q">2 · Máy không biết điều gì?</div><p>Máy không biết Bình còn bài tập chưa làm, đàn gà còn ở ngoài vườn. Nó cứ mở tiếp, không nhắc Bình dừng lại.</p></div>
+    <div class="the ql st" data-s="3"><div class="q" style="color:var(--muc)">3 · Ai là người quyết định?</div><p><b>Bạn Bình</b>, vì Bình đang cầm máy và tắt máy được. Bố mẹ có thể nhắc Bình thêm.</p></div>
+    <div class="the st" data-s="4"><div class="q">4 · Nên làm gì? Ai chịu trách nhiệm?</div><p>Bình nên làm bài tập và lùa gà trước. Sau đó xin mẹ cho xem 20 phút, hết giờ thì tắt máy. Xem tiếp hay dừng là do Bình chọn, nên <b>Bình chịu trách nhiệm</b>.</p></div>
   </div>
 </section>
 
 <!-- 16. CHỐT 2 -->
 <section class="slide">
-  <div class="chot a" style="background:linear-gradient(135deg,#0a4f86,#1d3fb0 50%,#5b2bd0)">
+  <div class="chot a" style="background:linear-gradient(135deg,#0873b0,#3f5fe0 50%,#7a45e8)">
     <div class="sticker" style="background:var(--chanh)">3 ý<br>ghi nhớ<br>⭐</div>
     <div class="kick">Kiến thức chốt · Tiết 2</div>
-    <h2>Máy AI giống con dao, cái cuốc: có ích, nhưng <span style="color:var(--vang)">người cầm</span> mới quyết định và chịu trách nhiệm.</h2>
+    <h2>Máy AI giống con dao, cái cuốc: rất có ích, nhưng <span style="color:var(--vang)">người cầm</span> mới là người quyết định và chịu trách nhiệm.</h2>
     <div class="y">
-      <div class="a" style="--d:2"><b>⚠️</b>Máy trả lời nhanh nhưng vẫn có thể <i class="dam">sai</i>, vì máy không biết hết mọi chuyện.</div>
-      <div class="a" style="--d:3"><b>🙋</b>Xem lại, hỏi người lớn - <i class="dam">mình tự quyết định</i>.</div>
-      <div class="a" style="--d:4"><b>🤝</b>Làm theo máy mà sai thì <b style="display:inline;font-size:inherit">người làm</b> chịu trách nhiệm, không phải cái máy.</div>
+      <div class="a" style="--d:2"><b>⚠️</b>Máy trả lời nhanh nhưng vẫn có thể <i class="dam">sai</i>. Nó không thấy nước suối đang dâng, cũng không biết em còn bài chưa làm.</div>
+      <div class="a" style="--d:3"><b>🙋</b>Trước khi làm theo máy, em mở sách xem lại, nhìn tận mắt hoặc hỏi người lớn, rồi <i class="dam">tự mình quyết định</i>.</div>
+      <div class="a" style="--d:4"><b>🤝</b>Làm theo máy mà sai thì <i class="dam">người làm</i> phải chịu trách nhiệm. Cái máy không nhận lỗi thay em được.</div>
     </div>
   </div>
 </section>
@@ -598,12 +691,12 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <h2 class="a" style="--d:1">Nếu tình huống thay đổi thì sao?</h2>
   <div class="muctieu" style="margin-top:56px">
     <div class="the a" style="--d:2"><div class="so">🩺</div>
-      <h3>Máy ở bệnh viện đã đúng rất nhiều lần - bác sĩ có thể không cần xem lại nữa không?</h3>
-      <p class="st" data-s="1" style="background:var(--chanh);color:var(--muc);border-radius:16px;padding:14px 18px;margin-top:18px"><b>Không.</b> Gặp người bệnh mới, máy vẫn có thể sai. Bác sĩ chịu trách nhiệm với người bệnh.</p>
+      <h3>Máy ở bệnh viện đã đoán đúng bệnh cho rất nhiều người. Vậy bác sĩ có thể tin luôn, không cần khám lại nữa không?</h3>
+      <p class="st" data-s="1" style="background:var(--chanh);color:var(--muc);border-radius:16px;padding:14px 18px;margin-top:18px"><b>Không được.</b> Mỗi người bệnh mỗi khác, lần này máy vẫn có thể đoán sai. Đoán sai bệnh thì uống nhầm thuốc, rất nguy hiểm. Bác sĩ phải tự khám lại, vì bác sĩ là người chịu trách nhiệm với người bệnh.</p>
     </div>
     <div class="the a" style="--d:3"><div class="so">📄</div>
-      <h3>Một bạn nhờ người khác dùng máy làm bài hộ, rồi nộp như bài của mình - ai chịu trách nhiệm?</h3>
-      <p class="st" data-s="2" style="background:var(--chanh);color:var(--muc);border-radius:16px;padding:14px 18px;margin-top:18px"><b>Bạn nộp bài.</b> Nộp bài không phải mình làm là <b>không trung thực</b>.</p>
+      <h3>Một bạn nhờ anh trai dùng máy làm hộ bài tập, rồi đem nộp và nói là mình tự làm. Ai phải chịu trách nhiệm?</h3>
+      <p class="st" data-s="2" style="background:var(--chanh);color:var(--muc);border-radius:16px;padding:14px 18px;margin-top:18px"><b>Chính bạn nộp bài.</b> Bài không phải mình làm mà nói là mình làm, như vậy là <b>không trung thực</b>. Dù bài được điểm cao, bạn ấy vẫn chưa hiểu bài.</p>
     </div>
   </div>
 </section>
@@ -622,12 +715,12 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <h2 class="a" style="--d:1">Nhìn lại dự đoán lúc đầu - <span class="mark">điều gì đã thay đổi?</span></h2>
   <div class="vd">
     <div class="the a" style="--d:2"><h3>📝 Phiếu số 3 - phần B</h3>
-      <ol><li>Tên <b>2 cái máy AI</b> em biết (em thấy, hoặc nghe người lớn kể).</li><li>Với 1 cái máy: <b>2 việc con người đã làm</b> để có nó.</li><li><b>1 việc người dùng làm</b> để bảo máy làm.</li></ol>
+      <ol><li>Viết tên <b>2 cái máy có AI</b> mà em biết. Em đã thấy tận mắt hoặc nghe người lớn kể đều được.</li><li>Chọn 1 cái máy, viết <b>2 việc con người đã làm</b> để có cái máy đó.</li><li>Vẫn cái máy đó, viết <b>1 việc người dùng phải làm</b> thì máy mới chạy.</li></ol>
       <div class="canh">🔒 Không ghi tên, địa chỉ của người thân và gia đình</div>
     </div>
     <div class="the mau a" style="--d:3"><h3>💡 Ví dụ bài làm</h3>
-      <ol><li>Bản đồ chỉ đường, hỏi bằng giọng nói.</li><li>Kĩ sư vẽ bản đồ trên máy; dạy máy tìm đường.</li><li>Người đi đường chọn nơi đến, rồi tự nhìn đường thật.</li></ol>
-      <p style="margin-top:20px;font-size:20px;font-weight:600">“Lúc đầu em nghĩ điện thoại tự biết trả lời. Bây giờ em biết có người đã làm ra, dạy cho nó - và mình là người bảo nó làm.”</p>
+      <ol><li>Bản đồ chỉ đường và hỏi điện thoại bằng giọng nói.</li><li>Em chọn bản đồ chỉ đường. Con người đã vẽ các con đường vào máy và dạy máy tìm đường đi.</li><li>Người đi đường phải bấm chọn nơi mình muốn đến.</li></ol>
+      <p style="margin-top:20px;font-size:20px;font-weight:600">“Lúc đầu em nghĩ điện thoại tự biết trả lời. Bây giờ em biết đã có người làm ra nó và dạy cho nó. Còn em là người hỏi nó, rồi tự quyết định có làm theo hay không.”</p>
     </div>
   </div>
 </section>
@@ -638,12 +731,12 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <h2 class="a" style="--d:1">📒 Sổ tay AI quanh em</h2>
   <div class="vd">
     <div class="the a" style="--d:2"><h3>Chọn 2 cái máy, mỗi cái em ghi 3 ý</h3>
-      <ol><li>Máy đó giúp được việc gì?</li><li>Ai đã làm ra máy đó?</li><li>Em hoặc người lớn <b>quyết định</b> gì, <b>xem lại</b> gì trước khi làm theo máy?</li></ol>
-      <p style="margin-top:20px;font-size:21px">➕ Một <b>quy tắc dùng máy</b> của nhà em, ví dụ: “Hỏi bố mẹ trước khi làm theo điện thoại”.</p>
+      <ol><li>Cái máy đó giúp nhà em làm được việc gì?</li><li>Theo em, ai đã làm ra và dạy cho cái máy đó?</li><li>Trước khi làm theo máy, em hoặc bố mẹ phải <b>xem lại</b> điều gì? Ai là người <b>quyết định</b>?</li></ol>
+      <p style="margin-top:20px;font-size:21px">➕ Viết thêm một <b>quy định khi dùng máy</b> của nhà em. Ví dụ: “Điện thoại bảo làm gì lạ thì phải hỏi bố mẹ trước.”</p>
     </div>
     <div class="the xanh a" style="--d:3"><h3>🗺️ Mẫu: Bản đồ chỉ đường</h3>
-      <ol><li>Chỉ đường đi chợ huyện.</li><li>Kĩ sư vẽ bản đồ, ghi lại các con đường, dạy máy tìm đường.</li><li>Người đi xe tự quyết định: nhìn đường thật, mùa mưa lũ thì hỏi người trong bản.</li></ol>
-      <p style="margin-top:20px;font-size:19px;font-weight:600">🏠 Nhà không có điện thoại cũng không sao - em hỏi bố mẹ, anh chị, thầy cô, hoặc nhớ lại điều em thấy trên ti vi. Không cần dùng AI để làm bài.</p>
+      <ol><li>Chỉ cho bố em đường đi xuống chợ huyện.</li><li>Các kĩ sư (người làm ra máy) vẽ những con đường vào máy và dạy máy tìm đường.</li><li>Bố em nhìn đường trước mặt, ngày mưa lũ thì hỏi thêm người trong bản. Bố là người quyết định đi đường nào.</li></ol>
+      <p style="margin-top:20px;font-size:19px;font-weight:600">🏠 Nhà em không có điện thoại cũng không sao. Em hỏi bố mẹ, anh chị, thầy cô, hoặc nhớ lại điều em từng thấy trên ti vi.</p>
     </div>
   </div>
 </section>
@@ -653,9 +746,9 @@ p,li{font-size:25px;line-height:1.45;font-weight:500}
   <div class="kick a">Điều cần nhớ của cả bài</div>
   <h1 class="a" style="--d:1">AI <span class="mark-b">hỗ trợ</span> -<br><span class="mark">con người</span> quyết định</h1>
   <div class="ba">
-    <div class="a" style="--d:2"><b style="background:var(--cyan)">1</b>Cái máy AI nào cũng do con người làm ra.</div>
-    <div class="a" style="--d:3"><b style="background:var(--chanh)">2</b>Con người bật máy và bảo máy làm.</div>
-    <div class="a" style="--d:4"><b style="background:var(--cam)">3</b>Mình quyết định - mình chịu trách nhiệm.</div>
+    <div class="a" style="--d:2"><b style="background:var(--cyan)">1</b>Cái máy AI nào cũng do con người làm ra và dạy cho nó.</div>
+    <div class="a" style="--d:3"><b style="background:var(--chanh)">2</b>Con người là người bật máy, hỏi máy và bảo máy làm việc.</div>
+    <div class="a" style="--d:4"><b style="background:var(--cam)">3</b>Em là người quyết định thì em chịu trách nhiệm về việc mình làm.</div>
   </div>
 </section>
 
@@ -742,9 +835,8 @@ function veBinhChon(){
 // Lời nhắn hiện dưới ba cột sau mỗi lần cô bấm + / −.
 // Theo giáo án: ở Hoạt động 1 cô CHƯA nhận xét đúng sai, chỉ ghi nhận mọi ý kiến.
 function loiNhanBinhChon(dem,tong){
-  // TODO(human): quyết định câu chữ hiện ra từ số phiếu A, B, C (dem[0], dem[1], dem[2]) và tổng số bạn (tong).
   if(tong===0)return 'Cô bấm + để ghi số bạn giơ tay cho từng phương án.';
-  return `Cả lớp có ${tong} ý kiến - mình giữ dự đoán trong vở để đối chiếu cuối bài nhé!`;
+  return `Có ${tong} bạn đã giơ tay. Em ghi câu mình chọn vào vở, cuối bài mình xem lại nhé!`;
 }
 veBinhChon();
 
@@ -758,20 +850,20 @@ const IC={
   chat:'<svg viewBox="0 0 64 64"><path d="M8 12h48v32H28l-12 10V44H8z"/><circle cx="22" cy="28" r="2.5"/><circle cx="32" cy="28" r="2.5"/><circle cx="42" cy="28" r="2.5"/></svg>'
 };
 const CONGCU=[
- {ic:'loa',mau:'#22e4ff',ten:'Hỏi bằng giọng nói',viec:'Nói vào điện thoại: “Hôm nay trời thế nào?” - máy trả lời.',
-  buoc:['Kĩ sư nghĩ: máy cần nghe được và trả lời được','Ghi lại thật nhiều tiếng nói, nhiều câu hỏi','Dạy cho máy nghe và trả lời','Thử nhiều lần, thấy sai thì sửa'],dk:'Mình bấm nút, mình hỏi, mình tắt máy khi không dùng.'},
- {ic:'video',mau:'#ff4fd8',ten:'Gợi ý video',viec:'Xem xong một video, điện thoại tự mở video tiếp theo.',
-  buoc:['Kĩ sư nghĩ: đưa ra video người xem có thể thích','Ghi lại mọi người hay xem video gì','Dạy máy chọn video','Thử và sửa'],dk:'Mình chọn xem hay không, mình hẹn giờ, mình tắt máy.'},
- {ic:'dich',mau:'#b6ff3b',ten:'Dịch tiếng',viec:'Đổi câu tiếng Việt sang tiếng nước khác, như tiếng Anh.',
-  buoc:['Người biết hai thứ tiếng viết thật nhiều câu mẫu','Kĩ sư dạy cho máy','Người kiểm tra sửa câu dịch sai'],dk:'Mình gõ câu, chọn tiếng, đọc lại và sửa chỗ sai.',
-  luuy:'🗣️ Nhiều tiếng dân tộc ở nước mình, máy còn dịch chưa được hoặc dịch chưa đúng - vì chưa có đủ người dạy cho máy!'},
- {ic:'mat',mau:'#ffd23f',ten:'Mở máy bằng khuôn mặt',viec:'Điện thoại nhìn mặt, nhận ra chủ máy thì mở.',
-  buoc:['Kĩ sư nghĩ ra cách mở máy bằng mặt','Gom thật nhiều ảnh khuôn mặt để dạy và thử','Dạy máy so khuôn mặt','Thử xem máy có nhận nhầm người không'],dk:'Chủ máy cho máy nhìn mặt mình, bật hoặc tắt cách mở này, đặt thêm mật mã.',
-  luuy:'🔒 Trên lớp: không chụp mặt mình hay mặt bạn để thử.'},
- {ic:'bando',mau:'#4dffb0',ten:'Bản đồ chỉ đường',viec:'Chỉ đường đi tới chợ huyện, trường học, trạm y tế…',
-  buoc:['Kĩ sư vẽ bản đồ trên máy','Ghi lại các con đường','Dạy máy tìm đường','Sửa lại khi đường thay đổi'],dk:'Mình chọn nơi đến, mình nhìn đường thật rồi tự quyết định đi lối nào.'},
- {ic:'chat',mau:'#9b7bff',ten:'Hỏi đáp bằng chữ',viec:'Gõ câu hỏi, máy viết câu trả lời.',
-  buoc:['Kĩ sư nghĩ: máy cần trả lời câu hỏi','Gom thật nhiều sách, bài viết','Cho máy luyện rất nhiều lần','Thử, sửa chỗ sai'],dk:'Mình hỏi, mình đọc, mình xem lại rồi tự quyết định có dùng hay không.'}
+ {ic:'loa',mau:'#22e4ff',ten:'Hỏi bằng giọng nói',viec:'Em nói: “Hôm nay trời thế nào?” Điện thoại nghe được rồi nói lại câu trả lời cho em.',
+  buoc:['Nghĩ ra cái máy biết nghe người ta hỏi và biết trả lời','Thu lại giọng nói của rất nhiều người, cả người già lẫn trẻ em','Dạy máy hiểu câu hỏi rồi tìm câu trả lời','Hỏi thử nhiều lần, máy nghe nhầm chỗ nào thì sửa chỗ đó'],dk:'Em bấm nút rồi mới hỏi. Em nói rõ, nói chậm thì máy dễ nghe đúng. Không dùng nữa thì em tắt máy.'},
+ {ic:'video',mau:'#ff4fd8',ten:'Gợi ý video',viec:'Em vừa xem xong một video bắt cá, điện thoại mở ngay một video bắt cá khác.',
+  buoc:['Nghĩ ra cách tìm video mà người xem có thể thích','Cho máy ghi lại mọi người hay xem những video nào','Dạy máy tìm những video giống như vậy','Xem máy chọn có đúng không, chưa đúng thì sửa'],dk:'Máy chỉ đưa video ra. Xem hay không là do em. Em hẹn giờ trước, hết giờ thì tắt máy.'},
+ {ic:'dich',mau:'#b6ff3b',ten:'Dịch sang tiếng khác',viec:'Em gõ một câu tiếng Việt, máy đổi câu đó sang tiếng Anh hoặc tiếng nước khác.',
+  buoc:['Người biết cả hai thứ tiếng viết ra thật nhiều câu mẫu','Kĩ sư (người làm ra máy) cho máy học những câu mẫu đó','Người biết tiếng đọc lại câu máy dịch, sai thì sửa'],dk:'Em gõ câu cần dịch, chọn thứ tiếng muốn đổi sang. Dịch xong, em đọc lại, thấy câu lạ thì hỏi thầy cô.',
+  luuy:'🗣️ Nhiều tiếng dân tộc ở nước mình, máy chưa dịch được hoặc dịch còn sai, vì chưa có đủ người dạy những tiếng đó cho máy.'},
+ {ic:'mat',mau:'#ffd23f',ten:'Mở máy bằng khuôn mặt',viec:'Mẹ đưa điện thoại lên trước mặt. Máy nhận ra đúng là mẹ thì mới mở.',
+  buoc:['Nghĩ ra cách mở máy mà không cần bấm số','Gom thật nhiều ảnh khuôn mặt để dạy cho máy','Dạy máy so khuôn mặt trước máy với mặt chủ máy','Cho nhiều người thử, xem máy có nhận nhầm người không'],dk:'Chủ máy tự cho máy nhìn mặt mình lần đầu, tự bật hoặc tắt cách mở này, và đặt thêm mật mã cho chắc.',
+  luuy:'🔒 Ở lớp, mình không chụp mặt mình hay mặt bạn để thử nhé.'},
+ {ic:'bando',mau:'#4dffb0',ten:'Bản đồ chỉ đường',viec:'Bố muốn xuống chợ huyện. Điện thoại vẽ ra đường đi và nói tới chỗ nào thì rẽ.',
+  buoc:['Vẽ bản đồ các con đường vào trong máy','Ghi rõ đường nào rộng, đường nào hẹp, đường nào cấm xe','Dạy máy tìm đường từ nhà mình đến nơi muốn đến','Có đường mới hoặc đường bị hỏng thì sửa lại bản đồ'],dk:'Bố chọn nơi muốn đến. Khi đi, bố phải nhìn đường trước mặt rồi tự quyết định rẽ lối nào.'},
+ {ic:'chat',mau:'#9b7bff',ten:'Hỏi đáp bằng chữ',viec:'Em gõ: “Vì sao có cầu vồng?” Máy viết ra một đoạn trả lời cho em đọc.',
+  buoc:['Nghĩ ra cái máy đọc được câu hỏi và viết câu trả lời','Gom thật nhiều sách và bài viết cho máy học','Cho máy tập viết câu trả lời rất nhiều lần','Đọc câu trả lời của máy, thấy sai thì dạy lại'],dk:'Em gõ câu hỏi thật rõ. Máy trả lời xong, em đọc kĩ, xem lại sách hoặc hỏi thầy cô, rồi mới dùng.'}
 ];
 const luoi=document.getElementById('luoi6');
 CONGCU.forEach((c,i)=>{
@@ -792,12 +884,12 @@ document.getElementById('dongCT').onclick=dongCT;ct.onclick=e=>{if(e.target===ct
 
 /* ================= Đúng / sai ================= */
 const DS=[
- ['AI tự nhiên mà có trong máy, không cần con người.','S','AI do con người làm ra, dạy cho và sửa chỗ sai.'],
- ['Điện thoại trả lời được câu hỏi là vì có người đã dạy cho nó.','D','Con người gom ví dụ, dạy máy và sửa chỗ sai.'],
- ['Máy gợi ý đáp án bài tập thì em cứ chép, vì máy không bao giờ sai.','S','Máy có thể sai. Em xem lại, tự quyết định và tự chịu trách nhiệm.'],
- ['Ở bệnh viện, máy giúp xem phim chụp X-quang, nhưng bác sĩ vẫn là người kết luận.','D','Máy chỉ giúp, bác sĩ quyết định và chịu trách nhiệm.'],
- ['Máy tự mở video cho em xem, nên em xem quá giờ không phải lỗi của em.','S','Máy chỉ gợi ý. Em quyết định xem hay tắt, nên em chịu trách nhiệm.'],
- ['Thầy cô cho phép, em dùng máy dịch một câu, tự đọc lại, sửa chỗ sai và nói rõ máy đã giúp phần nào.','D','Đó là cách dùng AI đúng: được phép, có xem lại, có sửa, nói rõ.']
+ ['AI tự nhiên có sẵn trong điện thoại, không cần con người làm ra.','S','AI do con người làm ra. Phải có người dạy cho nó và sửa những chỗ nó làm sai.'],
+ ['Điện thoại trả lời được câu hỏi là vì trước đó đã có người dạy cho nó.','D','Con người cho máy xem rất nhiều ví dụ, cho nó tập nhiều lần rồi sửa chỗ sai.'],
+ ['Máy đưa ra đáp án bài tập thì em cứ chép vào vở, vì máy không bao giờ sai.','S','Máy có thể sai, như chuyện của bạn An. Em phải xem lại sách và chịu trách nhiệm về bài của mình.'],
+ ['Ở bệnh viện, máy giúp xem phim chụp phổi, nhưng bác sĩ mới là người nói người bệnh bị bệnh gì.','D','Máy chỉ giúp bác sĩ xem nhanh hơn. Bác sĩ quyết định và chịu trách nhiệm với người bệnh.'],
+ ['Máy tự mở video cho em xem, nên em xem quá giờ là lỗi của máy, không phải lỗi của em.','S','Máy chỉ đưa video ra. Xem tiếp hay tắt máy là do em chọn, nên em chịu trách nhiệm.'],
+ ['Cô cho phép, em dùng máy dịch một câu, tự đọc lại, sửa chỗ sai và nói rõ máy đã giúp phần nào.','D','Như vậy là dùng AI đúng cách: có xin phép, có xem lại, có sửa và nói thật.']
 ];
 const dsEl=document.getElementById('ds');
 DS.forEach((r,i)=>{const d=document.createElement('div');d.className='dong a '+r[1];d.style.setProperty('--d',2+i);d.dataset.s=i+1;
@@ -818,7 +910,7 @@ let tVid=0;setInterval(()=>{tVid++;document.getElementById('demVid').textContent
 
 /* ================= Hạt dữ liệu (biến thể mẫu 02 Swarm) ================= */
 const cv=document.getElementById('hat'),g=cv.getContext('2d'),W=1600,H=900,N=5200;
-const MAU=['#22e4ff','#9b7bff','#ff4fd8','#ffffff','#b6ff3b','#ffd23f'];
+const MAU=['#0a9bea','#7a4df0','#f0359f','#ff7a1a','#2fbf4a','#ffb800'];
 const MAU_RGB=MAU.map(h=>[1,3,5].map(k=>parseInt(h.substr(k,2),16)));
 const px=new Float32Array(N),py=new Float32Array(N),vx=new Float32Array(N),vy=new Float32Array(N),hx=new Float32Array(N),hy=new Float32Array(N),ph=new Float32Array(N);
 const mau=new Uint8Array(N),tx=new Float32Array(N),ty=new Float32Array(N);let coDich=false,doTo=0;
@@ -883,17 +975,17 @@ function ve(n){
     const giam=Math.pow(.8,f);vx[i]=(vx[i]+ax*f)*giam;vy[i]=(vy[i]+ay*f)*giam;px[i]+=vx[i]*f;py[i]+=vy[i]*f;
   }
   // mạng nơ-ron: nối các hạt gần nhau (mờ dần khi hạt tụ thành chữ)
-  const aL=(1-doTo)*.5;
-  if(aL>.02){g.lineWidth=1.2;g.strokeStyle='#22e4ff';
+  const aL=(1-doTo)*.28;
+  if(aL>.02){g.lineWidth=1.2;g.strokeStyle='#4aa8f0';
     for(let a=0;a<900;a+=5)for(let b=a+5;b<900;b+=5){const dx=px[a]-px[b],dy=py[a]-py[b],d=dx*dx+dy*dy;
       if(d<15000){g.globalAlpha=aL*(1-d/15000);g.beginPath();g.moveTo(px[a],py[a]);g.lineTo(px[b],py[b]);g.stroke()}}}
-  g.globalCompositeOperation='lighter';
+  
   for(let c=0;c<MAU.length;c++){
     g.fillStyle=MAU[c];g.globalAlpha=.18+.82*doTo;
     const sz=2.4+1.8*doTo;
     for(let i=c;i<N;i+=1){if(mau[i]!==c)continue;if(!coDich&&doTo<.5&&i%5)continue;g.fillRect(px[i],py[i],sz,sz)}
   }
-  g.globalCompositeOperation='source-over';g.globalAlpha=1;requestAnimationFrame(ve);
+  g.globalAlpha=1;requestAnimationFrame(ve);
 }
 const sanSang=document.fonts?Promise.race([document.fonts.load('900 100px "Be Vietnam Pro"','AIEMKHÔNG'),new Promise(r=>setTimeout(r,2500))]):Promise.resolve();
 sanSang.then(()=>{const h=parseInt(location.hash.slice(1));den(h>0?h-1:0);requestAnimationFrame(ve)});
