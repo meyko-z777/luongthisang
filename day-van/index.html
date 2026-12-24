@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chuyện người con gái Nam Xương - buổi dạy mẫu 60 phút</title>
+<meta name="description" content="Buổi dạy Ngữ văn 9 kèm 1:1 qua Zoom, 60 phút. Người soạn: Lương Thị Sang.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@300;600&family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--giay:#F0EADC;--muc:#18181C;--phu:#5A544A;--son:#08509f;--ke:rgba(22,22,26,.24)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#d8d0bd;overflow:hidden}
+#san{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:0 0;overflow:hidden;background:var(--giay);color:var(--muc);font-family:"Noto Serif",Georgia,serif}
+#c{position:absolute;inset:0;width:1600px;height:900px}
+section{position:absolute;inset:0 0 58px;padding:62px 90px 0;visibility:hidden}
+section.on{visibility:visible}
+section.toi{color:#f3ead8;--ke:rgba(243,234,216,.3);--phu:#d3c7b0;--son:#ff9a5c}
+h1,h2{font-family:"Noto Serif Display",Georgia,serif;font-weight:300;text-transform:uppercase;letter-spacing:6px;line-height:1.14}
+h1{font-size:122px}h2{font-size:104px;display:flex;align-items:center;gap:38px;white-space:nowrap}
+.dau{flex:none;width:76px;height:76px;border-radius:9px;background:#f27123;color:#fff7ec;display:grid;place-items:center;font:600 34px "Noto Serif Display",serif;letter-spacing:0;transform:rotate(-2deg);position:relative}
+.dau::after{content:"";position:absolute;inset:9px;border:3px solid rgba(246,236,220,.85)}
+.dan{font-style:italic;font-size:35px;line-height:1.42;color:var(--phu);max-width:960px;margin-top:10px}
+section.on h1,section.on h2 .t{animation:but 1.1s .15s both cubic-bezier(.3,.6,.3,1)}
+section.on .dau{animation:dong .4s 1.1s both cubic-bezier(.3,1.7,.5,1)}
+section.on .dan,section.on .noi{animation:tham .7s .6s both}section.on .noi{animation-delay:.9s}
+@keyframes but{from{clip-path:inset(-10% 100% -10% 0)}to{clip-path:inset(-10% -5% -10% 0)}}
+@keyframes dong{from{opacity:0;transform:scale(1.9) rotate(-9deg)}to{opacity:1;transform:rotate(-2deg)}}
+@keyframes tham{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;text-align:left}
+button:focus-visible{outline:3px solid var(--son);outline-offset:4px}
+#logo{position:absolute;right:44px;top:30px;width:150px;padding:12px 14px;border-radius:10px;background:rgba(255,253,248,.92);box-sizing:content-box}#logo.to{width:236px;top:34px;right:60px;padding:0;background:none;border-radius:0}
+/* bản diễn giải đủ ý: tiêu đề nhỏ lại, chữ thân 28-30, mỗi lần chỉ mở một phần */
+section{padding-top:44px}h2{font-size:80px;gap:30px}.dau{width:64px;height:64px;font-size:28px}
+section:not([data-ten="Bìa"])::before{content:"";position:absolute;inset:0 460px 0 0;background:linear-gradient(90deg,rgba(240,234,220,.8) 72%,rgba(240,234,220,0));z-index:-1}section.toi::before{display:none}
+section{isolation:isolate}
+.dan{font-size:30px;line-height:1.48;max-width:1010px}.hoi{font-size:31px;line-height:1.48;max-width:1010px;margin-top:14px}
+.ds{width:1010px;margin-top:22px}.d{font-size:29px;line-height:1.46;padding:15px 0 16px;gap:22px}
+.xep .d{display:block;padding:14px 0 15px 56px;position:relative}.xep .d:hover{padding-left:62px}.xep .d>i{position:absolute;left:0;top:19px}
+.xep .dau2{display:block;font-weight:600}.xep .mo .dau2{color:var(--son)}
+.xep .an{display:none;margin-top:8px}.xep .mo .an{display:block}.xep .an em,.hoi2{display:block;margin-top:8px;color:var(--son)}
+.xep.co .d:not(.mo){display:none}.xep .mo .dau2{font-size:32px}.xep .mo .an{font-size:30px;line-height:1.5}
+.xep .ve{display:none;font:500 24px "Space Grotesk",sans-serif;color:var(--son);border-bottom:2px solid var(--son);padding:6px 0;margin-top:10px}.xep.co .ve{display:inline-block}
+#kd .d,[data-ten="Làm quen"] .d,[data-ten="Chốt"] .d{font-size:28px;padding:13px 0 14px}
+section:has(.xep.co) .dan{display:none}#vd .d:not(.mo) .dau2{font-size:28px;line-height:1.4}#vd .d:not(.mo){padding-top:9px;padding-bottom:10px}#vd .d:not(.mo)>i{top:14px}#vd{width:1010px}
+#vn p{max-width:1000px}
+/* danh sách kiểu tạp chí: số son, kẻ mảnh, không khung thẻ */
+.ds{margin-top:34px;width:940px}
+.d{display:flex;gap:26px;width:100%;border-top:1.5px solid var(--ke);padding:20px 0 22px;font-size:33px;line-height:1.42;align-items:baseline}
+.d>i{flex:none;width:34px;font:600 21px "Space Grotesk",sans-serif;color:var(--son)}
+button.d{transition:color .2s,padding .25s}button.d:hover{color:var(--son);padding-left:10px}button.d.chon{color:var(--son)}
+q,.tr{font-style:italic}q{quotes:"“" "”"}
+.lon{font-size:47px;line-height:1.36}.son{color:var(--son)}
+b{font-weight:600}
+.an{visibility:hidden;opacity:0;transition:opacity .6s}.mo .an,.an.mo{visibility:inherit;opacity:1}
+.nut{font:500 27px "Space Grotesk",sans-serif;border-bottom:2px solid var(--son);color:var(--son);padding:8px 0;margin:18px 0 12px}.nut:hover{color:var(--muc)}.toi .nut:hover{color:#fff}
+.sk{padding:19px 0 21px}.sk.d>i{width:46px;height:46px;border:2px solid var(--muc);border-radius:7px;display:grid;place-items:center;align-self:center;font-size:23px}
+.sk.dung>i{background:#08509f;border-color:#08509f;color:#fff}.sk.dung:hover{color:inherit;padding-left:0}
+.sk.sai{animation:lac .35s}@keyframes lac{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
+.tab{display:flex;gap:44px;margin-top:22px}.tab button{font:500 28px "Space Grotesk",sans-serif;padding:8px 0;border-bottom:3px solid transparent;color:var(--phu)}
+.tab button.on{border-color:var(--son);color:var(--son)}
+#thanh{position:absolute;left:0;right:0;bottom:0;height:58px;color:#eef3fa;background:#06305f;display:flex;align-items:center;gap:8px;padding:0 14px;font:500 17px "Space Grotesk",sans-serif}
+#thanh>button{height:42px;min-width:44px;padding:0 13px;border-radius:7px;text-align:center}#thanh>button:hover{background:#f27123}
+#truc{flex:1;display:flex;gap:10px;height:40px}#truc button{font-size:16px;color:#b7cbe2;border-top:3px solid #2f5a8c;text-align:center;min-width:0;white-space:nowrap}
+#truc button.qua{border-color:#c9743f}#truc button.on{border-color:#f27123;color:#fff}
+#gio{font-size:26px;font-weight:700;min-width:80px;text-align:center;font-variant-numeric:tabular-nums}#gio.het{color:#ff8b73}
+#gc{position:absolute;right:0;top:0;bottom:58px;width:520px;background:#fbf7ed;color:#222;border-left:5px solid #08509f;padding:34px;font-size:23px;line-height:1.48;transform:translateX(105%);visibility:hidden;transition:transform .3s,visibility .3s;overflow:auto}
+#gc.mo{transform:none;visibility:visible}#gc b{display:block;color:#08509f;font:600 20px "Space Grotesk",sans-serif;margin:18px 0 4px}
+#gc h2{font-size:34px;letter-spacing:1px;text-transform:none;display:block;white-space:normal}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body><div id="san"><canvas id="c" aria-hidden="true"></canvas>
+<section data-ten="Bìa" data-phut="0" data-canh="bia">
+<h1 style="margin-top:46px;white-space:nowrap">Chuyện người<br>con gái<br>Nam Xương</h1><p class="dan" style="font-size:42px;margin-top:26px">Nguyễn Dữ. Ngữ văn 9, Kết nối tri thức</p><p class="dan" style="position:absolute;left:90px;bottom:30px;font-size:25px;max-width:none;white-space:nowrap">Bài dạy mẫu ứng tuyển Gia sư Ngữ văn, 1:1, 60 phút. Lương Thị Sang soạn</p>
+</section>
+<section data-ten="Khởi động" data-phut="4" data-canh="bong">
+<h2><span class="t">Một cái bóng</span><span class="dau" aria-hidden="true">M</span></h2><p class="hoi noi">Hồi nhỏ, chắc có lần em giật mình vì một cái bóng in trên tường. Cái bóng không biết nói, cũng không chạm được vào ai. Vậy theo em, <b>một cái bóng có thể làm tan vỡ cả một gia đình không? Vì sao em nghĩ như vậy?</b></p><div class="ds noi" id="kd" style="width:930px"><button class="d"><i>01</i><span>Em nghĩ là không. Cái bóng chỉ là một hình in trên vách, tự nó không làm hại được ai.</span></button><button class="d"><i>02</i><span>Em nghĩ là có, nếu một người nghe kể về cái bóng rồi hiểu sai, mà không chịu hỏi lại cho rõ.</span></button><button class="d"><i>03</i><span>Em chưa chắc. Em muốn tìm hiểu câu chuyện trước rồi mới trả lời.</span></button></div><p class="dan son an" id="kdr" style="margin-top:4px;font-size:27px;max-width:930px;animation:none">Cô ghi lại nguyên lời em vừa nói. Cuối buổi, mình sẽ cùng đọc lại để xem suy nghĩ của em có thay đổi không.</p>
+</section>
+<section data-ten="Làm quen" data-phut="4" data-canh="an">
+<h2><span class="t">Nguyễn Dữ</span><span class="dau" aria-hidden="true">N</span></h2><p class="dan noi">Ông sống ở thế kỉ XVI, thời các thế lực phong kiến tranh giành quyền lực, chiến tranh kéo dài, người dân chịu nhiều khổ cực. Ông làm quan một thời gian ngắn rồi xin về sống ẩn dật.</p><div class="ds noi"><div class="d"><i>01</i><span><b>Truyền kì mạn lục</b> gồm 20 truyện viết bằng chữ Hán. Nhiều truyện viết về những người phụ nữ hiền lành mà gặp bất hạnh. Vũ Nương trong truyện hôm nay là một người như thế.</span></div><div class="d"><i>02</i><span><b>Truyện truyền kì</b> kể chuyện con người trong đời thật, đan xen những điều kì ảo như thần tiên, thuỷ cung, người đã mất trở về.</span></div><div class="d"><i>03</i><span><b class="son">Em thử nghĩ:</b> em đã đọc truyện nào có chi tiết kì ảo chưa? Theo em, người viết đưa điều kì ảo vào một câu chuyện đời thật để làm gì?</span></div></div>
+</section>
+<section data-ten="Cốt truyện" data-phut="7" data-canh="song">
+<h2><span class="t">Việc nào trước?</span><span class="dau" aria-hidden="true">V</span></h2><p class="dan" id="ctl" style="max-width:1400px">Sáu sự việc chính dưới đây đang bị xáo trộn. Em nhớ lại truyện rồi bấm vào từng sự việc theo đúng trình tự xảy ra. Vừa bấm, em vừa nói cho cô nghe vì sao việc trước lại dẫn tới việc sau.</p><div class="ds noi" id="ct" style="width:auto;display:grid;grid-template-columns:1fr 1fr;column-gap:60px"></div>
+</section>
+<section data-ten="Vũ Nương" data-phut="12" data-canh="cuoi">
+<h2><span class="t">Vũ Nương</span><span class="dau" aria-hidden="true">V</span></h2><div class="tab noi" id="vt" style="margin-top:10px"></div><div class="noi" id="vn"></div>
+</section>
+<section data-ten="Ai có lỗi" data-phut="9" data-canh="vach">
+<h2><span class="t">Ai có lỗi?</span><span class="dau" aria-hidden="true">A</span></h2><p class="hoi noi" style="max-width:1080px">Vũ Nương không làm gì sai mà phải chết trong oan ức. <b>Theo em, ai hoặc điều gì đã đẩy nàng đến bước đường ấy?</b> Em bấm vào từng mục để đọc lại bằng chứng, sau đó xếp từ nguyên nhân nặng nhất đến nhẹ nhất và giải thích vì sao em xếp như vậy.</p><div class="ds noi xep" id="tl"></div>
+</section>
+<section class=toi data-ten="Cái bóng" data-phut="8" data-canh="vachtoi">
+<h2><span class="t">Cái bóng</span><span class="dau" aria-hidden="true">C</span></h2><p class="hoi noi" style="max-width:930px">Cùng một cái bóng trên vách, nhưng mỗi người lại nhìn ra một điều khác. <b>Mỗi lần cái bóng xuất hiện, ai là người nhìn thấy hoặc nghe kể? Người đó hiểu cái bóng là gì, và cách hiểu ấy dẫn tới chuyện gì?</b></p><div class="ds noi xep" id="cb" style="width:930px;margin-top:16px"></div>
+</section>
+<section data-ten="Kết truyện" data-phut="5" data-canh="giang">
+<h2><span class="t">Vui hay buồn?</span><span class="dau" aria-hidden="true">V</span></h2><p class="dan noi">Trương Sinh lập đàn giải oan bên bến Hoàng Giang. Vũ Nương hiện về giữa dòng, nói với chồng một câu rồi biến mất:</p><p class="noi" style="font-size:34px;line-height:1.4;margin-top:8px;max-width:1080px"><q>Đa tạ tình chàng, thiếp chẳng thể trở về nhân gian được nữa.</q></p><p class="hoi noi">Có bạn cho rằng đây là một kết thúc có hậu, có bạn lại thấy kết thúc này rất buồn. <b>Em nghiêng về ý kiến nào? Em hãy dẫn một chi tiết trong truyện để bảo vệ ý kiến của mình.</b></p><div class="ds noi xep" id="kt" style="width:930px;margin-top:16px"></div>
+</section>
+<section data-ten="Viết đoạn" data-phut="8" data-canh="truc">
+<h2><span class="t">Viết đoạn</span><span class="dau" aria-hidden="true">V</span></h2><p class="hoi noi"><b>Đề bài:</b> Em hãy viết một đoạn văn khoảng 150 chữ, trình bày suy nghĩ của em về ý nghĩa của chi tiết cái bóng trong Chuyện người con gái Nam Xương.</p><p class="dan noi" style="font-size:27px">Trong giờ, em viết câu mở đoạn và một ý có trích dẫn, phần còn lại em làm ở nhà. Nếu chưa biết bắt đầu từ đâu, em bấm vào từng bước để xem gợi ý.</p><div class="ds noi xep" id="vd" style="margin-top:14px"></div>
+</section>
+<section data-ten="Chốt" data-phut="3" data-canh="chot">
+<h2><span class="t">Một cái bóng</span><span class="dau" aria-hidden="true">M</span></h2><p class="hoi noi" style="max-width:930px">Đầu giờ, cô đã hỏi em: một cái bóng có thể làm tan vỡ cả một gia đình không? <b>Bây giờ, khi đã hiểu câu chuyện, em hãy trả lời lại câu hỏi ấy trong hai, ba câu, và dẫn ít nhất một chi tiết trong truyện để người nghe tin em.</b></p><div class="ds noi" style="width:930px"><div class="d"><i>01</i><span><b class="son">Em nghĩ thêm:</b> nếu được nói với Trương Sinh một lời trước khi chàng đuổi vợ đi, em sẽ nói gì? Câu chuyện này nhắc em điều gì mỗi khi nghe một chuyện không hay về người thân của mình?</span></div><div class="d"><i>02</i><span><b>Bài về nhà:</b> em viết tiếp cho trọn đoạn văn khoảng 150 chữ, đọc to một lần để tự sửa, rồi gửi cô trước buổi sau một ngày. Buổi sau, cô trả bài, hai cô trò cùng sửa những câu chưa rõ ý và luyện một đề đọc hiểu về truyện truyền kì.</span></div></div>
+</section>
+<img id="logo" src="shared/funix-logo.png" alt="FUNiX - Learn with Mentors">
+<aside id="gc" aria-label="Ghi chú của giáo viên"></aside>
+<nav id="thanh"><button id="lui" aria-label="Trang trước">←</button><div id="truc"></div><span id="gio">0:00</span><button id="chay">Bấm giờ</button><button id="mgc">Ghi chú GV (G)</button><button id="toi" aria-label="Trang sau">→</button></nav>
+</div>
+<script src="shared/khung.js"></script><script src="shared/canh.js"></script>
+<script>const $=(s,g=document)=>g.querySelector(s),$$=(s,g=document)=>[...g.querySelectorAll(s)];
+const san=$('#san'),trang=$$('section');let i=0,con=0,dongHo=null;
+const co=()=>{const k=Math.min(innerWidth/1600,innerHeight/900);san.style.transform=`scale(${k}) translate(-50%,-50%)`};addEventListener('resize',co);co();
+
+/* Nền tranh: vẽ theo giây kể từ lúc vào cảnh; đổi cảnh thì loang qua màu giấy. Dùng K (khung.js) và CANH (canh.js). */
+const cv=document.getElementById('c'),cx=cv.getContext('2d');K.k=Math.min(devicePixelRatio||1,1.5);cv.width=1600*K.k;cv.height=900*K.k;
+const VCANH=['cuoi','tien','xa','oan'],tinh=matchMedia('(prefers-reduced-motion:reduce)').matches;let vnK=0,canh='',t0=0,san_sang=false;
+const anh=t=>{cx.setTransform(K.k,0,0,K.k,0,0);CANH.ve(cx,canh,t);const a=1-K.ss(0,.6,t);if(a>0){cx.fillStyle=`rgba(240,234,220,${a})`;cx.fillRect(0,0,1600,900)}};
+const doiCanh=c=>{if(c===canh)return;canh=c;t0=performance.now();if(san_sang&&tinh)anh(8)};
+
+/* Ghi chú giáo viên: mỗi trang gồm việc cần hỏi, ý mong đợi, cách gỡ khi học sinh bí */
+const GC=[
+ ['Trước giờ học','Thử micro, camera, đường truyền trước 10 phút. Chia sẻ riêng cửa sổ slide, bật quyền Annotate để em gạch chân lên màn hình. Gửi link slide để em tự bấm được.','Học sinh đã đọc văn bản ở nhà. Nếu chưa, dùng trang Cốt truyện để kể nhanh.','Mở ghi chú ở cửa sổ riêng để học sinh không nhìn thấy. Bấm tên hoạt động ở thanh dưới để nhảy trang.'],
+ ['Hỏi','Em chọn câu nào, vì sao?','Câu trả lời nào cũng nhận. Ghi lại nguyên lời của em để dùng ở phút cuối.','Nếu em im lặng: kể chuyện lúc nhỏ sợ bóng trên tường, hỏi em có từng nhìn nhầm bóng không.'],
+ ['Hỏi','Mời em trả lời câu hỏi số 3. Nói thêm mục tiêu của buổi học: kể lại được truyện, nhận xét nhân vật dựa vào câu văn trong truyện, viết được đoạn văn về chi tiết cái bóng.','Em nối được với truyện cổ tích đã học, ví dụ Tấm Cám, Thạch Sanh.','Nếu em lẫn truyền kì với cổ tích: nhấn rằng truyền kì có tác giả, viết bằng văn chương trau chuốt.'],
+ ['Làm','Để em tự bấm và đọc to từng sự việc. Giáo viên không nhắc đáp án.','Cưới và đi lính, sinh con nuôi mẹ chồng, nghi oan, tự vẫn, hiểu ra, gặp lại.','Nếu em sai 2 lần: hỏi "Lúc đó bé Đản đã biết nói chưa?".'],
+ ['Hỏi','Mời em đọc to phần dẫn và câu trích, rồi mới đọc câu hỏi. Hỏi thêm: từ nào trong câu cho em biết điều đó?','Mỗi cảnh em nêu được 1 nét tính cách, dùng Annotate khoanh từ ngữ. Em nói trước, giáo viên bấm hiện gợi ý sau.','Mỗi cảnh 3 phút. Nếu chậm, giữ cảnh 2 và 4, hai cảnh còn lại giao về nhà. Ở cảnh 4, nói rõ với em: ngày nay khi oan ức hay bế tắc, em luôn có thể nói với bố mẹ, thầy cô để được giúp.'],
+ ['Hỏi','Nếu em là hàng xóm, em sẽ nói gì với Trương Sinh?','Trương Sinh lỗi nặng nhất: đa nghi, không hỏi rõ, giấu lí do. Em có thể nêu thêm chiến tranh và lễ giáo.','Khi em đổ lỗi cho bé Đản: hỏi "Em bé 3 tuổi có biết mình đang nói sai không?".'],
+ ['Hỏi','Ai nhìn thấy bóng? Người đó hiểu bóng là gì?','Em thấy cùng một chi tiết vừa thắt nút vừa cởi nút.','Tắt bớt đèn, giơ tay tạo bóng lên tường trước camera cho em xem. Mất mạng giữa chừng: nhắn em viết câu trả lời vào chat, vào lại dạy tiếp.'],
+ ['Hỏi','Em nghiêng về bên nào? Đưa một câu trong truyện.','Không chấm vui hay buồn, chấm ở bằng chứng.','Nếu em nói "vui": hỏi bé Đản có gặp lại mẹ không.'],
+ ['Làm','Em gõ vào khung chat Zoom hoặc tài liệu chung. Giáo viên xem và sửa ngay 1 câu.','1 câu mở đoạn và 1 ý có trích dẫn.','Nếu em chưa viết được: bấm từng bước để hiện câu hỏi gợi ý và câu mở đầu. Nếu em khá: không mở gợi ý.'],
+ ['Chốt','Đọc lại câu trả lời đầu giờ của em, để em tự thấy mình nghĩ khác ra sao.','1 câu có bằng chứng.','Sau buổi: điền phiếu theo dõi và gửi nhận xét cho phụ huynh trong ngày.']];
+let cuaSo=null;
+const vGC=()=>{const [a,b,c,d]=GC[i];$('#gc').innerHTML=`<h2>${trang[i].dataset.ten}, ${trang[i].dataset.phut} phút</h2><b>${a}</b>${b}<b>${i?'Mong đợi':'Chuẩn bị'}</b>${c}<b>${i?'Khi học sinh bí hoặc thiếu giờ':'Cách dùng'}</b>${d}`;if(cuaSo&&!cuaSo.closed)cuaSo.document.body.innerHTML=$('#gc').innerHTML;$('#gc').insertAdjacentHTML('beforeend','<br><br><button class="nut" style="font-size:20px">Mở cửa sổ riêng</button>');$('#gc .nut').onclick=()=>{cuaSo=open('','ghichu','width=460,height=640');if(!cuaSo)return;cuaSo.document.title='Ghi chú giáo viên';cuaSo.document.body.style.cssText='font:18px/1.5 sans-serif;padding:20px';$('#gc').classList.remove('mo');vGC()}};
+
+const phut=()=>+trang[i].dataset.phut*60;
+const vGio=()=>{const a=Math.abs(con);$('#gio').textContent=(con<0?'-':'')+Math.floor(a/60)+':'+String(a%60).padStart(2,'0');$('#gio').classList.toggle('het',con<0)};
+const dung=()=>{clearInterval(dongHo);dongHo=null;$('#chay').textContent='Bấm giờ'};
+const den=n=>{i=Math.max(0,Math.min(trang.length-1,n));$('#logo').classList.toggle('to',i===0);doiCanh(i===4?VCANH[vnK]:trang[i].dataset.canh);trang.forEach((s,k)=>s.classList.toggle('on',k===i));$$('#truc button').forEach(b=>{const k=+b.dataset.k;b.className=k===i?'on':k<i?'qua':''});dung();con=phut();vGio();vGC();history.replaceState(null,'','#'+(i+1))};
+trang.forEach((s,k)=>{if(!+s.dataset.phut)return;const b=document.createElement('button');b.dataset.k=k;b.style.flex=Math.max(7.5,+s.dataset.phut);b.textContent=`${s.dataset.ten} ${s.dataset.phut}'`;b.onclick=()=>den(k);$('#truc').append(b)});
+$('#lui').onclick=()=>den(i-1);$('#toi').onclick=()=>den(i+1);
+$('#chay').onclick=()=>{if(dongHo)return dung();$('#chay').textContent='Dừng';dongHo=setInterval(()=>{con--;vGio()},1000)};
+const mGC=()=>$('#gc').classList.toggle('mo');$('#mgc').onclick=mGC;
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='PageDown')den(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')den(i-1);if(e.key.toLowerCase()==='g')mGC()});
+
+$$('#kd button').forEach(b=>b.onclick=()=>{$$('#kd button').forEach(x=>x.classList.toggle('chon',x===b));$('#kdr').classList.add('mo')});
+
+const SK=['Trương Sinh cưới Vũ Nương. Vợ chồng sum họp chưa được bao lâu thì chàng phải đi lính.','Ở nhà, Vũ Nương sinh bé Đản, một mình nuôi con, chăm mẹ chồng đau ốm và lo ma chay khi bà qua đời.','Trương Sinh trở về. Nghe lời con nhỏ, chàng nghi vợ hư hỏng rồi mắng nhiếc, đánh đuổi nàng.','Vũ Nương giải thích mà chồng không tin. Nàng gieo mình xuống bến Hoàng Giang.','Một đêm, bé Đản chỉ vào cái bóng trên vách và gọi là cha. Trương Sinh hiểu ra vợ mình bị oan.','Phan Lang gặp Vũ Nương dưới thuỷ cung. Trương Sinh lập đàn giải oan, nàng hiện về giữa sông rồi biến mất.'];
+let buoc=0;[3,0,4,1,5,2].forEach(k=>{const b=document.createElement('button');b.className='d sk';b.innerHTML=`<i></i><span>${SK[k]}</span>`;b.onclick=()=>{if(b.classList.contains('dung'))return;if(k===buoc){b.classList.add('dung');$('i',b).textContent=++buoc;if(buoc===6)$('#ctl').textContent='Em xếp đúng rồi. Bây giờ em kể lại câu chuyện bằng lời của mình trong khoảng một phút. Theo em, sự việc nào đã đẩy câu chuyện sang hướng bi kịch, và vì sao em chọn sự việc đó?'}else{b.classList.remove('sai');void b.offsetWidth;b.classList.add('sai')}};$('#ct').append(b)});
+
+const VN=[
+ ['Khi mới lấy chồng','Trương Sinh vốn có tính đa nghi, đối với vợ thì phòng ngừa quá sức. Biết tính chồng như vậy, Vũ Nương luôn giữ gìn khuôn phép, không để vợ chồng phải bất hoà.','','Em thử đặt mình vào vị trí của Vũ Nương: sống cạnh một người lúc nào cũng nghi ngờ mình, em sẽ cảm thấy thế nào? Cách nàng giữ cho gia đình êm ấm cho em biết nàng là người ra sao?','Sống như vậy hẳn rất căng thẳng, vì một lời nói hay một việc làm nhỏ cũng có thể bị hiểu sai. Vũ Nương chọn cách nhường nhịn và cư xử đúng mực. Điều đó cho thấy nàng hiền thục, hiểu tính chồng và rất quý hạnh phúc gia đình. Chi tiết này cũng báo trước một điều: sự yên ấm ấy mong manh, vì chỉ có một người cố gắng giữ gìn.'],
+ ['Khi tiễn chồng','Trương Sinh phải đi lính. Lúc chia tay, Vũ Nương rót chén rượu đầy, nói rằng nàng không mong chồng được phong hầu, mặc áo gấm trở về:','chỉ xin ngày về mang theo được hai chữ bình yên','Người ra trận lập được công lớn có thể được ban chức tước, giàu sang. Vì sao Vũ Nương không mong điều đó mà chỉ xin hai chữ “bình yên”? Qua lời dặn ấy, em hiểu nàng coi điều gì là quý nhất?','Với Vũ Nương, chức tước không quý bằng việc chồng còn sống trở về. Chữ “chỉ xin” rất khiêm nhường, nhưng trong thời chiến tranh, “bình yên” lại là điều khó có được nhất. Lời dặn cho thấy nàng thương chồng, không ham danh lợi, và chỉ ao ước một gia đình được ở bên nhau.'],
+ ['Khi xa chồng','Vũ Nương sinh con khi chồng đi vắng, một mình nuôi con và chăm mẹ chồng đau ốm. Bà mất, nàng lo ma chay chu đáo như với cha mẹ đẻ. Trước lúc qua đời, bà nói với nàng:','xanh kia quyết chẳng phụ con, cũng như con đã chẳng phụ mẹ','“Xanh kia” nghĩa là trời xanh. Người mẹ chồng tin rằng trời sẽ không phụ nàng. Theo em, vì sao lời của bà lại đáng tin? Lời ấy giúp em hiểu thêm điều gì về những năm nàng sống xa chồng?','Bà sống cùng nhà, chứng kiến nàng vất vả mỗi ngày, nên lời của bà là lời của người trong cuộc. Bà công nhận nàng hiếu thảo, tận tuỵ, thật lòng với nhà chồng. Lời ấy còn làm người đọc xót xa hơn: chính mẹ của Trương Sinh đã tin nàng, vậy mà chàng lại không tin.'],
+ ['Khi bị nghi oan','Trương Sinh trở về, nghe lời con nhỏ rồi đinh ninh là vợ hư. Vũ Nương khóc, nhắc lại tình nghĩa vợ chồng, hỏi ai đã nói ra chuyện ấy, nhưng chồng giấu không kể. Nàng nói:','Cách biệt ba năm giữ gìn một tiết','“Giữ gìn một tiết” nghĩa là giữ trọn lòng chung thuỷ. Vũ Nương đã làm những gì để chồng hiểu mình? Theo em, nàng tìm đến cái chết vì yếu đuối, hay vì xã hội lúc ấy không cho nàng một con đường nào khác?','Nàng giải thích, nhắc lại tình nghĩa, xin chồng đừng nghi oan. Họ hàng, làng xóm cũng bênh vực, nhưng chàng không nghe. Người vợ bị đuổi vì mang tiếng thất tiết khi ấy gần như không còn chỗ nương thân. Cái chết của nàng là lời kêu oan của một người coi trọng danh dự, và cũng là lời tố cáo xã hội đã không bảo vệ nàng.']];
+const vVN=k=>{$$('#vt button').forEach((b,j)=>b.classList.toggle('on',j===k));const [,c,t,h,g]=VN[k];vnK=k;if(trang[4].classList.contains('on'))doiCanh(VCANH[k]);$('#vn').innerHTML=`<p class="dan" style="margin-top:18px;color:var(--muc);font-style:normal">${c}</p>${t?`<p style="font-size:38px;line-height:1.36;margin-top:12px"><q>${t}</q></p>`:''}<p class="hoi" style="border-top:1.5px solid var(--ke);padding-top:16px;margin-top:18px"><b class="son nh">Câu hỏi.</b> <span class="nd">${h}</span></p><button class="nut" style="margin:10px 0 0">Em trả lời xong, xem gợi ý</button>`;let m=false;$('#vn .nut').onclick=()=>{m=!m;$('#vn .nh').textContent=m?'Gợi ý.':'Câu hỏi.';$('#vn .nd').textContent=m?g:h;$('#vn .nut').textContent=m?'Đọc lại câu hỏi':'Em trả lời xong, xem gợi ý'}};
+VN.forEach((v,k)=>{const b=document.createElement('button');b.textContent=v[0];b.onclick=()=>vVN(k);$('#vt').append(b)});vVN(0);
+
+/* Danh sách mở từng phần: mỗi lần chỉ mở một mục để trang không đặc chữ */
+const xep=(o,ds)=>ds.forEach(([t,c,h],n)=>{const b=document.createElement('button');b.className='d';b.setAttribute('aria-expanded','false');b.innerHTML=`<i>0${n+1}</i><span class="dau2">${t}</span><span class="an">${c}${h?`<em>${h}</em>`:''}</span>`;b.onclick=()=>{const m=!b.classList.contains('mo');$$('.d',$(o)).forEach(x=>{const y=x===b&&m;x.classList.toggle('mo',y);x.setAttribute('aria-expanded',y)});$(o).classList.toggle('co',m)};$(o).append(b);if(n===ds.length-1){const v=document.createElement('button');v.className='ve';v.textContent='Xem lại cả danh sách';v.onclick=()=>$('.d.mo',$(o)).click();$(o).append(v)}});
+xep('#tl',[
+ ['Trương Sinh, người chồng đa nghi','Nghe lời con, chàng không hỏi cho rõ mà về nhà mắng nhiếc, đánh đuổi vợ. Vợ hỏi ai nói, chàng <q>giấu không kể lời con nói</q>. Họ hàng, làng xóm bênh vực nàng, chàng cũng không tin.','Chỉ cần chàng nói ra lời của con, mọi chuyện đã có thể khác. Theo em, vì sao chàng lại giấu?'],
+ ['Bé Đản, đứa con còn thơ dại','Bé kể có một người đàn ông <q>đêm nào cũng đến</q> nhưng <q>chẳng bao giờ bế Đản cả</q>. Bé chỉ nói đúng điều mắt mình nhìn thấy và tin lời mẹ đùa.','Một lời nói thật vì sao lại gây ra tai hoạ? Lỗi nằm ở người nói, hay ở người nghe đã vội tin mà không tìm hiểu?'],
+ ['Chiến tranh, cuộc chia xa ba năm','Chiến tranh bắt chồng xa vợ, cha xa con. Bé Đản lớn lên không biết mặt cha, còn Trương Sinh không biết vợ mình đã sống vất vả thế nào.','Nếu không có những năm chia xa ấy, cái bóng trên vách có bao giờ trở thành “cha Đản” không?'],
+ ['Lễ giáo phong kiến, luật lệ bất công với phụ nữ','Người chồng có quyền mắng chửi và đuổi vợ. Người vợ bị nghi là thất tiết thì mất hết danh dự, dù chưa ai đưa ra bằng chứng.','Vì sao một người vợ sống tử tế suốt ba năm lại không có cách nào tự bảo vệ mình trước một lời buộc tội?']]);
+xep('#cb',[
+ ['Lần thứ nhất: những đêm Vũ Nương một mình nuôi con','Nàng hay đùa con, <q>trỏ bóng mình mà bảo là cha Đản</q>. Với nàng, đó là cách dỗ con và vơi bớt nỗi nhớ chồng. Với bé Đản, cái bóng ấy thật sự là cha.'],
+ ['Lần thứ hai: khi Trương Sinh vừa trở về','Bé Đản kể về người đàn ông <q>đêm nào cũng đến</q>. Trương Sinh không nhìn thấy cái bóng, chàng chỉ nghe kể, rồi tin đó là người tình của vợ. Từ sự hiểu lầm ấy, Vũ Nương bị đuổi đi và phải chết oan.'],
+ ['Lần thứ ba: một đêm sau khi Vũ Nương đã mất','Bé Đản chỉ bóng Trương Sinh trên vách và nói: <q>Cha Đản lại đến kia kìa!</q> Lần này chàng tận mắt nhìn thấy, hiểu ra vợ mình bị oan, nhưng đã quá muộn.'],
+ ['Nhìn lại: vì sao nói cái bóng vừa thắt nút, vừa mở nút cho câu chuyện?','Cái bóng gây ra hiểu lầm, đẩy câu chuyện tới bi kịch, rồi cũng chính cái bóng làm sáng tỏ sự thật. Cuối truyện, <q>bóng nàng loang loáng mờ nhạt dần</q>: người từng lấy bóng mình để dỗ con, nay chỉ còn là một chiếc bóng.']]);
+xep('#kt',[
+ ['Vì sao có thể xem đây là một kết thúc có hậu?','Vũ Nương được cứu, được sống ở thuỷ cung, nơi mọi người đối xử tử tế với nàng. Nàng được giải oan trước mặt chồng. Người đọc được an ủi rằng người tốt cuối cùng cũng được đền đáp.'],
+ ['Vì sao kết thúc này vẫn để lại nỗi buồn?','Nàng chỉ hiện về trong chốc lát rồi tan biến. Bé Đản vẫn mất mẹ, Trương Sinh vẫn mất vợ. Lời giải oan đến khi hạnh phúc không còn cách nào lấy lại được.'],
+ ['Nếu truyện dừng ở lúc Trương Sinh hiểu ra sự thật, em thấy mất đi điều gì?','Ta sẽ không biết Vũ Nương nghĩ gì sau tất cả, và không thấy tấm lòng của tác giả: ông thương nàng, muốn trả lại danh dự cho nàng, nhưng vẫn để người đọc hiểu rằng có những mất mát không thể bù đắp.']]);
+xep('#vd',[
+ ['Mở đoạn: giới thiệu chi tiết và nêu nhận xét chung của em','Trong rất nhiều chi tiết của truyện, vì sao em chọn viết về cái bóng? Chi tiết ấy để lại trong em ấn tượng gì?','Em có thể bắt đầu: Trong Chuyện người con gái Nam Xương, chi tiết khiến em nhớ nhất là cái bóng trên vách, bởi...'],
+ ['Đưa bằng chứng: nhắc lại cái bóng đã xuất hiện thế nào','Cái bóng xuất hiện vào lúc nào, trong hoàn cảnh nào của Vũ Nương? Em chọn một câu trong truyện và đặt vào ngoặc kép.','Em có thể bắt đầu: Những đêm chồng đi vắng, Vũ Nương thường...'],
+ ['Phân tích: cái bóng đã làm thay đổi câu chuyện ra sao','Lời đùa của người mẹ vì sao lại trở thành cớ để người chồng nghi oan? Vì sao cũng chính cái bóng lại giúp chàng hiểu ra sự thật?','Em có thể bắt đầu: Điều đáng nói là cùng một cái bóng, nhưng khi đến tai Trương Sinh...'],
+ ['Nêu suy nghĩ: điều em hiểu về số phận Vũ Nương và về cuộc sống','Hạnh phúc của Vũ Nương mong manh đến mức nào? Từ câu chuyện của nàng, em nghĩ gì về lòng tin giữa những người thân trong gia đình?','Em có thể bắt đầu: Một cái bóng cũng đủ làm tan một gia đình, điều đó cho em thấy...']]);
+den((parseInt(location.hash.slice(1))||1)-1);
+
+CANH.chuanBi();san_sang=true;t0=performance.now();let truoc=0;
+if(tinh)anh(8);else requestAnimationFrame(function lap(n){if(n-truoc>30){truoc=n;anh(Math.max(0,(n-t0)/1000))}requestAnimationFrame(lap)});
+</script></body></html>
