@@ -39,7 +39,7 @@ section{isolation:isolate}
 .xep.co .d:not(.mo){display:none}.xep .mo .dau2{font-size:32px}.xep .mo .an{font-size:30px;line-height:1.5}
 .xep .ve{display:none;font:500 24px "Space Grotesk",sans-serif;color:var(--son);border-bottom:2px solid var(--son);padding:6px 0;margin-top:10px}.xep.co .ve{display:inline-block}
 #kd .d,[data-ten="Làm quen"] .d,[data-ten="Chốt"] .d{font-size:28px;padding:13px 0 14px}
-section:has(.xep.co) .dan{display:none}#vd .d:not(.mo) .dau2{font-size:28px;line-height:1.4}#vd .d:not(.mo){padding-top:9px;padding-bottom:10px}#vd .d:not(.mo)>i{top:14px}#vd{width:1010px}
+section:has(.xep.co) .dan{display:none}section:has(.xep.da) .dan{animation:none}#vd .d:not(.mo) .dau2{font-size:28px;line-height:1.4}#vd .d:not(.mo){padding-top:9px;padding-bottom:10px}#vd .d:not(.mo)>i{top:14px}#vd{width:1010px}
 #vn p{max-width:1000px}
 /* danh sách kiểu tạp chí: số son, kẻ mảnh, không khung thẻ */
 .ds{margin-top:34px;width:940px}
@@ -150,7 +150,7 @@ const vVN=k=>{$$('#vt button').forEach((b,j)=>b.classList.toggle('on',j===k));co
 VN.forEach((v,k)=>{const b=document.createElement('button');b.textContent=v[0];b.onclick=()=>vVN(k);$('#vt').append(b)});vVN(0);
 
 /* Danh sách mở từng phần: mỗi lần chỉ mở một mục để trang không đặc chữ */
-const xep=(o,ds)=>ds.forEach(([t,c,h],n)=>{const b=document.createElement('button');b.className='d';b.setAttribute('aria-expanded','false');b.innerHTML=`<i>0${n+1}</i><span class="dau2">${t}</span><span class="an">${c}${h?`<em>${h}</em>`:''}</span>`;b.onclick=()=>{const m=!b.classList.contains('mo');$$('.d',$(o)).forEach(x=>{const y=x===b&&m;x.classList.toggle('mo',y);x.setAttribute('aria-expanded',y)});$(o).classList.toggle('co',m)};$(o).append(b);if(n===ds.length-1){const v=document.createElement('button');v.className='ve';v.textContent='Xem lại cả danh sách';v.onclick=()=>$('.d.mo',$(o)).click();$(o).append(v)}});
+const xep=(o,ds)=>ds.forEach(([t,c,h],n)=>{const b=document.createElement('button');b.className='d';b.setAttribute('aria-expanded','false');b.innerHTML=`<i>0${n+1}</i><span class="dau2">${t}</span><span class="an">${c}${h?`<em>${h}</em>`:''}</span>`;b.onclick=()=>{const m=!b.classList.contains('mo');$(o).classList.add('da');$$('.d',$(o)).forEach(x=>{const y=x===b&&m;x.classList.toggle('mo',y);x.setAttribute('aria-expanded',y)});$(o).classList.toggle('co',m)};$(o).append(b);if(n===ds.length-1){const v=document.createElement('button');v.className='ve';v.textContent='Xem lại cả danh sách';v.onclick=()=>$('.d.mo',$(o)).click();$(o).append(v)}});
 xep('#tl',[
  ['Trương Sinh, người chồng đa nghi','Nghe lời con, chàng không hỏi cho rõ mà về nhà mắng nhiếc, đánh đuổi vợ. Vợ hỏi ai nói, chàng <q>giấu không kể lời con nói</q>. Họ hàng, làng xóm bênh vực nàng, chàng cũng không tin.','Chỉ cần chàng nói ra lời của con, mọi chuyện đã có thể khác. Theo em, vì sao chàng lại giấu?'],
  ['Bé Đản, đứa con còn thơ dại','Bé kể có một người đàn ông <q>đêm nào cũng đến</q> nhưng <q>chẳng bao giờ bế Đản cả</q>. Bé chỉ nói đúng điều mắt mình nhìn thấy và tin lời mẹ đùa.','Một lời nói thật vì sao lại gây ra tai hoạ? Lỗi nằm ở người nói, hay ở người nghe đã vội tin mà không tìm hiểu?'],
