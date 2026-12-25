@@ -48,12 +48,12 @@
 </head>
 <body>
 
-<div class="topbar">MĐ09 · Nhập môn Truyền thông đa phương tiện · Chương 2 · Mini game</div>
+<div class="topbar"></div>
 
 <main>
   <div class="intro">
     <h1>Nhân vật hay dữ liệu</h1>
-    <p>Đọc mô tả rồi bấm đúng ô, nhanh và chính xác càng nhiều điểm.</p>
+    <p>Câu trong ô trắng đang kể chuyện bằng cách nào? Bấm vào một trong hai ô bên dưới.</p>
   </div>
 
   <div class="hud">
@@ -154,7 +154,7 @@ function answer(choice){
     } else {
       render();
     }
-  }, 700);
+  }, choice === correct ? 900 : 2400);
 }
 
 function showFinal(){

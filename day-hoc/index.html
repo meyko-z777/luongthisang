@@ -61,11 +61,6 @@ ul.y{margin:18px 0 0;padding:0;list-style:none}ul.y li{padding:9px 0 9px 24px;po
 /* chơi thử */
 .choi{background:linear-gradient(170deg,#22336a,#172246);color:#dfe5f8}.choi h2{color:#fff}
 .choi .w{display:grid;grid-template-columns:1fr 1.5fr;gap:54px;align-items:center}
-.chon{display:grid;gap:10px;margin-top:28px}
-.chon button{all:unset;box-sizing:border-box;cursor:pointer;padding:15px 18px;border-radius:12px;background:#ffffff12;transition:background .2s}
-.chon button b{display:block;color:#fff;font-size:18px}.chon button span{font-size:15px;color:#c3cdec}
-.chon button:hover{background:#ffffff20}.chon button[aria-pressed=true]{background:#fff}.chon button[aria-pressed=true] b{color:var(--xanh)}.chon button[aria-pressed=true] span{color:var(--phu)}
-.chon button:focus-visible{outline:3px solid #ffb48a}
 .choi iframe{width:100%;height:660px;border:0;border-radius:18px;background:#fff;box-shadow:0 40px 70px -24px #000a}
 /* slide */
 .bo{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 30px;margin-top:42px}
@@ -91,6 +86,11 @@ dialog button{margin:14px auto 0;display:block;font:800 16px var(--b);min-height
 .mo .w,.dau,.bai,.bai+.bai,.choi .w,.zalo,.v.to,.cach .w{grid-template-columns:1fr;gap:30px}.bai+.bai .hinh{order:0}.bai+.bai{margin-top:72px}
 .bo{grid-template-columns:1fr}.luoi{grid-template-columns:1fr}.the{grid-template-columns:1fr 1fr}.zalo{padding:32px 26px}.zalo img{width:200px;margin:auto}.w{width:calc(100% - 40px)}.hinh a+a{right:0}.bai+.bai .hinh a+a{left:0}.choi iframe{height:640px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.chon{display:grid;gap:10px;margin-top:28px}
+.chon button{all:unset;box-sizing:border-box;cursor:pointer;padding:15px 18px;border-radius:12px;background:#ffffff12;transition:background .2s}
+.chon button b{display:block;color:#fff;font-size:18px}.chon button span{font-size:15px;color:#c3cdec}
+.chon button:hover{background:#ffffff20}.chon button[aria-pressed=true]{background:#fff}.chon button[aria-pressed=true] b{color:var(--xanh)}.chon button[aria-pressed=true] span{color:var(--phu)}
+.chon button:focus-visible{outline:3px solid #ffb48a}
 </style>
 </head>
 <body>
@@ -145,13 +145,12 @@ dialog button{margin:14px auto 0;display:block;font:800 16px var(--b);min-height
 
 <section class="choi" id="choi"><div class="w">
  <div><h2>Mời anh chị chơi thử</h2>
- <p>Tôi hay cho lớp ôn bài bằng trò chơi ngắn. Đây là ba trò trong môn Nhập môn Truyền thông đa phương tiện, chơi được ngay trên trang này.</p>
+ <p>Đây là hai trò ôn bài ngắn trong môn Nhập môn Truyền thông đa phương tiện, chơi được ngay trên trang này. Mỗi trò có 8 câu.</p>
  <div class="chon" id="chon">
-  <button aria-pressed="true" data-g="lat-the"><b>Lật thẻ ghép cặp</b><span>Ghép tên xu thế với mô tả</span></button>
-  <button aria-pressed="false" data-g="phan-loai"><b>Nhân vật hay dữ liệu</b><span>Nhận ra hai cách kể chuyện</span></button>
-  <button aria-pressed="false" data-g="san-pham-hay-du-an"><b>Sản phẩm hay dự án</b><span>Mỗi câu 8 giây, chọn đúng hay sai</span></button>
+  <button aria-pressed="true" data-g="phan-loai"><b>Nhân vật hay dữ liệu</b><span>Đọc câu trong ô trắng, bấm chọn cách kể chuyện</span></button>
+  <button aria-pressed="false" data-g="san-pham-hay-du-an"><b>Sản phẩm hay dự án</b><span>Đọc câu, bấm Đúng hoặc Sai trong 8 giây</span></button>
  </div></div>
- <iframe id="khung" loading="lazy" src="tro-choi/lat-the.html" title="Trò chơi ôn bài"></iframe>
+ <iframe id="khung" loading="lazy" src="tro-choi/phan-loai.html" title="Trò chơi ôn bài"></iframe>
 </div></section>
 
 <section id="slide"><div class="w">
@@ -200,8 +199,9 @@ dialog button{margin:14px auto 0;display:block;font:800 16px var(--b);min-height
 <script>
 const $=(s,g=document)=>g.querySelector(s),$$=(s,g=document)=>[...g.querySelectorAll(s)];
 const bat=(nhom,b)=>$$('button',nhom).forEach(x=>x.setAttribute('aria-pressed',x===b));
-$('#theweb').onclick=e=>{const b=e.target.closest('button');if(!b)return;bat($('#theweb'),b);$('#anhweb').src=`img/${b.dataset.a}.jpg`;$('#anhweb').alt=b.textContent+' của web môn học';$('#chuweb').textContent=b.dataset.c};
 $('#chon').onclick=e=>{const b=e.target.closest('button');if(!b)return;bat($('#chon'),b);$('#khung').src=`tro-choi/${b.dataset.g}.html`};
+$('#theweb').onclick=e=>{const b=e.target.closest('button');if(!b)return;bat($('#theweb'),b);$('#anhweb').src=`img/${b.dataset.a}.jpg`;$('#anhweb').alt=b.textContent+' của web môn học';$('#chuweb').textContent=b.dataset.c};
+
 const to=$('#to');$$('.bo button').forEach(b=>b.onclick=()=>{const i=$('img',b);$('img',to).src=i.src;$('img',to).alt=i.alt;to.showModal()});to.onclick=e=>{if(e.target.tagName!=='IMG')to.close()};
 // chỉ một video phát mỗi lúc
 const vs=$$('video');vs.forEach(v=>v.addEventListener('play',()=>vs.forEach(o=>o!==v&&o.pause())));
