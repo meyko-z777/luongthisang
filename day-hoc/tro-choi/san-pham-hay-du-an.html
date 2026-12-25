@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sản phẩm hay dự án</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:'Montserrat',-apple-system,'Segoe UI',sans-serif; background:linear-gradient(180deg,#7DD3FC 0%,#38BDF8 55%,#0EA5E9 100%); min-height:100vh; color:#0F172A; }
+  main{ max-width:760px; margin:0 auto; padding:26px 16px 60px; }
+  header{ text-align:center; margin-bottom:16px; }
+  .kicker{ display:inline-block; background:rgba(255,255,255,0.92); color:#0369A1; font-size:12px; font-weight:800; padding:6px 16px; border-radius:20px; margin-bottom:10px; }
+  h1{ color:#fff; font-size:28px; font-weight:900; margin:0 0 6px; text-shadow:0 2px 6px rgba(3,60,90,0.25); }
+  header p{ color:rgba(255,255,255,0.92); font-weight:600; margin:0; font-size:14px; }
+
+  .hud{ display:flex; justify-content:center; gap:10px; margin:16px 0; }
+  .hud .pill{ background:rgba(255,255,255,0.95); border-radius:14px; padding:8px 16px; font-weight:800; font-size:14px; color:#0369A1; }
+
+  .barwrap{ background:rgba(255,255,255,0.25); border-radius:8px; height:10px; margin-bottom:16px; overflow:hidden; }
+  .bar{ height:100%; background:#FACC15; border-radius:8px; width:100%; }
+
+  .stage{ background:#fff; border-radius:18px; padding:30px 24px; text-align:center; margin-bottom:18px; min-height:100px; display:flex; align-items:center; justify-content:center; box-shadow:0 8px 24px rgba(3,60,90,0.2); }
+  .stage .txt{ font-size:17px; font-weight:700; line-height:1.5; }
+
+  .choices{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:14px; }
+  .choice{ border:none; border-radius:16px; padding:20px; font-family:inherit; font-weight:900; font-size:18px; cursor:pointer; }
+  .choice.dung{ background:#16A34A; color:#fff; }
+  .choice.sai{ background:#DC2626; color:#fff; }
+  .choice:disabled{ opacity:0.5; }
+
+  .feedback{ text-align:center; font-size:13.5px; font-weight:700; min-height:20px; margin-bottom:10px; color:#fff; }
+
+  .finalwrap{ display:none; background:#fff; border-radius:24px; padding:36px 24px; text-align:center; box-shadow:0 8px 24px rgba(3,60,90,0.2); }
+  .finalwrap p{ color:#64748B; margin:0 0 14px; }
+  .btn{ background:#F97316; color:#fff; border:none; font-family:inherit; font-weight:800; font-size:16px; padding:14px 30px; border-radius:14px; cursor:pointer; }
+  .finalwrap .scoreline{ font-size:30px; font-weight:900; color:#0C4A6E; margin:6px 0; }
+</style>
+</head>
+<body>
+<main>
+<div id="playArea">
+  <header>
+    <span class="kicker">3.3 DỰ ÁN · MINI GAME</span>
+    <h1>Sản phẩm hay dự án</h1>
+    <p>Mỗi câu có 8 giây, đúng hay sai bấm thật nhanh.</p>
+  </header>
+
+  <div class="hud">
+    <div class="pill">⭐ <span id="scorePill">0</span></div>
+    <div class="pill" id="progressPill">1 / 8</div>
+  </div>
+
+  <div class="barwrap"><div class="bar" id="bar"></div></div>
+  <div class="stage"><div class="txt" id="stageText"></div></div>
+
+  <div class="choices">
+    <button class="choice dung" id="btnDung" onclick="answer(true)">ĐÚNG</button>
+    <button class="choice sai" id="btnSai" onclick="answer(false)">SAI</button>
+  </div>
+  <div class="feedback" id="feedback"></div>
+</div>
+
+<div class="finalwrap" id="final">
+  <div style="font-size:44px;">🏁</div>
+  <div class="scoreline" id="finalScore"></div>
+  <p>Ôn lại đúng phần Sản phẩm và Dự án, tám thành phần, ba tầng đo lường ở mục 3.3.</p>
+  <button class="btn" onclick="startGame()">Chơi lại</button>
+</div>
+</main>
+
+<script>
+const ITEMS = [
+  { text: "Một video quảng cáo đơn lẻ là một dự án, không phải một sản phẩm", answer: false },
+  { text: "Dự án gồm nhiều sản phẩm cùng phục vụ một mục tiêu chung", answer: true },
+  { text: "Kinh phí không nằm trong tám thành phần của một dự án truyền thông", answer: false },
+  { text: "Lượt thích, bình luận, chia sẻ thuộc tầng đo lường Tương tác", answer: true },
+  { text: "Số người đăng ký, mua hàng, tải ứng dụng thuộc tầng đo lường Tiếp cận", answer: false },
+  { text: "Trong case Techcombank, số liệu Chuyển đổi là số khách hàng bật tính năng Sinh lời tự động", answer: true },
+  { text: "Trước khi tin một số liệu trong báo cáo xu hướng, nên kiểm tra xem ai là người thực hiện báo cáo đó", answer: true },
+  { text: "Số liệu 43% trong báo cáo Reuters Institute là số đo hành vi thực tế đã xảy ra, không phải dự báo", answer: false },
+];
+
+const TIME_PER_Q = 8000;
+
+function shuffle(arr){ const a=[...arr]; for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
+let order = [];
+let idx = 0;
+let score = 0;
+let locked = false;
+let barTimeout = null;
+
+function startGame(){
+  order = shuffle(ITEMS);
+  idx = 0; score = 0;
+  document.getElementById('final').style.display = 'none';
+  document.getElementById('playArea').style.display = 'block';
+  showQuestion();
+}
+
+function showQuestion(){
+  locked = false;
+  document.getElementById('scorePill').textContent = score;
+  document.getElementById('progressPill').textContent = (idx + 1) + ' / ' + order.length;
+  document.getElementById('stageText').textContent = order[idx].text;
+  document.getElementById('feedback').textContent = '';
+  document.getElementById('btnDung').disabled = false;
+  document.getElementById('btnSai').disabled = false;
+
+  const bar = document.getElementById('bar');
+  bar.style.transition = 'none';
+  bar.style.width = '100%';
+  void bar.offsetWidth;
+  bar.style.transition = 'width ' + TIME_PER_Q + 'ms linear';
+  bar.style.width = '0%';
+
+  if(barTimeout) clearTimeout(barTimeout);
+  barTimeout = setTimeout(() => { if(!locked) answer(null); }, TIME_PER_Q);
+}
+
+function answer(choice){
+  if(locked) return;
+  locked = true;
+  if(barTimeout){ clearTimeout(barTimeout); barTimeout = null; }
+  document.getElementById('btnDung').disabled = true;
+  document.getElementById('btnSai').disabled = true;
+
+  const correct = order[idx].answer;
+  const fb = document.getElementById('feedback');
+  if(choice === null){
+    fb.textContent = 'Hết giờ. Đáp án đúng là ' + (correct ? 'ĐÚNG' : 'SAI') + '.';
+  } else if(choice === correct){
+    score += 1;
+    fb.textContent = 'Chính xác.';
+  } else {
+    fb.textContent = 'Chưa đúng. Đáp án đúng là ' + (correct ? 'ĐÚNG' : 'SAI') + '.';
+  }
+
+  setTimeout(() => {
+    idx += 1;
+    if(idx >= order.length){ showFinal(); } else { showQuestion(); }
+  }, 900);
+}
+
+function showFinal(){
+  document.getElementById('playArea').style.display = 'none';
+  document.getElementById('final').style.display = 'block';
+  document.getElementById('finalScore').textContent = score + ' / ' + order.length;
+}
+
+startGame();
+</script>
+</body>
+</html>

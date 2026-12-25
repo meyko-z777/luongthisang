@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nhân vật hay dữ liệu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream: #FBECD8; --navy-dp: #12315C; --navy: #1E4D8C; --navy-pale: #DCE7F4;
+    --gold: #F2A93B; --gold-pale: #FDEACB; --ink: #22304A; --muted: #5B6B85; --white: #FFFFFF;
+    --ok: #2F8F5B; --ok-pale: #E3F3EA; --no: #C0392B; --no-pale: #FBE4E1;
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:'Montserrat',-apple-system,'Segoe UI',sans-serif; background: var(--cream); color: var(--ink); min-height:100vh; }
+  .topbar{ text-align:center; padding:20px 20px 6px; font-size:12.5px; font-weight:700; color: var(--navy-dp); }
+  main{ max-width:920px; margin:0 auto; padding:10px 24px 60px; }
+  .intro{ text-align:center; margin-bottom:20px; }
+  .intro h1{ font-size:26px; font-weight:900; color: var(--navy-dp); margin:0 0 8px; }
+  .intro p{ font-size:14.5px; color: var(--muted); margin:0; }
+
+  .hud{ display:flex; justify-content:center; gap:12px; margin-bottom:20px; }
+  .hud .pill{ background: var(--white); border-radius:14px; padding:8px 16px; font-weight:700; font-size:14px; color: var(--navy); box-shadow:0 2px 6px rgba(18,49,92,0.08); }
+
+  .stage{ background: var(--white); border-radius:16px; padding:28px; text-align:center; margin-bottom:20px; min-height:120px; display:flex; align-items:center; justify-content:center; }
+  .stage .cardtext{ font-size:17px; font-weight:600; line-height:1.5; color: var(--ink); }
+  .stage.empty .cardtext{ color: var(--muted); font-weight:500; font-size:15px; }
+
+  .bins{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:20px; }
+  .bin{ border-radius:16px; padding:22px 16px; text-align:center; cursor:pointer; border:3px solid transparent; transition:transform .12s; }
+  .bin:active{ transform:scale(0.97); }
+  .bin.nhanvat{ background: var(--navy-pale); }
+  .bin.dulieu{ background: var(--gold-pale); }
+  .bin h3{ margin:0 0 4px; font-size:16px; font-weight:800; color: var(--navy-dp); }
+  .bin p{ margin:0; font-size:12px; color: var(--muted); }
+  .bin.flash-ok{ border-color: var(--ok); }
+  .bin.flash-no{ border-color: var(--no); }
+
+  .feedback{ text-align:center; font-size:13.5px; font-weight:700; min-height:20px; margin-bottom:14px; }
+  .feedback.ok{ color: var(--ok); }
+  .feedback.no{ color: var(--no); }
+
+  .final{ text-align:center; }
+  .final h2{ color: var(--navy-dp); font-size:22px; }
+  .btn{ background: var(--gold); color: var(--navy-dp); border:none; font-family:inherit; font-weight:800; font-size:15px; padding:13px 28px; border-radius:12px; cursor:pointer; margin-top:10px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">MĐ09 · Nhập môn Truyền thông đa phương tiện · Chương 2 · Mini game</div>
+
+<main>
+  <div class="intro">
+    <h1>Nhân vật hay dữ liệu</h1>
+    <p>Đọc mô tả rồi bấm đúng ô, nhanh và chính xác càng nhiều điểm.</p>
+  </div>
+
+  <div class="hud">
+    <div class="pill" id="scorePill">⭐ 0 điểm</div>
+    <div class="pill" id="progressPill">1 / 8</div>
+  </div>
+
+  <div class="stage" id="stage"></div>
+
+  <div class="bins">
+    <div class="bin nhanvat" id="binA" onclick="answer('nhan-vat')">
+      <h3>Kể bằng nhân vật</h3>
+      <p>Tạo sự đồng cảm qua một người cụ thể</p>
+    </div>
+    <div class="bin dulieu" id="binB" onclick="answer('du-lieu')">
+      <h3>Kể bằng dữ liệu</h3>
+      <p>Tạo sự tin tưởng qua số liệu</p>
+    </div>
+  </div>
+
+  <div class="feedback" id="feedback"></div>
+
+  <div class="final" id="final" style="display:none;">
+    <h2 id="finalScore"></h2>
+    <button class="btn" onclick="startGame()">Chơi lại</button>
+  </div>
+</main>
+
+<script>
+const ITEMS = [
+  { text: 'Một cụ già đi bộ hàng chục cây số để gặp lại con sau nhiều năm xa cách', answer: 'nhan-vat' },
+  { text: 'Biểu đồ so sánh doanh số bán hàng qua 5 năm liên tiếp', answer: 'du-lieu' },
+  { text: 'Một sinh viên kể lại hành trình vượt khó để tốt nghiệp thủ khoa', answer: 'nhan-vat' },
+  { text: 'Bảng thống kê tỉ lệ sinh viên có việc làm trong 6 tháng sau tốt nghiệp', answer: 'du-lieu' },
+  { text: 'Một người mẹ đơn thân kể chuyện nuôi con bằng nghề may', answer: 'nhan-vat' },
+  { text: 'Infographic tổng hợp số giờ trung bình giới trẻ dùng mạng xã hội mỗi ngày', answer: 'du-lieu' },
+  { text: 'Một chàng trai trẻ kể lại ngày đầu tiên khởi nghiệp thất bại rồi đứng dậy làm lại', answer: 'nhan-vat' },
+  { text: 'Bảng xếp hạng mức độ hài lòng của khách hàng qua các quý trong năm', answer: 'du-lieu' },
+];
+
+function shuffle(arr){
+  const a = [...arr];
+  for(let i=a.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+  return a;
+}
+
+let order = [];
+let idx = 0;
+let score = 0;
+let locked = false;
+
+function startGame(){
+  order = shuffle(ITEMS);
+  idx = 0;
+  score = 0;
+  locked = false;
+  document.getElementById('final').style.display = 'none';
+  document.querySelector('.bins').style.display = 'grid';
+  render();
+}
+
+function render(){
+  document.getElementById('scorePill').textContent = '⭐ ' + score + ' điểm';
+  document.getElementById('progressPill').textContent = (idx + 1 <= order.length ? idx + 1 : order.length) + ' / ' + order.length;
+  document.getElementById('feedback').textContent = '';
+  document.getElementById('feedback').className = 'feedback';
+  document.getElementById('binA').className = 'bin nhanvat';
+  document.getElementById('binB').className = 'bin dulieu';
+  const stage = document.getElementById('stage');
+  if(idx < order.length){
+    stage.className = 'stage';
+    stage.innerHTML = '<div class="cardtext">' + order[idx].text + '</div>';
+  }
+}
+
+function answer(choice){
+  if(locked || idx >= order.length) return;
+  locked = true;
+  const correct = order[idx].answer;
+  const binEl = choice === 'nhan-vat' ? document.getElementById('binA') : document.getElementById('binB');
+  const fb = document.getElementById('feedback');
+  if(choice === correct){
+    score += 1;
+    binEl.classList.add('flash-ok');
+    fb.textContent = 'Đúng rồi.';
+    fb.className = 'feedback ok';
+  } else {
+    binEl.classList.add('flash-no');
+    const correctName = correct === 'nhan-vat' ? 'Kể bằng nhân vật' : 'Kể bằng dữ liệu';
+    fb.textContent = 'Chưa đúng, đây là ví dụ của ' + correctName + '.';
+    fb.className = 'feedback no';
+  }
+  setTimeout(() => {
+    idx += 1;
+    locked = false;
+    if(idx >= order.length){
+      showFinal();
+    } else {
+      render();
+    }
+  }, 700);
+}
+
+function showFinal(){
+  document.getElementById('stage').className = 'stage empty';
+  document.getElementById('stage').innerHTML = '<div class="cardtext">Xong hết rồi</div>';
+  document.querySelector('.bins').style.display = 'none';
+  document.getElementById('feedback').textContent = '';
+  const final = document.getElementById('final');
+  final.style.display = 'block';
+  document.getElementById('finalScore').textContent = 'Kết quả: ' + score + ' trên ' + order.length + ' câu';
+}
+
+startGame();
+</script>
+
+</body>
+</html>

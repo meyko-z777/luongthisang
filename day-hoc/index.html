@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lương Thị Sang - Học liệu và bài giảng</title>
+<meta name="description" content="Web môn học, bài giảng tương tác, trò chơi ôn bài và video dạy học do Lương Thị Sang soạn, có ứng dụng AI.">
+<meta property="og:title" content="Lương Thị Sang - Học liệu và bài giảng">
+<meta property="og:description" content="Web môn học, bài giảng tương tác, trò chơi ôn bài và video dạy học.">
+<meta property="og:image" content="https://meyko-z777.github.io/luongthisang/day-hoc/img/web-trangchu.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,800;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{--xanh:#1f2d5c;--cam:#d9611c;--link:#1d55b5;--chu:#2b3040;--phu:#5d6478;--nen:#f7f8fc;--vien:#dde2ef;--s:"Source Serif 4",Georgia,serif;--b:Mulish,"Avenir Next",sans-serif;--bong:0 2px 4px #1f2d5c12,0 24px 50px -18px #1f2d5c4d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;font:400 17px/1.65 var(--b);color:var(--chu);background:var(--nen);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;width:100%;height:auto}a{color:var(--link);text-underline-offset:4px}
+.w{width:min(1180px,100% - 48px);margin:auto}
+h1,h2,h3{font-family:var(--s);color:var(--xanh);text-wrap:balance;margin:0;letter-spacing:-.015em}
+h1{font-size:clamp(38px,5vw,66px);line-height:1.1;font-weight:700}
+h2{font-size:clamp(30px,3.7vw,48px);line-height:1.14;font-weight:700}
+h3{font-size:clamp(22px,2.1vw,28px);line-height:1.25;font-weight:700}
+p{margin:14px 0 0;max-width:62ch;text-wrap:pretty}
+.phu{color:var(--phu);font-size:15.5px}
+section{padding:clamp(64px,8vw,112px) 0}
+.nut{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:12px;font-weight:800;text-decoration:none;background:linear-gradient(#2c3f7c,var(--xanh));color:#fff;box-shadow:inset 0 1px 0 #ffffff40,0 10px 22px -8px #1f2d5c99;transition:transform .2s,box-shadow .2s}
+.nut:hover{transform:translateY(-2px)}.nut.nhe{background:#fff;color:var(--xanh);box-shadow:inset 0 0 0 1px var(--vien),0 8px 20px -12px #1f2d5c66}
+.hang{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+:focus-visible{outline:3px solid var(--cam);outline-offset:3px;border-radius:6px}
+/* thanh trên */
+nav{position:sticky;top:0;z-index:20;background:#f7f8fcea;backdrop-filter:blur(12px);border-bottom:1px solid var(--vien)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:20px}
+nav b{font:700 20px var(--s);color:var(--xanh);white-space:nowrap}
+nav div div{display:flex;gap:24px}nav a{text-decoration:none;color:var(--chu);font-weight:600;font-size:15px;padding:10px 0;white-space:nowrap}nav a:hover{color:var(--cam)}
+/* mở đầu */
+.mo{padding:clamp(40px,5vw,72px) 0 clamp(60px,7vw,100px);background:radial-gradient(900px 560px at 84% 34%,#dbe5ff,transparent 70%),radial-gradient(520px 380px at 62% 96%,#ffe6d6,transparent 70%)}
+.mo .w{display:grid;grid-template-columns:1fr 1.08fr;gap:52px;align-items:center}
+.toi{display:flex;align-items:center;gap:16px;margin-top:30px}.toi img{width:72px;height:88px;object-fit:cover;object-position:50% 15%;border-radius:12px;box-shadow:var(--bong)}
+.toi strong{display:block;color:var(--xanh);font-size:18px}.toi span{color:var(--phu);font-size:15px;line-height:1.45;display:block}
+.chong{position:relative;aspect-ratio:1/.86;perspective:1300px}
+.chong a{position:absolute;display:block;border-radius:14px;overflow:hidden;border:5px solid #fff;background:#fff;box-shadow:0 34px 60px -22px #1f2d5c80,0 4px 10px #1f2d5c1f;transform:rotateY(calc(-13deg + var(--rx,0deg))) rotateX(calc(5deg + var(--ry,0deg))) translateZ(var(--z,0));transition:transform .35s ease-out}
+.chong a:hover{transform:rotateY(-4deg) translateZ(90px)}
+.chong .a{left:4%;top:0;width:88%}.chong .b{left:0;bottom:4%;width:52%;--z:46px}.chong .c{right:0;bottom:-2%;width:52%;--z:86px}
+/* web môn học */
+.web{background:#fff}
+.dau{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 60px;align-items:end;margin-bottom:32px}
+.may{border-radius:18px;background:linear-gradient(160deg,#eef2fd,#dbe3f8);padding:14px;box-shadow:var(--bong)}
+.may img{border-radius:9px;aspect-ratio:1/.59;object-fit:cover}
+.the{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.the button{all:unset;box-sizing:border-box;cursor:pointer;min-height:48px;padding:10px 14px;border-radius:10px;text-align:center;font-weight:700;font-size:15.5px;color:var(--xanh);transition:background .2s}
+.the button:hover{background:#ffffff80}.the button[aria-pressed=true]{background:#fff;box-shadow:0 6px 16px -8px #1f2d5c80}
+.the button:focus-visible{outline:3px solid var(--cam)}
+.may+p{margin-top:20px;min-height:3.4em}
+/* bài giảng */
+.bai{display:grid;grid-template-columns:1.45fr 1fr;gap:54px;align-items:center}.bai+.bai{margin-top:96px;grid-template-columns:1fr 1.45fr}
+.bai+.bai .hinh{order:2}
+.hinh{position:relative;padding:0 0 13% 0}.hinh a{display:block;border-radius:14px;overflow:hidden;box-shadow:var(--bong);transition:transform .3s}
+.hinh a:hover{transform:translateY(-4px)}.hinh a+a{position:absolute;right:-3%;bottom:0;width:47%;border:5px solid #fff}
+.bai+.bai .hinh a+a{right:auto;left:-3%}
+ul.y{margin:18px 0 0;padding:0;list-style:none}ul.y li{padding:9px 0 9px 24px;position:relative;line-height:1.55}ul.y li:before{content:"";position:absolute;left:2px;top:19px;width:8px;height:8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb48a,var(--cam))}
+/* chơi thử */
+.choi{background:linear-gradient(170deg,#22336a,#172246);color:#dfe5f8}.choi h2{color:#fff}
+.choi .w{display:grid;grid-template-columns:1fr 1.5fr;gap:54px;align-items:center}
+.chon{display:grid;gap:10px;margin-top:28px}
+.chon button{all:unset;box-sizing:border-box;cursor:pointer;padding:15px 18px;border-radius:12px;background:#ffffff12;transition:background .2s}
+.chon button b{display:block;color:#fff;font-size:18px}.chon button span{font-size:15px;color:#c3cdec}
+.chon button:hover{background:#ffffff20}.chon button[aria-pressed=true]{background:#fff}.chon button[aria-pressed=true] b{color:var(--xanh)}.chon button[aria-pressed=true] span{color:var(--phu)}
+.chon button:focus-visible{outline:3px solid #ffb48a}
+.choi iframe{width:100%;height:660px;border:0;border-radius:18px;background:#fff;box-shadow:0 40px 70px -24px #000a}
+/* slide */
+.bo{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 30px;margin-top:42px}
+.bo button{all:unset;box-sizing:border-box;cursor:zoom-in;display:block;border-radius:12px;overflow:hidden;box-shadow:var(--bong);aspect-ratio:16/9;transition:transform .25s}
+.bo button:hover{transform:translateY(-4px)}.bo button img{height:100%;object-fit:cover}.bo button:focus-visible{outline:3px solid var(--cam);outline-offset:3px}
+.nho{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.bo h3{margin-top:22px}.bo p{margin-top:8px}
+.zalo{display:grid;grid-template-columns:250px 1fr;gap:54px;align-items:center;margin-top:88px;padding:44px 54px;border-radius:24px;background:linear-gradient(120deg,#ffd867,#ffc12e);box-shadow:var(--bong)}
+.zalo img{border-radius:26px;border:7px solid #14182a;box-shadow:0 26px 44px -18px #6b4700b3}.zalo p{color:#352a10}
+/* video */
+.vid{background:#fff}
+.v{margin:0}.v video{border-radius:14px;box-shadow:var(--bong);background:#0d1430;aspect-ratio:16/9;object-fit:cover}
+.v h3{margin-top:18px;font-size:22px}.v p{margin-top:6px}
+.v.to{display:grid;grid-template-columns:1.7fr 1fr;gap:44px;align-items:center;margin-top:42px}.v.to h3{margin:0;font-size:clamp(24px,2.4vw,32px)}
+.luoi{display:grid;grid-template-columns:1fr 1fr;gap:46px 34px;margin-top:52px}
+.phan{margin-top:92px}
+/* cách làm + liên hệ */
+.cach .w{display:grid;grid-template-columns:1fr 1.35fr;gap:60px}.cach p:first-child{margin-top:0}
+.cuoi{background:radial-gradient(700px 400px at 80% 20%,#ffe6d6,transparent 70%),radial-gradient(800px 460px at 12% 90%,#dbe5ff,transparent 70%)}
+.cuoi small{display:block;margin-top:64px;color:var(--phu);font-size:14px}
+dialog{border:0;padding:0;background:none;width:min(1200px,94vw);max-width:none}dialog::backdrop{background:#0d1430e6}dialog img{border-radius:12px}
+dialog button{margin:14px auto 0;display:block;font:800 16px var(--b);min-height:46px;padding:10px 26px;border:0;border-radius:12px;background:#fff;color:var(--xanh);cursor:pointer}
+@media(max-width:900px){body{font-size:16.5px}nav div div{display:none}
+.mo .w,.dau,.bai,.bai+.bai,.choi .w,.zalo,.v.to,.cach .w{grid-template-columns:1fr;gap:30px}.bai+.bai .hinh{order:0}.bai+.bai{margin-top:72px}
+.bo{grid-template-columns:1fr}.luoi{grid-template-columns:1fr}.the{grid-template-columns:1fr 1fr}.zalo{padding:32px 26px}.zalo img{width:200px;margin:auto}.w{width:calc(100% - 40px)}.hinh a+a{right:0}.bai+.bai .hinh a+a{left:0}.choi iframe{height:640px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Lương Thị Sang</b><div><a href="#web">Web môn học</a><a href="#bai">Bài giảng</a><a href="#choi">Trò chơi</a><a href="#slide">Slide</a><a href="#video">Video</a><a href="#lienhe">Liên hệ</a></div></div></nav>
+
+<header class="mo"><div class="w">
+ <div>
+  <h1>Tôi soạn bài&nbsp;giảng để học sinh được&nbsp;bấm, được&nbsp;chơi và tự&nbsp;trả&nbsp;lời</h1>
+  <p>Đây là các học liệu tôi đã làm: web môn học, bài giảng tương tác, trò chơi ôn bài và video. Tôi ứng dụng AI để làm nhanh hơn, còn nội dung thì tự đọc và sửa lại từng trang.</p>
+  <div class="toi"><img src="img/chan-dung.jpg" alt="Ảnh chân dung Lương Thị Sang"><div><strong>Lương Thị Sang</strong><span>Giảng viên Truyền thông đa phương tiện<br>Trường Cao đẳng Tây Đô, Cần Thơ</span></div></div>
+  <div class="hang"><a class="nut" href="#web">Xem học liệu</a><a class="nut nhe" href="#choi">Chơi thử một trò</a></div>
+ </div>
+ <div class="chong" id="chong">
+  <a class="a" href="#web"><img src="img/web-trangchu.jpg" alt="Trang chủ web môn Nhập môn Truyền thông đa phương tiện"></a>
+  <a class="b" href="#bai"><img src="img/van-bia.jpg" alt="Bìa bài giảng Chuyện người con gái Nam Xương"></a>
+  <a class="c" href="#bai"><img src="img/ai-bia.jpg" alt="Bìa bài giảng Giáo dục AI lớp 6"></a>
+ </div>
+</div></header>
+
+<main>
+<section class="web" id="web"><div class="w">
+ <div class="dau"><h2>Web môn Nhập môn Truyền thông đa phương tiện</h2>
+ <p>Cả môn học nằm trên một trang web: 12 buổi, 5 chương, có tiếng Việt và tiếng Anh. Tôi làm cho sinh viên của mình ở Trường Cao đẳng Tây Đô, dựng bằng Claude Code.</p></div>
+ <div class="may">
+  <div class="the" id="theweb">
+   <button aria-pressed="true" data-a="web-trangchu" data-c="Sinh viên vào học bằng mã số của mình. Web nhớ các em đã học tới đâu và đã nộp bài nào.">Trang chủ</button>
+   <button aria-pressed="false" data-a="web-lotrinh" data-c="Mỗi buổi có một thẻ riêng, ghi rõ học mục nào, làm bài tập gì và khi nào kiểm tra.">Lộ trình 12 buổi</button>
+   <button aria-pressed="false" data-a="web-buoi2" data-c="Bài giảng của từng buổi. Khi lên lớp tôi bấm Trình chiếu, về nhà các em mở lại đúng trang đó để ôn.">Bài giảng</button>
+   <button aria-pressed="false" data-a="web-baitap" data-c="Bài tập nằm ngay trong bài giảng: ghép cặp, trắc nghiệm, viết, làm nhóm. Bài tự chấm có kết quả và giải thích liền, điểm được đưa vào biểu đồ 12 kỹ năng.">Bài tập</button>
+  </div><img id="anhweb" src="img/web-trangchu.jpg" alt="Trang chủ web môn học"></div>
+ <p id="chuweb" aria-live="polite">Sinh viên vào học bằng mã số của mình. Web nhớ các em đã học tới đâu và đã nộp bài nào.</p>
+ <div class="hang"><a class="nut" target="_blank" rel="noopener" href="https://script.google.com/macros/s/AKfycbw1j7bGCMf2uLhVyF01wB5vTR70_cV6PJxl_7X8Ue5pV9wuo2uUPDrombeokixlh_8/exec">Mở web môn học</a></div>
+</div></section>
+
+<section id="bai"><div class="w">
+ <h2 style="margin-bottom:48px">Hai bài giảng cho học sinh phổ thông</h2>
+ <article class="bai">
+  <div class="hinh"><a href="../day-van/" target="_blank" rel="noopener"><img loading="lazy" src="img/van-bia.jpg" alt="Bìa bài Chuyện người con gái Nam Xương"></a><a href="../day-van/" target="_blank" rel="noopener"><img loading="lazy" src="img/van-vunuong.jpg" alt="Trang phân tích nhân vật Vũ Nương"></a></div>
+  <div><h3>Chuyện người con gái Nam Xương, Ngữ văn 9</h3>
+  <p>Buổi dạy mẫu 60 phút, kèm 1:1 qua Zoom. Hình vẽ theo lối tranh mực.</p>
+  <ul class="y"><li>Chia 9 hoạt động, có đồng hồ đếm giờ để không cháy giáo án.</li><li>Học sinh trả lời trước rồi mới bấm mở gợi ý.</li><li>Có ghi chú riêng cho người dạy, kèm phiếu học tập và đề kiểm tra 45 phút.</li></ul>
+  <div class="hang"><a class="nut" href="../day-van/" target="_blank" rel="noopener">Mở bài giảng Văn</a></div></div>
+ </article>
+ <article class="bai">
+  <div class="hinh"><a href="../day-ai-lop6/" target="_blank" rel="noopener"><img loading="lazy" src="img/ai-bia.jpg" alt="Bìa bài AI do con người tạo ra và điều khiển"></a><a href="../day-ai-lop6/" target="_blank" rel="noopener"><img loading="lazy" src="img/ai-the.jpg" alt="Trang sáu thẻ máy AI"></a></div>
+  <div><h3>AI do con người tạo ra và điều khiển, lớp 6</h3>
+  <p>Soạn cho nhóm học sinh dân tộc thiểu số ở một trường THCS vùng núi Thanh Hoá. Dài 25 trang, dạy trong 2 tiết.</p>
+  <ul class="y"><li>Ví dụ lấy từ chuyện gần các em: hỏi thời tiết, xem video bắt cá, tìm đường xuống chợ huyện.</li><li>Có thẻ để bấm mở, có câu hỏi cho cả lớp.</li><li>Chạm vào chữ AI ở trang đầu thì các hạt sẽ chạy theo tay.</li></ul>
+  <div class="hang"><a class="nut" href="../day-ai-lop6/" target="_blank" rel="noopener">Mở bài giảng AI lớp 6</a></div></div>
+ </article>
+</div></section>
+
+<section class="choi" id="choi"><div class="w">
+ <div><h2>Mời anh chị chơi thử</h2>
+ <p>Tôi hay cho lớp ôn bài bằng trò chơi ngắn. Đây là ba trò trong môn Nhập môn Truyền thông đa phương tiện, chơi được ngay trên trang này.</p>
+ <div class="chon" id="chon">
+  <button aria-pressed="true" data-g="lat-the"><b>Lật thẻ ghép cặp</b><span>Ghép tên xu thế với mô tả</span></button>
+  <button aria-pressed="false" data-g="phan-loai"><b>Nhân vật hay dữ liệu</b><span>Nhận ra hai cách kể chuyện</span></button>
+  <button aria-pressed="false" data-g="san-pham-hay-du-an"><b>Sản phẩm hay dự án</b><span>Mỗi câu 8 giây, chọn đúng hay sai</span></button>
+ </div></div>
+ <iframe id="khung" loading="lazy" src="tro-choi/lat-the.html" title="Trò chơi ôn bài"></iframe>
+</div></section>
+
+<section id="slide"><div class="w">
+ <h2>Slide tôi soạn cho các lớp khác</h2>
+ <div class="bo">
+  <article><button><img loading="lazy" src="img/gh-1.jpg" alt="Bìa slide môn Kỹ thuật ghi hình"></button><div class="nho"><button><img loading="lazy" src="img/gh-10.jpg" alt="Slide quay phim là gì"></button><button><img loading="lazy" src="img/gh-13.jpg" alt="Slide quay phim có mặt ở đâu"></button></div>
+   <h3>Kỹ thuật ghi hình</h3><p>Slide 9 bài, đi cùng giáo trình, bài thực hành và thang điểm chấm.</p></article>
+  <article><button><img loading="lazy" src="img/ct-3.jpg" alt="Câu đúng hay sai mở đầu buổi học"></button><div class="nho"><button><img loading="lazy" src="img/ct-5.jpg" alt="Slide mục tiêu buổi học"></button><button><img loading="lazy" src="img/ct-10.jpg" alt="Slide vai trò các tầng lớp"></button></div>
+   <h3>Giáo dục chính trị</h3><p>Slide 14 buổi. Đầu giờ có câu đúng sai để cả lớp khởi động, cuối giờ có phần ôn tập.</p></article>
+  <article><button><img loading="lazy" src="img/taphuan-bia.jpg" alt="Bìa chuyên đề Ứng dụng AI trong xây dựng nội dung tuyên truyền"></button>
+   <h3>Tập huấn AI cho người lớn</h3><p>Chuyên đề 41 trang cho Hội Liên hiệp Phụ nữ thành phố Cần Thơ. Người học phần lớn chưa rành công nghệ nên tôi cho thực hành từng bước.</p><p><a href="../ai-training/" target="_blank" rel="noopener">Mở slide tập huấn</a></p></article>
+ </div>
+ <article class="zalo"><img loading="lazy" src="img/zalo.jpg" alt="Màn hình trò chơi rút thẻ trên Zalo Mini App">
+  <div><h3>Trò chơi rút thẻ hướng nghiệp trên Zalo</h3><p>Học sinh rút thẻ, trả lời câu hỏi về tính cách rồi xem mình hợp nhóm nghề nào. Tôi lên ý tưởng, làm giao diện, nội dung và bản chạy thử. Bộ phận IT của Trường Cao đẳng Tây Đô lập trình bản chính thức.</p>
+  <div class="hang"><a class="nut" href="../tay-do/career-game/demo/" target="_blank" rel="noopener">Mở bản chạy thử</a></div></div></article>
+</div></section>
+
+<section class="vid" id="video"><div class="w">
+ <h2>Video tôi làm cho lớp học</h2>
+ <figure class="v to"><video controls preload="none" playsinline poster="../video/media/course-trailer-multimedia.jpg" src="../video/media/course-trailer-multimedia.mp4"></video><figcaption><h3>Trailer môn Nhập môn Truyền thông đa phương tiện</h3><p>Tôi giới thiệu môn học như một bộ phim nhiều tập để buổi đầu các em thấy háo hức.</p></figcaption></figure>
+ <div class="luoi">
+  <figure class="v"><video controls preload="none" playsinline poster="../video/media/explainer-character.jpg" src="../video/media/explainer-character.mp4"></video><figcaption><h3>Vì sao ông chủ lời 3 đô?</h3><p>Giải thích một khái niệm kinh tế khó bằng câu chuyện hoạt hình, viết cho học sinh khoảng 15 tuổi.</p></figcaption></figure>
+  <figure class="v"><video controls preload="none" playsinline poster="../video/media/first-class-rules.jpg" src="../video/media/first-class-rules.mp4"></video><figcaption><h3>Nội quy lớp như luật chơi</h3><p>Video mở đầu môn Giáo dục chính trị. Nội quy được kể như luật của một trò chơi cho các em dễ nhớ.</p></figcaption></figure>
+ </div>
+ <div class="phan"><h2>Video giới thiệu trường và doanh nghiệp</h2>
+ <figure class="v to"><video controls preload="none" playsinline poster="../video/media/mou-partner-welcome.jpg" src="../video/media/mou-partner-welcome.mp4"></video><figcaption><h3>Chào mừng 7 doanh nghiệp ký hợp tác với Trường Cao đẳng Tây Đô</h3><p>Phim chiếu trên màn hình LED của hội trường trước lễ ký. Mỗi doanh nghiệp có một phần giới thiệu riêng với logo 3D và website của họ. Dài 4 phút 33 giây.</p></figcaption></figure>
+ <div class="luoi">
+  <figure class="v"><video controls preload="none" playsinline poster="img/vinfast.jpg" src="media/vinfast-y-tuong.mp4"></video><figcaption><h3>Các mẫu xe VinFast</h3><p>Video ý tưởng tôi tự làm để luyện nghề, không phải do VinFast đặt hàng. Bản này không có tiếng.</p></figcaption></figure>
+  <figure class="v"><video controls preload="none" playsinline poster="../video/media/college-intro-ai-workshop.jpg" src="../video/media/college-intro-ai-workshop.mp4"></video><figcaption><h3>Giới thiệu Trường Cao đẳng Tây Đô</h3><p>Phim mở đầu buổi tập huấn AI, ghép cảnh quay thật của trường với bản đồ và chữ động.</p></figcaption></figure>
+ </div></div>
+</div></section>
+
+<section class="cach"><div class="w"><h2>Tôi soạn bài với AI như thế nào</h2><div>
+ <p>Tôi đọc bài và quyết định trước: buổi này học sinh cần hiểu gì, làm gì, mỗi phần mấy phút. Sau đó tôi dùng Claude Code để dựng slide, hình minh hoạ, trò chơi và trang web theo ý đó.</p>
+ <p>Dựng xong tôi đọc lại từng trang, kiểm tra kiến thức, sửa câu chữ cho hợp tuổi các em. Trang nào chưa ổn thì làm lại.</p>
+ <p>Nhờ vậy một mình tôi làm được trọn bộ cho một buổi học: slide, phiếu học tập, đề kiểm tra, video. Học liệu cũng giữ được một kiểu chung, đúng logo và màu của nơi tôi dạy.</p>
+</div></div></section>
+
+<section class="cuoi" id="lienhe"><div class="w"><h2>Liên hệ với tôi</h2>
+ <p>Tôi ở Cần Thơ, dạy trực tuyến được. Anh chị cần xem thêm học liệu nào, tôi gửi ngay.</p>
+ <div class="hang"><a class="nut" href="mailto:luongthisang.11@gmail.com">luongthisang.11@gmail.com</a><a class="nut nhe" href="https://www.linkedin.com/in/sangluong" target="_blank" rel="noopener">LinkedIn</a></div>
+ <small>Meyko - creativity has no limit</small>
+</div></section>
+</main>
+<dialog id="to"><img alt=""><button>Đóng</button></dialog>
+<script>
+const $=(s,g=document)=>g.querySelector(s),$$=(s,g=document)=>[...g.querySelectorAll(s)];
+const bat=(nhom,b)=>$$('button',nhom).forEach(x=>x.setAttribute('aria-pressed',x===b));
+$('#theweb').onclick=e=>{const b=e.target.closest('button');if(!b)return;bat($('#theweb'),b);$('#anhweb').src=`img/${b.dataset.a}.jpg`;$('#anhweb').alt=b.textContent+' của web môn học';$('#chuweb').textContent=b.dataset.c};
+$('#chon').onclick=e=>{const b=e.target.closest('button');if(!b)return;bat($('#chon'),b);$('#khung').src=`tro-choi/${b.dataset.g}.html`};
+const to=$('#to');$$('.bo button').forEach(b=>b.onclick=()=>{const i=$('img',b);$('img',to).src=i.src;$('img',to).alt=i.alt;to.showModal()});to.onclick=e=>{if(e.target.tagName!=='IMG')to.close()};
+// chỉ một video phát mỗi lúc
+const vs=$$('video');vs.forEach(v=>v.addEventListener('play',()=>vs.forEach(o=>o!==v&&o.pause())));
+// chồng ảnh nghiêng nhẹ theo chuột
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)$('.mo').onmousemove=e=>{const c=$('#chong');c.style.setProperty('--rx',(e.clientX/innerWidth-.5)*9+'deg');c.style.setProperty('--ry',(.5-e.clientY/innerHeight)*6+'deg')};
+</script>
+</body></html>
