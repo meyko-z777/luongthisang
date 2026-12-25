@@ -390,7 +390,7 @@ h1,h2{text-shadow:0 1px 0 #fff,0 6px 14px #4a5bc02e}h2 .mark,h1 .mark{text-shado
   </div>
   <p class="a cho-ai" style="--d:3">Bài giảng soạn cho nhóm học sinh dân tộc thiểu số ở một trường THCS vùng núi Thanh Hoá</p>
   <div class="robot a" style="--d:5">🤖</div>
-  <div class="vao a" style="--d:4">Bấm <b>→</b> hoặc <b>Space</b> để bắt đầu · rê chuột vào chữ AI thử xem</div>
+  <div class="vao a" style="--d:4">Bấm <b>→</b> hoặc <b>Space</b> để bắt đầu · chạm hoặc rê chuột vào chữ AI thử xem</div>
 </section>
 
 <!-- 2. MỤC TIÊU -->
@@ -969,8 +969,12 @@ function datDich(cfg){
 }
 // chuột (toạ độ trong sân khấu)
 let mx=-999,my=-999;
-stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect();mx=(e.clientX-r.left)/r.width*W;my=(e.clientY-r.top)/r.height*H});
-stage.addEventListener('pointerleave',()=>{mx=my=-999});
+let chamHen=0;
+const theoTay=e=>{clearTimeout(chamHen);const r=stage.getBoundingClientRect();mx=(e.clientX-r.left)/r.width*W;my=(e.clientY-r.top)/r.height*H};
+const boTay=e=>{clearTimeout(chamHen);chamHen=setTimeout(()=>{mx=my=-999},e.pointerType==='mouse'?0:700)}; // nhấc ngón tay thì chữ còn tản thêm một nhịp rồi mới tụ lại
+stage.style.touchAction='none';
+stage.addEventListener('pointerdown',theoTay);stage.addEventListener('pointermove',theoTay);
+stage.addEventListener('pointerleave',boTay);stage.addEventListener('pointercancel',boTay);
 let tTruoc=performance.now();
 function ve(n){
   const dt=Math.min(.05,(n-tTruoc)/1000);tTruoc=n;const f=dt*60;
